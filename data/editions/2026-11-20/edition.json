@@ -1,0 +1,27 @@
+{
+  "number": "016",
+  "date": "2026-11-20",
+  "theme_short": "AI agents browse, hunt bugs and reverse-engineer videos",
+  "theme": "**Your AI browses for you, hunts bugs while you sleep, and breaks down any video shot by shot.** This week's picks span browser control, security skill bundles, download managers that just work, and a tool that reverse-engineers how any video was made.",
+  "method": "**How this week was picked:** 5 of 6 discovery sources scanned (GitHub Trending, Trendshift, skills.sh, findarepo, Hacker News). YouTube was not scanned (no prescan file). GitHub search found candidates only (not an independent source). DeepInfer added manually from a 2,355-point Hacker News story and findarepo listing; rea-video added from findarepo listing (already on Trendshift). 16 candidates cleared all floors; 9 picked (only 6 'you' repos cleared, so the 10th slot is unfilled). libracoder/kiri (Docker alternative) failed the gate with 6 unpatched advisories including a critical - replaced by dream-num/univer. AgriciDaniel/claude-seo (Edition 015, pick #8) came down on 6 new unpatched advisories - listed for JJ. New slots 2 and 3 filled by score after no more new 'you' repos cleared. No tips to evaluate (tips file is empty).",
+  "picks": [
+    { "rank": 1, "slug": "agent-browser", "repo": "vercel-labs/agent-browser", "name": "Agent Browser", "fit": "you", "slot": "score",
+      "stars": 52985, "thumb": "assets/shots/agent-browser.png", "oneliner": "Tell Claude Code to open a website, fill a form, or grab a price - this tool is how it drives the browser." },
+    { "rank": 2, "slug": "misterdownloadmanager", "repo": "anefzaoui/misterdownloadmanager", "name": "Mister Download Manager", "fit": "you", "slot": "new",
+      "stars": 14080, "thumb": "assets/shots/misterdownloadmanager.png", "oneliner": "A free, open-source download manager built in Rust that downloads files faster than the paid ones." },
+    { "rank": 3, "slug": "claude-bughunter", "repo": "elementalsouls/Claude-BugHunter", "name": "Claude BugHunter", "fit": "you", "slot": "score",
+      "stars": 13354, "thumb": "assets/shots/claude-bughunter.png", "oneliner": "A skill pack that teaches Claude Code to find security holes in websites and apps you own." },
+    { "rank": 4, "slug": "rea-video", "repo": "JuneYaooo/rea-video", "name": "rea-video", "fit": "you", "slot": "new",
+      "stars": 11248, "oneliner": "Point it at any video and it tells you how every shot was made - filmed, AI-generated, or coded - then explains how to remake it." },
+    { "rank": 5, "slug": "univer", "repo": "dream-num/univer", "name": "Univer", "fit": "developers", "slot": "score",
+      "stars": 30831, "oneliner": "An open-source toolkit that lets developers build spreadsheets and documents into their own apps." },
+    { "rank": 6, "slug": "sherlock", "repo": "sherlock-project/sherlock", "name": "Sherlock", "fit": "you", "slot": "climbing",
+      "stars": 114839, "oneliner": "Type a username, and it checks 400+ social networks to find every account that person has." },
+    { "rank": 7, "slug": "ghost-downloader-3", "repo": "XiaoYouChR/Ghost-Downloader-3", "name": "Ghost Downloader 3", "fit": "you", "slot": "score",
+      "stars": 13331, "oneliner": "An open-source download manager that handles videos, torrents, and big files from GitHub and HuggingFace." },
+    { "rank": 8, "slug": "rust-anything", "repo": "erkamyaman/rust-anything", "name": "Rust Anything", "fit": "developers", "slot": "new",
+      "stars": 5950, "oneliner": "A tool that rewrites your app in Rust one piece at a time, checking each piece against the original." },
+    { "rank": 9, "slug": "soduwork", "repo": "mdiri-ai/SoduWork", "name": "SoduWork", "fit": "developers", "slot": "score",
+      "stars": 5253, "oneliner": "A self-hosted workspace where your team files requests, and AI agents do the work under human sign-off." }
+  ]
+}

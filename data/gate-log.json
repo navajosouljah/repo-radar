@@ -531,7 +531,7 @@
   },
   "pbakaus/impeccable": {
     "repo": "pbakaus/impeccable",
-    "checked": "2026-10-30",
+    "checked": "2026-11-20",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -539,7 +539,7 @@
         "source": "public-page",
         "url": "https://github.com/pbakaus/impeccable/security/advisories",
         "count": 0,
-        "latestRelease": "4.8.0",
+        "latestRelease": "0.1.28",
         "items": []
       },
       "searches": {
@@ -562,17 +562,17 @@
       "activity": {
         "source": "public-page",
         "canonical": "pbakaus/impeccable",
-        "stars": 96381,
-        "forks": 5670,
-        "watchers": 209,
-        "openIssues": 48,
+        "stars": 113763,
+        "forks": 6776,
+        "watchers": 221,
+        "openIssues": 72,
         "hasIssues": true,
-        "contributors": 60,
-        "commits": 2600,
+        "contributors": 67,
+        "commits": 3795,
         "created": "2025-11-16",
-        "pushed": "2026-10-30",
+        "pushed": "2026-11-18",
         "archived": false,
-        "ageDays": 349,
+        "ageDays": 370,
         "flags": []
       }
     },
@@ -580,8 +580,7 @@
       "by": "human review",
       "date": "2026-09-27",
       "note": "No advisories. The 14 flagged hits were unrelated Hacker News comments using the everyday word 'impeccable' (backup search). 54 contributors, 1,917 commits; findarepo measures +2.3K stars in 7 days and rates the growth organic. A Mondoo scanner score is logged as information only."
-    },
-    "rechecked": "2026-11-06"
+    }
   },
   "zai-org/ZCode": {
     "repo": "zai-org/ZCode",
@@ -640,7 +639,8 @@
       "by": "human review",
       "date": "2026-09-27",
       "note": "Credible reports (The Register, RuntimeWire, SCMP, Sep 18-22 2026) that ZCode silently packaged and uploaded users' entire workspaces including .git history to vendor cloud storage, even with the relevant settings off. Vendor claims remediation, but server-side retention is unverifiable and the repo is a 3-commit code drop (2 contributors, 6.9K stars in 7 days), so the published code can't be verified against the distributed app."
-    }
+    },
+    "rechecked": "2026-11-20"
   },
   "activepieces/activepieces": {
     "repo": "activepieces/activepieces",
@@ -891,7 +891,8 @@
         "ageDays": 293,
         "flags": []
       }
-    }
+    },
+    "rechecked": "2026-11-20"
   },
   "akitaonrails/ai-memory": {
     "repo": "akitaonrails/ai-memory",
@@ -1072,11 +1073,12 @@
       "by": "human review",
       "date": "2026-09-27",
       "note": "The flagged hits were the repo's own security-hardening skill and a general Snyk study of malicious skills on a different marketplace."
-    }
+    },
+    "rechecked": "2026-11-20"
   },
   "AgriciDaniel/claude-obsidian": {
     "repo": "AgriciDaniel/claude-obsidian",
-    "checked": "2026-10-30",
+    "checked": "2026-11-20",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -1107,17 +1109,17 @@
       "activity": {
         "source": "public-page",
         "canonical": "AgriciDaniel/claude-obsidian",
-        "stars": 15990,
-        "forks": 1579,
-        "watchers": 61,
-        "openIssues": 24,
+        "stars": 16637,
+        "forks": 1629,
+        "watchers": 62,
+        "openIssues": 26,
         "hasIssues": true,
         "contributors": 7,
         "commits": 351,
         "created": "2026-04-07",
         "pushed": "2026-10-22",
         "archived": false,
-        "ageDays": 207,
+        "ageDays": 228,
         "flags": []
       }
     },
@@ -1125,12 +1127,11 @@
       "by": "human review",
       "date": "2026-09-27",
       "note": "The flagged hit was a plugin-directory scan: grade A, 0 findings across 26 rules (agentmods.dev)."
-    },
-    "rechecked": "2026-11-06"
+    }
   },
   "alibaba/open-code-review": {
     "repo": "alibaba/open-code-review",
-    "checked": "2026-10-30",
+    "checked": "2026-11-20",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -1138,7 +1139,7 @@
         "source": "public-page",
         "url": "https://github.com/alibaba/open-code-review/security/advisories",
         "count": 1,
-        "latestRelease": "1.13.3",
+        "latestRelease": "1.13.13",
         "items": [
           {
             "ghsa": "GHSA-wwg6-qfxw-xffj",
@@ -1149,7 +1150,7 @@
             "patched": "1.11.1",
             "openPackages": [],
             "status": "patched",
-            "latestPublished": "1.13.3"
+            "latestPublished": "1.13.13"
           }
         ]
       },
@@ -1161,7 +1162,7 @@
           "alibaba/open-code-review malware",
           "alibaba/open-code-review scam"
         ],
-        "results": 3,
+        "results": 4,
         "errors": 0,
         "hits": [],
         "fallbacks": 4,
@@ -1173,17 +1174,17 @@
       "activity": {
         "source": "public-page",
         "canonical": "alibaba/open-code-review",
-        "stars": 49065,
-        "forks": 3596,
-        "watchers": 140,
-        "openIssues": 359,
+        "stars": 54528,
+        "forks": 4518,
+        "watchers": 161,
+        "openIssues": 340,
         "hasIssues": true,
-        "contributors": 218,
-        "commits": 818,
+        "contributors": 240,
+        "commits": 892,
         "created": "2026-05-18",
-        "pushed": "2026-10-30",
+        "pushed": "2026-11-20",
         "archived": false,
-        "ageDays": 166,
+        "ageDays": 187,
         "flags": []
       }
     },
@@ -1191,12 +1192,11 @@
       "by": "human review",
       "date": "2026-09-27",
       "note": "The flagged hits were the repo's own SECURITY.md."
-    },
-    "rechecked": "2026-11-06"
+    }
   },
   "andrewyng/openworker": {
     "repo": "andrewyng/openworker",
-    "checked": "2026-10-30",
+    "checked": "2026-11-20",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -1227,25 +1227,24 @@
       "activity": {
         "source": "public-page",
         "canonical": "andrewyng/openworker",
-        "stars": 18751,
-        "forks": 2658,
-        "watchers": 121,
-        "openIssues": 385,
+        "stars": 19478,
+        "forks": 2788,
+        "watchers": 129,
+        "openIssues": 422,
         "hasIssues": true,
         "contributors": 65,
-        "commits": 902,
+        "commits": 1202,
         "created": "2026-07-20",
-        "pushed": "2026-10-26",
+        "pushed": "2026-11-20",
         "archived": false,
-        "ageDays": 103,
+        "ageDays": 124,
         "flags": []
       }
-    },
-    "rechecked": "2026-11-06"
+    }
   },
   "anomalyco/opencode": {
     "repo": "anomalyco/opencode",
-    "checked": "2026-10-30",
+    "checked": "2026-11-20",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -1253,7 +1252,7 @@
         "source": "public-page",
         "url": "https://github.com/anomalyco/opencode/security/advisories",
         "count": 3,
-        "latestRelease": "1.19.5",
+        "latestRelease": "1.19.6",
         "items": [
           {
             "ghsa": "GHSA-632h-h47v-g4x4",
@@ -1264,7 +1263,7 @@
             "patched": "1.18.22",
             "openPackages": [],
             "status": "patched",
-            "latestPublished": "1.19.5"
+            "latestPublished": "1.19.6"
           },
           {
             "ghsa": "GHSA-c83v-7274-4vgp",
@@ -1275,7 +1274,7 @@
             "patched": "1.1.10",
             "openPackages": [],
             "status": "patched",
-            "latestPublished": "1.19.5"
+            "latestPublished": "1.19.6"
           },
           {
             "ghsa": "GHSA-vxw4-wv6m-9hhh",
@@ -1286,7 +1285,7 @@
             "patched": "1.0.216",
             "openPackages": [],
             "status": "patched",
-            "latestPublished": "1.19.5"
+            "latestPublished": "1.19.6"
           }
         ]
       },
@@ -1310,17 +1309,17 @@
       "activity": {
         "source": "public-page",
         "canonical": "anomalyco/opencode",
-        "stars": 223175,
-        "forks": 29935,
-        "watchers": 861,
-        "openIssues": 3816,
+        "stars": 228154,
+        "forks": 30976,
+        "watchers": 875,
+        "openIssues": 3986,
         "hasIssues": true,
-        "contributors": 1071,
-        "commits": 21737,
+        "contributors": 1097,
+        "commits": 23031,
         "created": "2025-04-30",
-        "pushed": "2026-10-30",
+        "pushed": "2026-11-20",
         "archived": false,
-        "ageDays": 549,
+        "ageDays": 570,
         "flags": []
       }
     },
@@ -1328,8 +1327,7 @@
       "by": "human review",
       "date": "2026-09-27",
       "note": "Datadog's RCE finding is GHSA-632h-h47v-g4x4, fixed in 1.18.22; the latest release is 1.18.32."
-    },
-    "rechecked": "2026-11-06"
+    }
   },
   "anthropics/claude-code": {
     "repo": "anthropics/claude-code",
@@ -1848,11 +1846,12 @@
       "by": "human review",
       "date": "2026-09-27",
       "note": "The flagged hits are about Anthropic's separate skill scanner and a third party impersonating Anthropic, not this repo."
-    }
+    },
+    "rechecked": "2026-11-20"
   },
   "antirez/ds4": {
     "repo": "antirez/ds4",
-    "checked": "2026-10-30",
+    "checked": "2026-11-20",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -1883,25 +1882,24 @@
       "activity": {
         "source": "public-page",
         "canonical": "antirez/ds4",
-        "stars": 24155,
-        "forks": 2348,
+        "stars": 24413,
+        "forks": 2384,
         "watchers": 174,
-        "openIssues": 854,
+        "openIssues": 878,
         "hasIssues": true,
-        "contributors": 56,
-        "commits": 829,
+        "contributors": 69,
+        "commits": 1073,
         "created": "2026-05-06",
-        "pushed": "2026-10-21",
+        "pushed": "2026-11-03",
         "archived": false,
-        "ageDays": 178,
+        "ageDays": 199,
         "flags": []
       }
-    },
-    "rechecked": "2026-11-06"
+    }
   },
   "anywhere-labs/dsh-desktop": {
     "repo": "anywhere-labs/dsh-desktop",
-    "checked": "2026-10-30",
+    "checked": "2026-11-20",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -1909,7 +1907,7 @@
         "source": "public-page",
         "url": "https://github.com/anywhere-labs/dsh-desktop/security/advisories",
         "count": 0,
-        "latestRelease": "2.0.21",
+        "latestRelease": "2.0.24",
         "items": []
       },
       "searches": {
@@ -1932,17 +1930,17 @@
       "activity": {
         "source": "public-page",
         "canonical": "anywhere-labs/dsh-desktop",
-        "stars": 34120,
-        "forks": 1553,
-        "watchers": 73,
-        "openIssues": 400,
+        "stars": 36484,
+        "forks": 1657,
+        "watchers": 80,
+        "openIssues": 395,
         "hasIssues": true,
-        "contributors": 47,
-        "commits": 13871,
+        "contributors": 50,
+        "commits": 14015,
         "created": "2026-08-13",
-        "pushed": "2026-10-30",
+        "pushed": "2026-11-20",
         "archived": false,
-        "ageDays": 79,
+        "ageDays": 100,
         "flags": []
       }
     },
@@ -1950,8 +1948,7 @@
       "by": "human review",
       "date": "2026-09-27",
       "note": "The flagged hit was an inspect.software health report: 81/100, Excellent."
-    },
-    "rechecked": "2026-11-06"
+    }
   },
   "apache/superset": {
     "repo": "apache/superset",
@@ -2410,7 +2407,7 @@
   },
   "BigPizzaV3/CodexPlusPlus": {
     "repo": "BigPizzaV3/CodexPlusPlus",
-    "checked": "2026-10-30",
+    "checked": "2026-11-20",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -2418,7 +2415,7 @@
         "source": "public-page",
         "url": "https://github.com/BigPizzaV3/CodexPlusPlus/security/advisories",
         "count": 0,
-        "latestRelease": "2.1.4",
+        "latestRelease": "2.8.0",
         "items": []
       },
       "searches": {
@@ -2441,25 +2438,24 @@
       "activity": {
         "source": "public-page",
         "canonical": "BigPizzaV3/CodexPlusPlus",
-        "stars": 32744,
-        "forks": 2109,
-        "watchers": 68,
-        "openIssues": 52,
+        "stars": 33253,
+        "forks": 2178,
+        "watchers": 70,
+        "openIssues": 69,
         "hasIssues": true,
-        "contributors": 101,
-        "commits": 2299,
+        "contributors": 114,
+        "commits": 3302,
         "created": "2026-05-06",
-        "pushed": "2026-10-30",
+        "pushed": "2026-11-19",
         "archived": false,
-        "ageDays": 178,
+        "ageDays": 199,
         "flags": []
       }
-    },
-    "rechecked": "2026-11-06"
+    }
   },
   "bilawalsidhu/gods-eye-view": {
     "repo": "bilawalsidhu/gods-eye-view",
-    "checked": "2026-10-30",
+    "checked": "2026-11-20",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -2490,17 +2486,17 @@
       "activity": {
         "source": "public-page",
         "canonical": "bilawalsidhu/gods-eye-view",
-        "stars": 61322,
-        "forks": 11978,
-        "watchers": 1111,
-        "openIssues": 442,
+        "stars": 66052,
+        "forks": 13079,
+        "watchers": 1174,
+        "openIssues": 431,
         "hasIssues": true,
-        "contributors": 125,
-        "commits": 2340,
+        "contributors": 144,
+        "commits": 5210,
         "created": "2026-06-22",
-        "pushed": "2026-10-30",
+        "pushed": "2026-11-20",
         "archived": false,
-        "ageDays": 131,
+        "ageDays": 152,
         "flags": []
       }
     },
@@ -2508,8 +2504,7 @@
       "by": "human review",
       "date": "2026-09-27",
       "note": "The flagged hit was the repo's own SECURITY.md."
-    },
-    "rechecked": "2026-11-06"
+    }
   },
   "assafelovic/gpt-researcher": {
     "repo": "assafelovic/gpt-researcher",
@@ -2696,7 +2691,7 @@
   },
   "browser-use/jev-ultrafast": {
     "repo": "browser-use/jev-ultrafast",
-    "checked": "2026-10-30",
+    "checked": "2026-11-20",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -2727,27 +2722,27 @@
       "activity": {
         "source": "public-page",
         "canonical": "browser-use/jev-ultrafast",
-        "stars": 23919,
-        "forks": 1834,
-        "watchers": 59,
-        "openIssues": 212,
+        "stars": 24691,
+        "forks": 1893,
+        "watchers": 57,
+        "openIssues": 210,
         "hasIssues": true,
-        "contributors": 1,
-        "commits": 3,
+        "contributors": 2,
+        "commits": 5,
         "created": "2026-09-16",
-        "pushed": "2026-09-18",
+        "pushed": "2026-11-11",
         "archived": false,
-        "ageDays": 45,
+        "ageDays": 66,
         "flags": [
-          "23919 stars on 1 contributor(s)",
-          "23919 stars on only 3 commit(s)"
+          "24691 stars on 2 contributor(s)",
+          "24691 stars on only 5 commit(s)"
         ]
       }
     },
     "auto": {
       "verdict": "REVIEW",
       "reasons": [
-        "activity: 23919 stars on 1 contributor(s); 23919 stars on only 3 commit(s)"
+        "activity: 24691 stars on 2 contributor(s); 24691 stars on only 5 commit(s)"
       ]
     },
     "settled": {
@@ -2755,13 +2750,12 @@
       "date": "2026-09-27",
       "note": "Company code drop from Browser Use (1 contributor, 3 commits); findarepo's star check says it looks organic. Flag named on the page. Sep 27 review of a Hacker News claim that its browser component leaks data to PostHog: browser-harness 0.1.13 (which it installs) uploads the full task script (up to 20,000 characters) and the end of the output to PostHog from its own command line tool, on by default, not mentioned in its README; jev-ultrafast only uses the library parts (admin.ensure_daemon, helpers.cdp), which contain no analytics code, so its own runs send nothing there. Named as a watch-out on the page, with the off switch.",
       "reasons": [],
-      "carried": "2026-10-30"
-    },
-    "rechecked": "2026-11-06"
+      "carried": "2026-11-20"
+    }
   },
   "bytedance/deer-flow": {
     "repo": "bytedance/deer-flow",
-    "checked": "2026-10-30",
+    "checked": "2026-11-20",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -2769,7 +2763,7 @@
         "source": "public-page",
         "url": "https://github.com/bytedance/deer-flow/security/advisories",
         "count": 0,
-        "latestRelease": "2.1.0",
+        "latestRelease": "2.2.0",
         "items": []
       },
       "searches": {
@@ -2792,17 +2786,17 @@
       "activity": {
         "source": "public-page",
         "canonical": "bytedance/deer-flow",
-        "stars": 84715,
-        "forks": 11880,
-        "watchers": 329,
-        "openIssues": 990,
+        "stars": 85542,
+        "forks": 12077,
+        "watchers": 335,
+        "openIssues": 1148,
         "hasIssues": true,
-        "contributors": 632,
-        "commits": 4592,
+        "contributors": 687,
+        "commits": 4901,
         "created": "2025-05-07",
-        "pushed": "2026-10-30",
+        "pushed": "2026-11-20",
         "archived": false,
-        "ageDays": 542,
+        "ageDays": 563,
         "flags": []
       }
     },
@@ -2810,12 +2804,11 @@
       "by": "human review",
       "date": "2026-09-27",
       "note": "All three advisories are fixed. The XSS fix (PR #1389, merged Mar 26) is in v2.1.0 through its merge commit."
-    },
-    "rechecked": "2026-11-06"
+    }
   },
   "cloudflare/security-audit-skill": {
     "repo": "cloudflare/security-audit-skill",
-    "checked": "2026-10-30",
+    "checked": "2026-11-20",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -2846,35 +2839,34 @@
       "activity": {
         "source": "public-page",
         "canonical": "cloudflare/security-audit-skill",
-        "stars": 53385,
-        "forks": 3433,
-        "watchers": 202,
-        "openIssues": 103,
+        "stars": 76058,
+        "forks": 5115,
+        "watchers": 261,
+        "openIssues": 136,
         "hasIssues": true,
         "contributors": 3,
         "commits": 14,
         "created": "2026-06-18",
         "pushed": "2026-09-14",
         "archived": false,
-        "ageDays": 135,
+        "ageDays": 156,
         "flags": [
-          "53385 stars on only 14 commit(s)"
+          "76058 stars on only 14 commit(s)"
         ]
       }
     },
     "auto": {
       "verdict": "REVIEW",
       "reasons": [
-        "activity: 53385 stars on only 14 commit(s)"
+        "activity: 76058 stars on only 14 commit(s)"
       ]
     },
     "settled": {
       "by": "human review",
       "date": "2026-09-27",
       "note": "Official Cloudflare repo; 22K stars on 14 commits (squashed history). Flag named on the page.",
-      "carried": "2026-10-30"
-    },
-    "rechecked": "2026-11-06"
+      "carried": "2026-11-20"
+    }
   },
   "CherryHQ/cherry-studio": {
     "repo": "CherryHQ/cherry-studio",
@@ -3025,7 +3017,7 @@
   },
   "cloudflare/computer": {
     "repo": "cloudflare/computer",
-    "checked": "2026-10-30",
+    "checked": "2026-11-20",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -3033,7 +3025,7 @@
         "source": "public-page",
         "url": "https://github.com/cloudflare/computer/security/advisories",
         "count": 0,
-        "latestRelease": "0.8.0",
+        "latestRelease": "0.11.4",
         "items": []
       },
       "searches": {
@@ -3056,17 +3048,17 @@
       "activity": {
         "source": "public-page",
         "canonical": "cloudflare/computer",
-        "stars": 9754,
-        "forks": 577,
+        "stars": 9938,
+        "forks": 592,
         "watchers": 27,
-        "openIssues": 29,
+        "openIssues": 17,
         "hasIssues": true,
-        "contributors": 10,
-        "commits": 916,
+        "contributors": 11,
+        "commits": 978,
         "created": "2026-06-05",
-        "pushed": "2026-10-28",
+        "pushed": "2026-11-19",
         "archived": false,
-        "ageDays": 148,
+        "ageDays": 169,
         "flags": []
       }
     },
@@ -3074,12 +3066,11 @@
       "by": "human review",
       "date": "2026-09-27",
       "note": "The flagged hit was an unrelated Malwarebytes report on fake Cloudflare verification pages."
-    },
-    "rechecked": "2026-11-06"
+    }
   },
   "cobusgreyling/loop-engineering": {
     "repo": "cobusgreyling/loop-engineering",
-    "checked": "2026-10-30",
+    "checked": "2026-11-20",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -3110,17 +3101,17 @@
       "activity": {
         "source": "public-page",
         "canonical": "cobusgreyling/loop-engineering",
-        "stars": 11669,
-        "forks": 1572,
-        "watchers": 71,
-        "openIssues": 18,
+        "stars": 11810,
+        "forks": 1584,
+        "watchers": 72,
+        "openIssues": 23,
         "hasIssues": true,
-        "contributors": 41,
-        "commits": 620,
+        "contributors": 42,
+        "commits": 678,
         "created": "2026-06-09",
-        "pushed": "2026-10-30",
+        "pushed": "2026-11-20",
         "archived": false,
-        "ageDays": 144,
+        "ageDays": 165,
         "flags": []
       }
     },
@@ -3128,8 +3119,7 @@
       "by": "human review",
       "date": "2026-09-27",
       "note": "The flagged hits were the repo's own SECURITY.md and a skill listing."
-    },
-    "rechecked": "2026-11-06"
+    }
   },
   "codecrafters-io/build-your-own-x": {
     "repo": "codecrafters-io/build-your-own-x",
@@ -4161,7 +4151,7 @@
   },
   "D4Vinci/Scrapling": {
     "repo": "D4Vinci/Scrapling",
-    "checked": "2026-10-30",
+    "checked": "2026-11-20",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -4169,7 +4159,7 @@
         "source": "public-page",
         "url": "https://github.com/D4Vinci/Scrapling/security/advisories",
         "count": 0,
-        "latestRelease": "0.5.0",
+        "latestRelease": "0.5.1",
         "items": []
       },
       "searches": {
@@ -4192,17 +4182,17 @@
       "activity": {
         "source": "public-page",
         "canonical": "D4Vinci/Scrapling",
-        "stars": 90389,
-        "forks": 9358,
-        "watchers": 321,
-        "openIssues": 22,
+        "stars": 104561,
+        "forks": 10935,
+        "watchers": 352,
+        "openIssues": 24,
         "hasIssues": true,
-        "contributors": 47,
-        "commits": 1784,
+        "contributors": 59,
+        "commits": 1828,
         "created": "2024-10-13",
-        "pushed": "2026-10-29",
+        "pushed": "2026-11-17",
         "archived": false,
-        "ageDays": 748,
+        "ageDays": 769,
         "flags": []
       }
     },
@@ -4210,12 +4200,11 @@
       "by": "human review",
       "date": "2026-09-27",
       "note": "The flagged hit was the project's own README; no advisories and no reports."
-    },
-    "rechecked": "2026-11-06"
+    }
   },
   "CopilotKit/OpenBot": {
     "repo": "CopilotKit/OpenBot",
-    "checked": "2026-10-30",
+    "checked": "2026-11-20",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -4223,7 +4212,7 @@
         "source": "public-page",
         "url": "https://github.com/CopilotKit/OpenBot/security/advisories",
         "count": 0,
-        "latestRelease": "0.2.0",
+        "latestRelease": "1.1.1",
         "items": []
       },
       "searches": {
@@ -4246,25 +4235,24 @@
       "activity": {
         "source": "public-page",
         "canonical": "CopilotKit/OpenBot",
-        "stars": 8463,
-        "forks": 1072,
-        "watchers": 33,
-        "openIssues": 53,
+        "stars": 13020,
+        "forks": 1623,
+        "watchers": 47,
+        "openIssues": 166,
         "hasIssues": true,
-        "contributors": 47,
-        "commits": 592,
+        "contributors": 58,
+        "commits": 1354,
         "created": "2026-08-17",
-        "pushed": "2026-10-30",
+        "pushed": "2026-11-20",
         "archived": false,
-        "ageDays": 75,
+        "ageDays": 96,
         "flags": []
       }
-    },
-    "rechecked": "2026-11-06"
+    }
   },
   "deeplethe/utopia": {
     "repo": "deeplethe/utopia",
-    "checked": "2026-10-30",
+    "checked": "2026-11-20",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -4295,21 +4283,20 @@
       "activity": {
         "source": "public-page",
         "canonical": "deeplethe/utopia",
-        "stars": 8634,
-        "forks": 1182,
-        "watchers": 393,
-        "openIssues": 76,
+        "stars": 8738,
+        "forks": 1193,
+        "watchers": 392,
+        "openIssues": 71,
         "hasIssues": true,
-        "contributors": 37,
-        "commits": 927,
+        "contributors": 42,
+        "commits": 1039,
         "created": "2026-08-07",
-        "pushed": "2026-10-20",
+        "pushed": "2026-11-16",
         "archived": false,
-        "ageDays": 85,
+        "ageDays": 106,
         "flags": []
       }
-    },
-    "rechecked": "2026-11-06"
+    }
   },
   "deepseek-ai/deepseek-harness": {
     "repo": "deepseek-ai/deepseek-harness",
@@ -4560,20 +4547,77 @@
       "by": "human review",
       "date": "2026-09-27",
       "note": "Issue #199 flags a caret range on @modelcontextprotocol/sdk (^1.19.0); fresh installs resolve to the patched 1.26+. Issue #735 is about a trojanized clone by another account, not this repo."
-    }
+    },
+    "rechecked": "2026-11-20"
   },
   "DeusData/codebase-memory-mcp": {
     "repo": "DeusData/codebase-memory-mcp",
-    "checked": "2026-10-30",
+    "checked": "2026-11-20",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
       "advisories": {
         "source": "public-page",
         "url": "https://github.com/DeusData/codebase-memory-mcp/security/advisories",
-        "count": 0,
+        "count": 5,
         "latestRelease": "0.12.1",
-        "items": []
+        "items": [
+          {
+            "ghsa": "GHSA-cjhf-76h2-4hwg",
+            "cve": "CVE-2026-114499",
+            "severity": "moderate",
+            "published": "2026-11-17",
+            "summary": "Catastrophic backtracking in .gitignore glob matching lets a repository stall the indexer",
+            "patched": "0.10.0",
+            "openPackages": [],
+            "status": "patched",
+            "latestPublished": "0.12.1"
+          },
+          {
+            "ghsa": "GHSA-r2qv-x3rg-p49m",
+            "cve": "CVE-2026-114497",
+            "severity": "moderate",
+            "published": "2026-11-17",
+            "summary": "UI process-kill route skipped the ownership check on Windows, allowing termination of arbitrary processes",
+            "patched": "0.9.1-rc.1",
+            "openPackages": [],
+            "status": "patched",
+            "latestPublished": "0.12.1"
+          },
+          {
+            "ghsa": "GHSA-2vj2-hwgx-6f23",
+            "cve": "CVE-2026-114496",
+            "severity": "moderate",
+            "published": "2026-11-17",
+            "summary": "git option injection through base_branch in detect_changes allows writing a file outside the project",
+            "patched": "0.9.0",
+            "openPackages": [],
+            "status": "patched",
+            "latestPublished": "0.12.1"
+          },
+          {
+            "ghsa": "GHSA-8xwq-xv2x-853r",
+            "cve": "CVE-2026-114495",
+            "severity": "high",
+            "published": "2026-11-17",
+            "summary": "Heap buffer overflow on artifact import via int-truncated decompression capacity",
+            "patched": "0.9.0",
+            "openPackages": [],
+            "status": "patched",
+            "latestPublished": "0.12.1"
+          },
+          {
+            "ghsa": "GHSA-vpgh-g3jg-ggx9",
+            "cve": "CVE-2026-114494",
+            "severity": "high",
+            "published": "2026-11-17",
+            "summary": "Stack out-of-bounds write in query_graph projection handling",
+            "patched": "0.9.0",
+            "openPackages": [],
+            "status": "patched",
+            "latestPublished": "0.12.1"
+          }
+        ]
       },
       "searches": {
         "engine": "hn+nvd",
@@ -4595,17 +4639,17 @@
       "activity": {
         "source": "public-page",
         "canonical": "DeusData/codebase-memory-mcp",
-        "stars": 47829,
-        "forks": 3934,
-        "watchers": 164,
-        "openIssues": 591,
+        "stars": 48912,
+        "forks": 4066,
+        "watchers": 168,
+        "openIssues": 581,
         "hasIssues": true,
-        "contributors": 226,
-        "commits": 4819,
+        "contributors": 252,
+        "commits": 5660,
         "created": "2026-02-24",
-        "pushed": "2026-10-29",
+        "pushed": "2026-11-19",
         "archived": false,
-        "ageDays": 249,
+        "ageDays": 270,
         "flags": []
       }
     },
@@ -4613,12 +4657,11 @@
       "by": "human review",
       "date": "2026-09-27",
       "note": "The 'Trojan' hits are the README's documented Microsoft Defender false positive (61 of ~62 engines clean); no advisories."
-    },
-    "rechecked": "2026-11-06"
+    }
   },
   "dagger/dagger": {
     "repo": "dagger/dagger",
-    "checked": "2026-10-30",
+    "checked": "2026-11-20",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -4626,7 +4669,7 @@
         "source": "public-page",
         "url": "https://github.com/dagger/dagger/security/advisories",
         "count": 0,
-        "latestRelease": "0.21.11",
+        "latestRelease": "0.21.12",
         "items": []
       },
       "searches": {
@@ -4698,17 +4741,17 @@
       "activity": {
         "source": "public-page",
         "canonical": "dagger/dagger",
-        "stars": 16550,
-        "forks": 942,
-        "watchers": 224,
-        "openIssues": 250,
+        "stars": 16636,
+        "forks": 961,
+        "watchers": 225,
+        "openIssues": 279,
         "hasIssues": true,
-        "contributors": 316,
-        "commits": 15888,
+        "contributors": 318,
+        "commits": 17458,
         "created": "2019-11-20",
-        "pushed": "2026-10-30",
+        "pushed": "2026-11-20",
         "archived": false,
-        "ageDays": 2537,
+        "ageDays": 2558,
         "flags": []
       }
     },
@@ -4725,9 +4768,8 @@
       "reasons": [
         "1 report(s) to read"
       ],
-      "carried": "2026-10-30"
-    },
-    "rechecked": "2026-11-06"
+      "carried": "2026-11-20"
+    }
   },
   "Dokploy/dokploy": {
     "repo": "Dokploy/dokploy",
@@ -6446,7 +6488,7 @@
   },
   "drumih/turbo-fieldfare": {
     "repo": "drumih/turbo-fieldfare",
-    "checked": "2026-10-30",
+    "checked": "2026-11-20",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -6454,7 +6496,7 @@
         "source": "public-page",
         "url": "https://github.com/drumih/turbo-fieldfare/security/advisories",
         "count": 0,
-        "latestRelease": "0.9.4",
+        "latestRelease": "0.10.0",
         "items": []
       },
       "searches": {
@@ -6477,39 +6519,38 @@
       "activity": {
         "source": "public-page",
         "canonical": "drumih/turbo-fieldfare",
-        "stars": 7093,
-        "forks": 462,
-        "watchers": 36,
+        "stars": 7430,
+        "forks": 483,
+        "watchers": 35,
         "openIssues": 57,
         "hasIssues": true,
-        "contributors": 1,
-        "commits": 52,
+        "contributors": 2,
+        "commits": 54,
         "created": "2026-07-17",
-        "pushed": "2026-10-26",
+        "pushed": "2026-11-14",
         "archived": false,
-        "ageDays": 106,
+        "ageDays": 127,
         "flags": [
-          "7093 stars on 1 contributor(s)"
+          "7430 stars on 2 contributor(s)"
         ]
       }
     },
     "auto": {
       "verdict": "REVIEW",
       "reasons": [
-        "activity: 7093 stars on 1 contributor(s)"
+        "activity: 7430 stars on 2 contributor(s)"
       ]
     },
     "settled": {
       "by": "human review",
       "date": "2026-09-27",
       "note": "The flagged hits were the repo's own security policy. Solo project (1 contributor); flag named on the page.",
-      "carried": "2026-10-30"
-    },
-    "rechecked": "2026-11-06"
+      "carried": "2026-11-20"
+    }
   },
   "Egonex-AI/Understand-Anything": {
     "repo": "Egonex-AI/Understand-Anything",
-    "checked": "2026-10-30",
+    "checked": "2026-11-20",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -6517,7 +6558,7 @@
         "source": "public-page",
         "url": "https://github.com/Egonex-AI/Understand-Anything/security/advisories",
         "count": 0,
-        "latestRelease": "2.9.0",
+        "latestRelease": "2.9.8",
         "items": []
       },
       "searches": {
@@ -6528,7 +6569,7 @@
           "Egonex-AI/Understand-Anything malware",
           "Egonex-AI/Understand-Anything scam"
         ],
-        "results": 16,
+        "results": 15,
         "errors": 0,
         "hits": [],
         "fallbacks": 4,
@@ -6540,21 +6581,20 @@
       "activity": {
         "source": "public-page",
         "canonical": "Egonex-AI/Understand-Anything",
-        "stars": 88988,
-        "forks": 7542,
-        "watchers": 278,
-        "openIssues": 337,
+        "stars": 93400,
+        "forks": 7969,
+        "watchers": 291,
+        "openIssues": 371,
         "hasIssues": true,
-        "contributors": 69,
-        "commits": 866,
+        "contributors": 73,
+        "commits": 902,
         "created": "2026-03-15",
-        "pushed": "2026-10-26",
+        "pushed": "2026-11-18",
         "archived": false,
-        "ageDays": 230,
+        "ageDays": 251,
         "flags": []
       }
-    },
-    "rechecked": "2026-11-06"
+    }
   },
   "dzhng/deep-research": {
     "repo": "dzhng/deep-research",
@@ -6859,7 +6899,8 @@
         "ageDays": 200,
         "flags": []
       }
-    }
+    },
+    "rechecked": "2026-11-20"
   },
   "excalidraw/excalidraw": {
     "repo": "excalidraw/excalidraw",
@@ -7024,7 +7065,7 @@
   },
   "FareedKhan-dev/kimi-k3-in-c": {
     "repo": "FareedKhan-dev/kimi-k3-in-c",
-    "checked": "2026-10-30",
+    "checked": "2026-11-20",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -7032,7 +7073,7 @@
         "source": "public-page",
         "url": "https://github.com/FareedKhan-dev/kimi-k3-in-c/security/advisories",
         "count": 0,
-        "latestRelease": "1.1.0",
+        "latestRelease": "2.0.0",
         "items": []
       },
       "searches": {
@@ -7055,21 +7096,20 @@
       "activity": {
         "source": "public-page",
         "canonical": "FareedKhan-dev/kimi-k3-in-c",
-        "stars": 9246,
-        "forks": 1509,
-        "watchers": 81,
-        "openIssues": 4,
+        "stars": 12487,
+        "forks": 1932,
+        "watchers": 109,
+        "openIssues": 6,
         "hasIssues": true,
-        "contributors": 9,
-        "commits": 98,
+        "contributors": 13,
+        "commits": 143,
         "created": "2026-08-01",
-        "pushed": "2026-10-02",
+        "pushed": "2026-11-16",
         "archived": false,
-        "ageDays": 91,
+        "ageDays": 112,
         "flags": []
       }
-    },
-    "rechecked": "2026-11-06"
+    }
   },
   "farion1231/cc-switch": {
     "repo": "farion1231/cc-switch",
@@ -7156,7 +7196,7 @@
   },
   "firecrawl/anydoc": {
     "repo": "firecrawl/anydoc",
-    "checked": "2026-10-30",
+    "checked": "2026-11-20",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -7164,7 +7204,7 @@
         "source": "public-page",
         "url": "https://github.com/firecrawl/anydoc/security/advisories",
         "count": 0,
-        "latestRelease": "0.2.4",
+        "latestRelease": "0.2.5",
         "items": []
       },
       "searches": {
@@ -7187,21 +7227,20 @@
       "activity": {
         "source": "public-page",
         "canonical": "firecrawl/anydoc",
-        "stars": 23250,
-        "forks": 1505,
-        "watchers": 57,
-        "openIssues": 126,
+        "stars": 23630,
+        "forks": 1540,
+        "watchers": 56,
+        "openIssues": 139,
         "hasIssues": true,
-        "contributors": 11,
-        "commits": 134,
+        "contributors": 12,
+        "commits": 137,
         "created": "2026-08-03",
-        "pushed": "2026-10-23",
+        "pushed": "2026-11-18",
         "archived": false,
-        "ageDays": 89,
+        "ageDays": 110,
         "flags": []
       }
-    },
-    "rechecked": "2026-11-06"
+    }
   },
   "firecrawl/firecrawl": {
     "repo": "firecrawl/firecrawl",
@@ -7414,7 +7453,7 @@
   },
   "FlashML-org/FreeToken": {
     "repo": "FlashML-org/FreeToken",
-    "checked": "2026-10-30",
+    "checked": "2026-11-20",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -7422,7 +7461,7 @@
         "source": "public-page",
         "url": "https://github.com/FlashML-org/FreeToken/security/advisories",
         "count": 0,
-        "latestRelease": "0.2.1",
+        "latestRelease": "0.2.2",
         "items": []
       },
       "searches": {
@@ -7445,21 +7484,20 @@
       "activity": {
         "source": "public-page",
         "canonical": "FlashML-org/FreeToken",
-        "stars": 14830,
-        "forks": 1503,
-        "watchers": 97,
-        "openIssues": 470,
+        "stars": 17333,
+        "forks": 1721,
+        "watchers": 106,
+        "openIssues": 485,
         "hasIssues": true,
-        "contributors": 28,
-        "commits": 195,
+        "contributors": 32,
+        "commits": 239,
         "created": "2026-07-20",
-        "pushed": "2026-10-30",
+        "pushed": "2026-11-19",
         "archived": false,
-        "ageDays": 103,
+        "ageDays": 124,
         "flags": []
       }
-    },
-    "rechecked": "2026-11-06"
+    }
   },
   "frappe/erpnext": {
     "repo": "frappe/erpnext",
@@ -8996,7 +9034,7 @@
   },
   "freqtrade/freqtrade": {
     "repo": "freqtrade/freqtrade",
-    "checked": "2026-10-30",
+    "checked": "2026-11-20",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -9027,21 +9065,20 @@
       "activity": {
         "source": "public-page",
         "canonical": "freqtrade/freqtrade",
-        "stars": 56158,
-        "forks": 11615,
-        "watchers": 778,
-        "openIssues": 26,
+        "stars": 57093,
+        "forks": 11786,
+        "watchers": 781,
+        "openIssues": 25,
         "hasIssues": true,
-        "contributors": 350,
-        "commits": 33349,
+        "contributors": 351,
+        "commits": 33453,
         "created": "2017-05-17",
-        "pushed": "2026-10-30",
+        "pushed": "2026-11-19",
         "archived": false,
-        "ageDays": 3454,
+        "ageDays": 3475,
         "flags": []
       }
-    },
-    "rechecked": "2026-11-06"
+    }
   },
   "garrytan/gstack": {
     "repo": "garrytan/gstack",
@@ -9107,7 +9144,7 @@
   },
   "genspark-ai/GenOffice": {
     "repo": "genspark-ai/GenOffice",
-    "checked": "2026-10-30",
+    "checked": "2026-11-20",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -9115,7 +9152,7 @@
         "source": "public-page",
         "url": "https://github.com/genspark-ai/GenOffice/security/advisories",
         "count": 0,
-        "latestRelease": "0.12.115",
+        "latestRelease": "0.13.615",
         "items": []
       },
       "searches": {
@@ -9126,7 +9163,7 @@
           "genspark-ai/GenOffice malware",
           "genspark-ai/GenOffice scam"
         ],
-        "results": 1,
+        "results": 0,
         "errors": 0,
         "hits": [],
         "fallbacks": 4,
@@ -9138,25 +9175,24 @@
       "activity": {
         "source": "public-page",
         "canonical": "genspark-ai/genoffice",
-        "stars": 11354,
-        "forks": 1572,
-        "watchers": 58,
-        "openIssues": 67,
+        "stars": 12676,
+        "forks": 1767,
+        "watchers": 63,
+        "openIssues": 112,
         "hasIssues": true,
-        "contributors": 61,
-        "commits": 1116,
+        "contributors": 84,
+        "commits": 1473,
         "created": "2026-07-31",
-        "pushed": "2026-10-30",
+        "pushed": "2026-11-20",
         "archived": false,
-        "ageDays": 92,
+        "ageDays": 113,
         "flags": []
       }
-    },
-    "rechecked": "2026-11-06"
+    }
   },
   "github/spec-kit": {
     "repo": "github/spec-kit",
-    "checked": "2026-10-30",
+    "checked": "2026-11-20",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -9164,7 +9200,7 @@
         "source": "public-page",
         "url": "https://github.com/github/spec-kit/security/advisories",
         "count": 0,
-        "latestRelease": "1.2.5",
+        "latestRelease": "1.4.3",
         "items": []
       },
       "searches": {
@@ -9187,21 +9223,20 @@
       "activity": {
         "source": "public-page",
         "canonical": "github/spec-kit",
-        "stars": 144033,
-        "forks": 12902,
-        "watchers": 723,
-        "openIssues": 229,
+        "stars": 150771,
+        "forks": 13547,
+        "watchers": 746,
+        "openIssues": 220,
         "hasIssues": true,
-        "contributors": 339,
-        "commits": 2303,
+        "contributors": 355,
+        "commits": 2477,
         "created": "2025-08-21",
-        "pushed": "2026-10-29",
+        "pushed": "2026-11-19",
         "archived": false,
-        "ageDays": 436,
+        "ageDays": 457,
         "flags": []
       }
-    },
-    "rechecked": "2026-11-06"
+    }
   },
   "gitleaks/gitleaks": {
     "repo": "gitleaks/gitleaks",
@@ -9252,7 +9287,7 @@
   },
   "google-gemini/gemini-cli": {
     "repo": "google-gemini/gemini-cli",
-    "checked": "2026-10-30",
+    "checked": "2026-11-20",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -9260,7 +9295,7 @@
         "source": "public-page",
         "url": "https://github.com/google-gemini/gemini-cli/security/advisories",
         "count": 0,
-        "latestRelease": "0.66.0",
+        "latestRelease": "0.70.0",
         "items": []
       },
       "searches": {
@@ -9283,25 +9318,24 @@
       "activity": {
         "source": "public-page",
         "canonical": "google-gemini/gemini-cli",
-        "stars": 108626,
-        "forks": 14883,
-        "watchers": 591,
-        "openIssues": 773,
+        "stars": 108952,
+        "forks": 14966,
+        "watchers": 580,
+        "openIssues": 729,
         "hasIssues": true,
         "contributors": 701,
-        "commits": 6562,
+        "commits": 6638,
         "created": "2025-04-17",
-        "pushed": "2026-10-29",
+        "pushed": "2026-11-19",
         "archived": false,
-        "ageDays": 562,
+        "ageDays": 583,
         "flags": []
       }
-    },
-    "rechecked": "2026-11-06"
+    }
   },
   "google/artemis": {
     "repo": "google/artemis",
-    "checked": "2026-10-30",
+    "checked": "2026-11-20",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -9341,17 +9375,17 @@
       "activity": {
         "source": "public-page",
         "canonical": "google/artemis",
-        "stars": 15773,
-        "forks": 1733,
-        "watchers": 190,
-        "openIssues": 179,
+        "stars": 17814,
+        "forks": 1985,
+        "watchers": 231,
+        "openIssues": 191,
         "hasIssues": true,
         "contributors": 6,
         "commits": 121,
         "created": "2026-08-13",
         "pushed": "2026-09-29",
         "archived": false,
-        "ageDays": 79,
+        "ageDays": 100,
         "flags": []
       }
     },
@@ -9360,12 +9394,11 @@
       "date": "2026-09-27",
       "note": "The flagged hit was an unrelated Hacker News comment.",
       "carried": "2026-09-27"
-    },
-    "rechecked": "2026-11-06"
+    }
   },
   "googleworkspace/cli": {
     "repo": "googleworkspace/cli",
-    "checked": "2026-10-30",
+    "checked": "2026-11-20",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -9396,21 +9429,20 @@
       "activity": {
         "source": "public-page",
         "canonical": "googleworkspace/cli",
-        "stars": 32004,
-        "forks": 1967,
+        "stars": 32410,
+        "forks": 2000,
         "watchers": 96,
-        "openIssues": 138,
+        "openIssues": 139,
         "hasIssues": true,
-        "contributors": 46,
-        "commits": 283,
+        "contributors": 47,
+        "commits": 284,
         "created": "2026-03-02",
-        "pushed": "2026-03-31",
+        "pushed": "2026-10-30",
         "archived": false,
-        "ageDays": 243,
+        "ageDays": 264,
         "flags": []
       }
-    },
-    "rechecked": "2026-11-06"
+    }
   },
   "grafana/grafana": {
     "repo": "grafana/grafana",
@@ -9842,7 +9874,7 @@
   },
   "GrapesJS/grapesjs": {
     "repo": "GrapesJS/grapesjs",
-    "checked": "2026-10-30",
+    "checked": "2026-11-20",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -9850,7 +9882,7 @@
         "source": "public-page",
         "url": "https://github.com/GrapesJS/grapesjs/security/advisories",
         "count": 0,
-        "latestRelease": "0.23.8",
+        "latestRelease": "0.23.9",
         "items": []
       },
       "searches": {
@@ -9861,7 +9893,7 @@
           "GrapesJS/grapesjs malware",
           "GrapesJS/grapesjs scam"
         ],
-        "results": 14,
+        "results": 24,
         "errors": 0,
         "hits": [
           {
@@ -9931,21 +9963,20 @@
       "activity": {
         "source": "public-page",
         "canonical": "GrapesJS/grapesjs",
-        "stars": 26357,
-        "forks": 4649,
+        "stars": 26422,
+        "forks": 4653,
         "watchers": 466,
-        "openIssues": 37,
+        "openIssues": 36,
         "hasIssues": true,
         "contributors": 197,
-        "commits": 6277,
+        "commits": 6291,
         "created": "2016-01-22",
-        "pushed": "2026-10-21",
+        "pushed": "2026-11-13",
         "archived": false,
-        "ageDays": 3935,
+        "ageDays": 3956,
         "flags": []
       }
-    },
-    "rechecked": "2026-11-06"
+    }
   },
   "Graphify-Labs/graphify": {
     "repo": "Graphify-Labs/graphify",
@@ -10005,11 +10036,12 @@
         "ageDays": 218,
         "flags": []
       }
-    }
+    },
+    "rechecked": "2026-11-20"
   },
   "guillaumemeyer/watermarks-remover": {
     "repo": "guillaumemeyer/watermarks-remover",
-    "checked": "2026-10-30",
+    "checked": "2026-11-20",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -10040,34 +10072,66 @@
       "activity": {
         "source": "public-page",
         "canonical": "guillaumemeyer/watermarks-remover",
-        "stars": 25633,
-        "forks": 2919,
-        "watchers": 113,
-        "openIssues": 36,
+        "stars": 27876,
+        "forks": 3145,
+        "watchers": 124,
+        "openIssues": 55,
         "hasIssues": true,
         "contributors": 59,
-        "commits": 315,
+        "commits": 316,
         "created": "2026-08-11",
-        "pushed": "2026-10-21",
+        "pushed": "2026-11-01",
         "archived": false,
-        "ageDays": 81,
+        "ageDays": 102,
         "flags": []
       }
-    },
-    "rechecked": "2026-11-06"
+    }
   },
   "HKUDS/nanobot": {
     "repo": "HKUDS/nanobot",
-    "checked": "2026-10-30",
+    "checked": "2026-11-20",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
       "advisories": {
         "source": "public-page",
         "url": "https://github.com/HKUDS/nanobot/security/advisories",
-        "count": 5,
-        "latestRelease": "0.4.0",
+        "count": 8,
+        "latestRelease": "0.4.1",
         "items": [
+          {
+            "ghsa": "GHSA-mxwj-93g9-cc5r",
+            "cve": null,
+            "severity": "high",
+            "published": "2026-11-08",
+            "summary": "OpenAI Codex provider retries without TLS certificate verification",
+            "patched": "0.4.1",
+            "openPackages": [],
+            "status": "patched",
+            "latestPublished": "0.4.1"
+          },
+          {
+            "ghsa": "GHSA-hg87-wf6q-3m38",
+            "cve": "CVE-2026-121865",
+            "severity": "high",
+            "published": "2026-11-08",
+            "summary": "Standard WebSocket clients could select a workspace outside configured authority",
+            "patched": "0.4.1",
+            "openPackages": [],
+            "status": "patched",
+            "latestPublished": "0.4.1"
+          },
+          {
+            "ghsa": "GHSA-5v87-m222-qr94",
+            "cve": "CVE-2026-121864",
+            "severity": "high",
+            "published": "2026-11-08",
+            "summary": "Sandbox escape through caller-selected shell executable",
+            "patched": "0.4.1",
+            "openPackages": [],
+            "status": "patched",
+            "latestPublished": "0.4.1"
+          },
           {
             "ghsa": "GHSA-3f63-vcp3-hvqr",
             "cve": "CVE-2026-48716",
@@ -10077,7 +10141,7 @@
             "patched": ">= 0.1.5.post4",
             "openPackages": [],
             "status": "patched",
-            "latestPublished": "0.4.0"
+            "latestPublished": "0.4.1"
           },
           {
             "ghsa": "GHSA-v5j3-4q66-58cf",
@@ -10088,7 +10152,7 @@
             "patched": ">= 0.1.5",
             "openPackages": [],
             "status": "patched",
-            "latestPublished": "0.4.0"
+            "latestPublished": "0.4.1"
           },
           {
             "ghsa": "GHSA-g6cf-xjwr-pm77",
@@ -10099,7 +10163,7 @@
             "patched": ">= 0.1.4.post4",
             "openPackages": [],
             "status": "patched",
-            "latestPublished": "0.4.0"
+            "latestPublished": "0.4.1"
           },
           {
             "ghsa": "GHSA-4gmr-2vc8-7qh3",
@@ -10121,7 +10185,7 @@
             "patched": "0.3.0",
             "openPackages": [],
             "status": "patched",
-            "latestPublished": "0.4.0"
+            "latestPublished": "0.4.1"
           }
         ]
       },
@@ -10133,7 +10197,7 @@
           "HKUDS/nanobot malware",
           "HKUDS/nanobot scam"
         ],
-        "results": 18,
+        "results": 19,
         "errors": 0,
         "hits": [
           {
@@ -10252,17 +10316,17 @@
       "activity": {
         "source": "public-page",
         "canonical": "HKUDS/nanobot",
-        "stars": 49672,
-        "forks": 8699,
-        "watchers": 207,
-        "openIssues": 870,
+        "stars": 50222,
+        "forks": 8757,
+        "watchers": 211,
+        "openIssues": 872,
         "hasIssues": true,
-        "contributors": 452,
-        "commits": 5170,
+        "contributors": 465,
+        "commits": 5388,
         "created": "2026-02-01",
-        "pushed": "2026-10-30",
+        "pushed": "2026-11-20",
         "archived": false,
-        "ageDays": 272,
+        "ageDays": 293,
         "flags": []
       }
     },
@@ -10276,13 +10340,12 @@
       "by": "human review",
       "date": "2026-09-27",
       "note": "The flagged hits were unrelated Hacker News comments that use the word 'nanobot'.",
-      "carried": "2026-10-30"
-    },
-    "rechecked": "2026-11-06"
+      "carried": "2026-11-20"
+    }
   },
   "HKUDS/RAG-Anything": {
     "repo": "HKUDS/RAG-Anything",
-    "checked": "2026-10-30",
+    "checked": "2026-11-20",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -10313,21 +10376,20 @@
       "activity": {
         "source": "public-page",
         "canonical": "HKUDS/RAG-Anything",
-        "stars": 24307,
-        "forks": 2845,
-        "watchers": 119,
-        "openIssues": 97,
+        "stars": 24688,
+        "forks": 2894,
+        "watchers": 117,
+        "openIssues": 86,
         "hasIssues": true,
-        "contributors": 63,
-        "commits": 526,
+        "contributors": 72,
+        "commits": 574,
         "created": "2025-06-06",
-        "pushed": "2026-10-28",
+        "pushed": "2026-11-16",
         "archived": false,
-        "ageDays": 512,
+        "ageDays": 533,
         "flags": []
       }
-    },
-    "rechecked": "2026-11-06"
+    }
   },
   "huginn/huginn": {
     "repo": "huginn/huginn",
@@ -10870,11 +10932,12 @@
         "2 report(s) to read"
       ],
       "carried": "2026-11-06"
-    }
+    },
+    "rechecked": "2026-11-20"
   },
   "Human-Agent-Society/reef": {
     "repo": "Human-Agent-Society/reef",
-    "checked": "2026-10-30",
+    "checked": "2026-11-20",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -10905,25 +10968,24 @@
       "activity": {
         "source": "public-page",
         "canonical": "Human-Agent-Society/reef",
-        "stars": 7770,
-        "forks": 732,
-        "watchers": 522,
-        "openIssues": 130,
+        "stars": 7660,
+        "forks": 731,
+        "watchers": 507,
+        "openIssues": 144,
         "hasIssues": true,
-        "contributors": 48,
-        "commits": 603,
+        "contributors": 50,
+        "commits": 918,
         "created": "2026-08-31",
-        "pushed": "2026-10-30",
+        "pushed": "2026-11-20",
         "archived": false,
-        "ageDays": 61,
+        "ageDays": 82,
         "flags": []
       }
-    },
-    "rechecked": "2026-11-06"
+    }
   },
   "hypit-ai/hypit": {
     "repo": "hypit-ai/hypit",
-    "checked": "2026-10-30",
+    "checked": "2026-11-20",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -10931,7 +10993,7 @@
         "source": "public-page",
         "url": "https://github.com/hypit-ai/hypit/security/advisories",
         "count": 0,
-        "latestRelease": "0.3.1",
+        "latestRelease": "0.3.3",
         "items": []
       },
       "searches": {
@@ -10954,25 +11016,24 @@
       "activity": {
         "source": "public-page",
         "canonical": "hypit-ai/hypit",
-        "stars": 26748,
-        "forks": 3065,
-        "watchers": 53,
-        "openIssues": 77,
+        "stars": 30824,
+        "forks": 3642,
+        "watchers": 63,
+        "openIssues": 127,
         "hasIssues": true,
         "contributors": 25,
-        "commits": 1496,
+        "commits": 1506,
         "created": "2026-07-29",
-        "pushed": "2026-10-29",
+        "pushed": "2026-11-16",
         "archived": false,
-        "ageDays": 94,
+        "ageDays": 115,
         "flags": []
       }
-    },
-    "rechecked": "2026-11-06"
+    }
   },
   "img2threejs/img2threejs": {
     "repo": "img2threejs/img2threejs",
-    "checked": "2026-10-30",
+    "checked": "2026-11-20",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -10980,7 +11041,7 @@
         "source": "public-page",
         "url": "https://github.com/img2threejs/img2threejs/security/advisories",
         "count": 0,
-        "latestRelease": "2.0.0",
+        "latestRelease": "2.0.1",
         "items": []
       },
       "searches": {
@@ -11003,21 +11064,20 @@
       "activity": {
         "source": "public-page",
         "canonical": "img2threejs/img2threejs",
-        "stars": 19843,
-        "forks": 1666,
-        "watchers": 71,
-        "openIssues": 115,
+        "stars": 21665,
+        "forks": 1847,
+        "watchers": 73,
+        "openIssues": 123,
         "hasIssues": true,
         "contributors": 5,
-        "commits": 111,
+        "commits": 120,
         "created": "2026-07-15",
-        "pushed": "2026-10-27",
+        "pushed": "2026-11-05",
         "archived": false,
-        "ageDays": 108,
+        "ageDays": 129,
         "flags": []
       }
-    },
-    "rechecked": "2026-11-06"
+    }
   },
   "immich-app/immich": {
     "repo": "immich-app/immich",
@@ -11225,7 +11285,7 @@
   },
   "jaredpalmer/kev": {
     "repo": "jaredpalmer/kev",
-    "checked": "2026-10-30",
+    "checked": "2026-11-20",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -11244,7 +11304,7 @@
           "jaredpalmer/kev malware",
           "jaredpalmer/kev scam"
         ],
-        "results": 18,
+        "results": 15,
         "errors": 0,
         "hits": [],
         "fallbacks": 4,
@@ -11256,21 +11316,20 @@
       "activity": {
         "source": "public-page",
         "canonical": "jaredpalmer/kev",
-        "stars": 9712,
-        "forks": 666,
-        "watchers": 33,
-        "openIssues": 57,
+        "stars": 10071,
+        "forks": 690,
+        "watchers": 32,
+        "openIssues": 56,
         "hasIssues": true,
-        "contributors": 14,
-        "commits": 350,
+        "contributors": 15,
+        "commits": 354,
         "created": "2026-09-17",
-        "pushed": "2026-10-22",
+        "pushed": "2026-11-19",
         "archived": false,
-        "ageDays": 44,
+        "ageDays": 65,
         "flags": []
       }
-    },
-    "rechecked": "2026-11-06"
+    }
   },
   "jellyfin/jellyfin": {
     "repo": "jellyfin/jellyfin",
@@ -11574,7 +11633,7 @@
   },
   "JuliusBrussee/caveman": {
     "repo": "JuliusBrussee/caveman",
-    "checked": "2026-10-30",
+    "checked": "2026-11-20",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -11582,7 +11641,7 @@
         "source": "public-page",
         "url": "https://github.com/JuliusBrussee/caveman/security/advisories",
         "count": 0,
-        "latestRelease": "4.0.1",
+        "latestRelease": "4.1.0",
         "items": []
       },
       "searches": {
@@ -11605,21 +11664,20 @@
       "activity": {
         "source": "public-page",
         "canonical": "JuliusBrussee/caveman",
-        "stars": 116227,
-        "forks": 6722,
-        "watchers": 253,
-        "openIssues": 129,
+        "stars": 121684,
+        "forks": 7113,
+        "watchers": 260,
+        "openIssues": 108,
         "hasIssues": true,
-        "contributors": 124,
-        "commits": 1886,
+        "contributors": 139,
+        "commits": 2053,
         "created": "2026-04-04",
-        "pushed": "2026-10-25",
+        "pushed": "2026-11-17",
         "archived": false,
-        "ageDays": 210,
+        "ageDays": 231,
         "flags": []
       }
-    },
-    "rechecked": "2026-11-06"
+    }
   },
   "JustVugg/colibri": {
     "repo": "JustVugg/colibri",
@@ -12048,7 +12106,7 @@
   },
   "KeygraphHQ/shannon": {
     "repo": "KeygraphHQ/shannon",
-    "checked": "2026-10-30",
+    "checked": "2026-11-20",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -12056,7 +12114,7 @@
         "source": "public-page",
         "url": "https://github.com/KeygraphHQ/shannon/security/advisories",
         "count": 0,
-        "latestRelease": "3.5.0",
+        "latestRelease": "3.5.1",
         "items": []
       },
       "searches": {
@@ -12079,21 +12137,20 @@
       "activity": {
         "source": "public-page",
         "canonical": "KeygraphHQ/shannon",
-        "stars": 50503,
-        "forks": 5811,
-        "watchers": 233,
-        "openIssues": 29,
+        "stars": 52117,
+        "forks": 6099,
+        "watchers": 235,
+        "openIssues": 32,
         "hasIssues": true,
-        "contributors": 8,
-        "commits": 316,
+        "contributors": 9,
+        "commits": 330,
         "created": "2025-09-27",
-        "pushed": "2026-10-27",
+        "pushed": "2026-11-20",
         "archived": false,
-        "ageDays": 399,
+        "ageDays": 420,
         "flags": []
       }
-    },
-    "rechecked": "2026-11-06"
+    }
   },
   "kirodotdev/KiroCrew": {
     "repo": "kirodotdev/KiroCrew",
@@ -12380,11 +12437,12 @@
         "ageDays": 138,
         "flags": []
       }
-    }
+    },
+    "rechecked": "2026-11-20"
   },
   "lidge-jun/opencodex": {
     "repo": "lidge-jun/opencodex",
-    "checked": "2026-10-30",
+    "checked": "2026-11-20",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -12392,7 +12450,7 @@
         "source": "public-page",
         "url": "https://github.com/lidge-jun/opencodex/security/advisories",
         "count": 0,
-        "latestRelease": "2.94.0",
+        "latestRelease": "2.100.6",
         "items": []
       },
       "searches": {
@@ -12403,7 +12461,7 @@
           "lidge-jun/opencodex malware",
           "lidge-jun/opencodex scam"
         ],
-        "results": 20,
+        "results": 17,
         "errors": 0,
         "hits": [],
         "fallbacks": 4,
@@ -12415,25 +12473,24 @@
       "activity": {
         "source": "public-page",
         "canonical": "lidge-jun/opencodex",
-        "stars": 18054,
-        "forks": 1419,
-        "watchers": 25,
-        "openIssues": 91,
+        "stars": 18681,
+        "forks": 1537,
+        "watchers": 28,
+        "openIssues": 103,
         "hasIssues": true,
-        "contributors": 410,
-        "commits": 13377,
+        "contributors": 465,
+        "commits": 13915,
         "created": "2026-06-18",
-        "pushed": "2026-10-29",
+        "pushed": "2026-11-19",
         "archived": false,
-        "ageDays": 135,
+        "ageDays": 156,
         "flags": []
       }
-    },
-    "rechecked": "2026-11-06"
+    }
   },
   "lnkiai/m3e-canvas": {
     "repo": "lnkiai/m3e-canvas",
-    "checked": "2026-10-30",
+    "checked": "2026-11-20",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -12464,21 +12521,20 @@
       "activity": {
         "source": "public-page",
         "canonical": "lnkiai/m3e-canvas",
-        "stars": 9906,
-        "forks": 1090,
-        "watchers": 36,
-        "openIssues": 13,
+        "stars": 10671,
+        "forks": 1199,
+        "watchers": 42,
+        "openIssues": 12,
         "hasIssues": true,
-        "contributors": 17,
-        "commits": 213,
+        "contributors": 19,
+        "commits": 224,
         "created": "2026-09-02",
-        "pushed": "2026-10-22",
+        "pushed": "2026-11-17",
         "archived": false,
-        "ageDays": 59,
+        "ageDays": 80,
         "flags": []
       }
-    },
-    "rechecked": "2026-11-06"
+    }
   },
   "mattpocock/skills": {
     "repo": "mattpocock/skills",
@@ -12526,11 +12582,12 @@
         "ageDays": 277,
         "flags": []
       }
-    }
+    },
+    "rechecked": "2026-11-20"
   },
   "MemPalace/mempalace": {
     "repo": "MemPalace/mempalace",
-    "checked": "2026-10-30",
+    "checked": "2026-11-20",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -12538,7 +12595,7 @@
         "source": "public-page",
         "url": "https://github.com/MemPalace/mempalace/security/advisories",
         "count": 1,
-        "latestRelease": "3.11.0",
+        "latestRelease": "3.12.0",
         "items": [
           {
             "ghsa": "GHSA-7qpw-4fjh-7g82",
@@ -12549,7 +12606,7 @@
             "patched": "3.7.0",
             "openPackages": [],
             "status": "patched",
-            "latestPublished": "3.11.0"
+            "latestPublished": "3.12.0"
           }
         ]
       },
@@ -12590,17 +12647,17 @@
       "activity": {
         "source": "public-page",
         "canonical": "MemPalace/mempalace",
-        "stars": 60131,
-        "forks": 7615,
-        "watchers": 314,
-        "openIssues": 865,
+        "stars": 60638,
+        "forks": 7673,
+        "watchers": 308,
+        "openIssues": 833,
         "hasIssues": true,
-        "contributors": 172,
-        "commits": 2498,
+        "contributors": 191,
+        "commits": 2637,
         "created": "2026-04-05",
-        "pushed": "2026-10-25",
+        "pushed": "2026-11-19",
         "archived": false,
-        "ageDays": 209,
+        "ageDays": 230,
         "flags": []
       }
     },
@@ -12614,13 +12671,12 @@
       "by": "human review",
       "date": "2026-09-27",
       "note": "The malware warning concerns a fake domain impersonating the project (issue #326), not the repo. The 'scam' post is an April 2026 opinion about authorship, with no malicious code shown.",
-      "carried": "2026-10-30"
-    },
-    "rechecked": "2026-11-06"
+      "carried": "2026-11-20"
+    }
   },
   "Michael-A-Kuykendall/shimmy": {
     "repo": "Michael-A-Kuykendall/shimmy",
-    "checked": "2026-10-30",
+    "checked": "2026-11-20",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -12628,7 +12684,7 @@
         "source": "public-page",
         "url": "https://github.com/Michael-A-Kuykendall/shimmy/security/advisories",
         "count": 0,
-        "latestRelease": "2.6.5",
+        "latestRelease": "2.6.7",
         "items": []
       },
       "searches": {
@@ -12639,29 +12695,46 @@
           "Michael-A-Kuykendall/shimmy malware",
           "Michael-A-Kuykendall/shimmy scam"
         ],
-        "results": 10,
+        "results": 11,
         "errors": 0,
-        "hits": [],
+        "hits": [
+          {
+            "query": "Michael-A-Kuykendall/shimmy CVE database",
+            "title": "NVD - CVE-2026-125087",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125087",
+            "published": "2026-11-10",
+            "matched": "CVE-2026-125087",
+            "kind": "cve-record"
+          }
+        ],
         "fallbacks": 4,
         "nvd": {
-          "results": 0
+          "results": 1
         },
-        "cves": []
+        "cves": [
+          {
+            "id": "CVE-2026-125087",
+            "ghsa": "GHSA-h7qf-5c8w-fgjc",
+            "severity": "moderate",
+            "fix": "2.6.5",
+            "status": "patched"
+          }
+        ]
       },
       "activity": {
         "source": "public-page",
         "canonical": "Michael-A-Kuykendall/shimmy",
-        "stars": 6000,
-        "forks": 586,
-        "watchers": 42,
+        "stars": 6021,
+        "forks": 588,
+        "watchers": 41,
         "openIssues": 9,
         "hasIssues": true,
         "contributors": 6,
-        "commits": 209,
+        "commits": 281,
         "created": "2025-08-28",
-        "pushed": "2026-10-29",
+        "pushed": "2026-11-12",
         "archived": false,
-        "ageDays": 429,
+        "ageDays": 450,
         "flags": []
       }
     },
@@ -12670,8 +12743,7 @@
       "date": "2026-09-27",
       "note": "Solo project (1 contributor) with 5.9K stars; flag named on the page; no advisories or reports.",
       "carried": "2026-09-27"
-    },
-    "rechecked": "2026-11-06"
+    }
   },
   "metabase/metabase": {
     "repo": "metabase/metabase",
@@ -13887,7 +13959,7 @@
   },
   "microsoft/SkillOpt": {
     "repo": "microsoft/SkillOpt",
-    "checked": "2026-10-30",
+    "checked": "2026-11-20",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -13906,7 +13978,7 @@
           "microsoft/SkillOpt malware",
           "microsoft/SkillOpt scam"
         ],
-        "results": 20,
+        "results": 8,
         "errors": 0,
         "hits": [],
         "fallbacks": 4,
@@ -13918,25 +13990,24 @@
       "activity": {
         "source": "public-page",
         "canonical": "microsoft/SkillOpt",
-        "stars": 18777,
-        "forks": 1778,
-        "watchers": 67,
-        "openIssues": 61,
+        "stars": 19166,
+        "forks": 1834,
+        "watchers": 66,
+        "openIssues": 82,
         "hasIssues": true,
-        "contributors": 77,
-        "commits": 593,
+        "contributors": 85,
+        "commits": 636,
         "created": "2026-05-08",
-        "pushed": "2026-10-29",
+        "pushed": "2026-11-17",
         "archived": false,
-        "ageDays": 176,
+        "ageDays": 197,
         "flags": []
       }
-    },
-    "rechecked": "2026-11-06"
+    }
   },
   "microsoft/VibeVoice": {
     "repo": "microsoft/VibeVoice",
-    "checked": "2026-10-30",
+    "checked": "2026-11-20",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -13967,25 +14038,24 @@
       "activity": {
         "source": "public-page",
         "canonical": "microsoft/VibeVoice",
-        "stars": 55049,
-        "forks": 6188,
-        "watchers": 268,
-        "openIssues": 201,
+        "stars": 57323,
+        "forks": 6472,
+        "watchers": 278,
+        "openIssues": 206,
         "hasIssues": true,
         "contributors": 25,
         "commits": 161,
         "created": "2025-08-25",
         "pushed": "2026-10-08",
         "archived": false,
-        "ageDays": 432,
+        "ageDays": 453,
         "flags": []
       }
-    },
-    "rechecked": "2026-11-06"
+    }
   },
   "miuuyy/codex-chatgpt-web": {
     "repo": "miuuyy/codex-chatgpt-web",
-    "checked": "2026-10-30",
+    "checked": "2026-11-20",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -13993,7 +14063,7 @@
         "source": "public-page",
         "url": "https://github.com/miuuyy/codex-chatgpt-web/security/advisories",
         "count": 0,
-        "latestRelease": "6.1.17",
+        "latestRelease": "6.1.19",
         "items": []
       },
       "searches": {
@@ -14016,21 +14086,20 @@
       "activity": {
         "source": "public-page",
         "canonical": "miuuyy/codex-chatgpt-web",
-        "stars": 15276,
-        "forks": 1210,
-        "watchers": 45,
-        "openIssues": 14,
+        "stars": 15811,
+        "forks": 1237,
+        "watchers": 44,
+        "openIssues": 7,
         "hasIssues": true,
-        "contributors": 14,
-        "commits": 415,
+        "contributors": 16,
+        "commits": 447,
         "created": "2026-07-26",
-        "pushed": "2026-10-29",
+        "pushed": "2026-11-19",
         "archived": false,
-        "ageDays": 97,
+        "ageDays": 118,
         "flags": []
       }
-    },
-    "rechecked": "2026-11-06"
+    }
   },
   "NandhaKishorM/laya": {
     "repo": "NandhaKishorM/laya",
@@ -14078,7 +14147,8 @@
         "ageDays": 50,
         "flags": []
       }
-    }
+    },
+    "rechecked": "2026-11-20"
   },
   "msitarzewski/agency-agents": {
     "repo": "msitarzewski/agency-agents",
@@ -14126,7 +14196,8 @@
         "ageDays": 390,
         "flags": []
       }
-    }
+    },
+    "rechecked": "2026-11-20"
   },
   "nexu-io/html-anything": {
     "repo": "nexu-io/html-anything",
@@ -14174,7 +14245,8 @@
         "ageDays": 180,
         "flags": []
       }
-    }
+    },
+    "rechecked": "2026-11-20"
   },
   "nexu-io/open-design": {
     "repo": "nexu-io/open-design",
@@ -14222,7 +14294,8 @@
         "ageDays": 193,
         "flags": []
       }
-    }
+    },
+    "rechecked": "2026-11-20"
   },
   "NousResearch/hermes-agent": {
     "repo": "NousResearch/hermes-agent",
@@ -14610,7 +14683,7 @@
   },
   "obra/superpowers": {
     "repo": "obra/superpowers",
-    "checked": "2026-10-30",
+    "checked": "2026-11-20",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -14618,7 +14691,7 @@
         "source": "public-page",
         "url": "https://github.com/obra/superpowers/security/advisories",
         "count": 0,
-        "latestRelease": "7.0.1",
+        "latestRelease": "7.0.2",
         "items": []
       },
       "searches": {
@@ -14641,17 +14714,17 @@
       "activity": {
         "source": "public-page",
         "canonical": "obra/superpowers",
-        "stars": 309095,
-        "forks": 27487,
-        "watchers": 1116,
-        "openIssues": 374,
+        "stars": 322492,
+        "forks": 28654,
+        "watchers": 1173,
+        "openIssues": 356,
         "hasIssues": true,
-        "contributors": 60,
-        "commits": 686,
+        "contributors": 66,
+        "commits": 687,
         "created": "2025-10-09",
-        "pushed": "2026-10-21",
+        "pushed": "2026-11-03",
         "archived": false,
-        "ageDays": 387,
+        "ageDays": 408,
         "flags": []
       }
     },
@@ -14659,8 +14732,7 @@
       "by": "human review",
       "date": "2026-09-27",
       "note": "The flagged hits were unrelated Hacker News comments that use the word 'superpowers'."
-    },
-    "rechecked": "2026-11-06"
+    }
   },
   "odysseus-dev/odysseus": {
     "repo": "odysseus-dev/odysseus",
@@ -14708,7 +14780,8 @@
         "ageDays": 160,
         "flags": []
       }
-    }
+    },
+    "rechecked": "2026-11-20"
   },
   "omnigent-ai/omnigent": {
     "repo": "omnigent-ai/omnigent",
@@ -14900,7 +14973,8 @@
         "ageDays": 149,
         "flags": []
       }
-    }
+    },
+    "rechecked": "2026-11-20"
   },
   "onlook-dev/onlook": {
     "repo": "onlook-dev/onlook",
@@ -15346,7 +15420,8 @@
       "date": "2026-09-27",
       "note": "The flagged hit was a Hacker News post about the tool itself, not a vulnerability report.",
       "carried": "2026-11-06"
-    }
+    },
+    "rechecked": "2026-11-20"
   },
   "OpenBB-finance/OpenBB": {
     "repo": "OpenBB-finance/OpenBB",
@@ -15441,11 +15516,12 @@
         "ageDays": 503,
         "flags": []
       }
-    }
+    },
+    "rechecked": "2026-11-20"
   },
   "Panniantong/Agent-Reach": {
     "repo": "Panniantong/Agent-Reach",
-    "checked": "2026-10-30",
+    "checked": "2026-11-20",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -15453,7 +15529,7 @@
         "source": "public-page",
         "url": "https://github.com/Panniantong/Agent-Reach/security/advisories",
         "count": 0,
-        "latestRelease": "1.6.0",
+        "latestRelease": "1.6.1",
         "items": []
       },
       "searches": {
@@ -15476,21 +15552,20 @@
       "activity": {
         "source": "public-page",
         "canonical": "Panniantong/Agent-Reach",
-        "stars": 106597,
-        "forks": 9461,
-        "watchers": 346,
-        "openIssues": 269,
+        "stars": 113458,
+        "forks": 10200,
+        "watchers": 359,
+        "openIssues": 150,
         "hasIssues": true,
-        "contributors": 38,
-        "commits": 444,
+        "contributors": 53,
+        "commits": 533,
         "created": "2026-02-24",
-        "pushed": "2026-10-25",
+        "pushed": "2026-11-08",
         "archived": false,
-        "ageDays": 249,
+        "ageDays": 270,
         "flags": []
       }
-    },
-    "rechecked": "2026-11-06"
+    }
   },
   "penpot/penpot": {
     "repo": "penpot/penpot",
@@ -15951,7 +16026,8 @@
         "ageDays": 101,
         "flags": []
       }
-    }
+    },
+    "rechecked": "2026-11-20"
   },
   "petergyang/no-ai-slop": {
     "repo": "petergyang/no-ai-slop",
@@ -16013,7 +16089,8 @@
       "date": "2026-09-27",
       "note": "11.4K stars on 2 contributors and 23 commits; flag named on the page; no advisories or reports.",
       "carried": "2026-11-06"
-    }
+    },
+    "rechecked": "2026-11-20"
   },
   "presenton/presenton": {
     "repo": "presenton/presenton",
@@ -16360,7 +16437,8 @@
       "by": "human review",
       "date": "2026-09-27",
       "note": "The flagged hits were unrelated Hacker News comments that use the word 'compositor'."
-    }
+    },
+    "rechecked": "2026-11-20"
   },
   "ruvnet/ruflo": {
     "repo": "ruvnet/ruflo",
@@ -16690,7 +16768,8 @@
       "date": "2026-09-27",
       "note": "5K stars on 18 commits; flag named on the page; no advisories or reports.",
       "carried": "2026-11-06"
-    }
+    },
+    "rechecked": "2026-11-20"
   },
   "shadcn/improve": {
     "repo": "shadcn/improve",
@@ -16752,7 +16831,8 @@
       "date": "2026-09-27",
       "note": "9.2K stars on 23 commits; flag named on the page; no advisories or reports.",
       "carried": "2026-11-06"
-    }
+    },
+    "rechecked": "2026-11-20"
   },
   "shareAI-lab/learn-claude-code": {
     "repo": "shareAI-lab/learn-claude-code",
@@ -16800,7 +16880,8 @@
         "ageDays": 496,
         "flags": []
       }
-    }
+    },
+    "rechecked": "2026-11-20"
   },
   "StarTrail-org/PixelRAG": {
     "repo": "StarTrail-org/PixelRAG",
@@ -16848,7 +16929,8 @@
         "ageDays": 162,
         "flags": []
       }
-    }
+    },
+    "rechecked": "2026-11-20"
   },
   "stablyai/orca": {
     "repo": "stablyai/orca",
@@ -16896,7 +16978,8 @@
         "ageDays": 235,
         "flags": []
       }
-    }
+    },
+    "rechecked": "2026-11-20"
   },
   "siyuan-note/siyuan": {
     "repo": "siyuan-note/siyuan",
@@ -18080,7 +18163,8 @@
       "date": "2026-09-27",
       "note": "2 contributors; findarepo's star check says it looks organic. Flag named on the page.",
       "carried": "2026-11-06"
-    }
+    },
+    "rechecked": "2026-11-20"
   },
   "TauricResearch/TradingAgents": {
     "repo": "TauricResearch/TradingAgents",
@@ -18128,7 +18212,8 @@
         "ageDays": 679,
         "flags": []
       }
-    }
+    },
+    "rechecked": "2026-11-20"
   },
   "thedotmack/claude-mem": {
     "repo": "thedotmack/claude-mem",
@@ -18194,7 +18279,7 @@
         "flags": []
       }
     },
-    "rechecked": "2026-11-06"
+    "rechecked": "2026-11-20"
   },
   "trycompai/crm": {
     "repo": "trycompai/crm",
@@ -18242,7 +18327,8 @@
         "ageDays": 99,
         "flags": []
       }
-    }
+    },
+    "rechecked": "2026-11-20"
   },
   "twentyhq/twenty": {
     "repo": "twentyhq/twenty",
@@ -18491,7 +18577,8 @@
         "ageDays": 221,
         "flags": []
       }
-    }
+    },
+    "rechecked": "2026-11-20"
   },
   "usestrix/strix": {
     "repo": "usestrix/strix",
@@ -18568,7 +18655,8 @@
       "date": "2026-09-27",
       "note": "The flagged hit was an unrelated Hacker News comment.",
       "carried": "2026-11-06"
-    }
+    },
+    "rechecked": "2026-11-20"
   },
   "Vincentwei1021/video-shotcraft": {
     "repo": "Vincentwei1021/video-shotcraft",
@@ -18616,11 +18704,12 @@
         "ageDays": 111,
         "flags": []
       }
-    }
+    },
+    "rechecked": "2026-11-20"
   },
   "vercel-labs/agent-browser": {
     "repo": "vercel-labs/agent-browser",
-    "checked": "2026-11-06",
+    "checked": "2026-11-20",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -18628,7 +18717,7 @@
         "source": "public-page",
         "url": "https://github.com/vercel-labs/agent-browser/security/advisories",
         "count": 0,
-        "latestRelease": "0.41.2",
+        "latestRelease": "0.43.0",
         "items": []
       },
       "searches": {
@@ -18651,17 +18740,17 @@
       "activity": {
         "source": "public-page",
         "canonical": "vercel-labs/agent-browser",
-        "stars": 46216,
-        "forks": 3164,
-        "watchers": 101,
-        "openIssues": 493,
+        "stars": 52987,
+        "forks": 3706,
+        "watchers": 115,
+        "openIssues": 592,
         "hasIssues": true,
-        "contributors": 191,
-        "commits": 810,
+        "contributors": 201,
+        "commits": 862,
         "created": "2026-01-11",
-        "pushed": "2026-11-05",
+        "pushed": "2026-11-20",
         "archived": false,
-        "ageDays": 300,
+        "ageDays": 314,
         "flags": []
       }
     }
@@ -18712,7 +18801,8 @@
         "ageDays": 708,
         "flags": []
       }
-    }
+    },
+    "rechecked": "2026-11-20"
   },
   "webstudio-is/webstudio": {
     "repo": "webstudio-is/webstudio",
@@ -18760,7 +18850,8 @@
         "ageDays": 1700,
         "flags": []
       }
-    }
+    },
+    "rechecked": "2026-11-20"
   },
   "windmill-labs/windmill": {
     "repo": "windmill-labs/windmill",
@@ -18906,7 +18997,8 @@
         "ageDays": 471,
         "flags": []
       }
-    }
+    },
+    "rechecked": "2026-11-20"
   },
   "xai-org/grok-build": {
     "repo": "xai-org/grok-build",
@@ -18968,7 +19060,8 @@
       "date": "2026-09-27",
       "note": "Official xAI code drop (1 contributor); flag named on the page.",
       "carried": "2026-11-06"
-    }
+    },
+    "rechecked": "2026-11-20"
   },
   "XiaomiMiMo/MiMo-Code": {
     "repo": "XiaomiMiMo/MiMo-Code",
@@ -19016,7 +19109,8 @@
         "ageDays": 150,
         "flags": []
       }
-    }
+    },
+    "rechecked": "2026-11-20"
   },
   "yc-software/qm": {
     "repo": "yc-software/qm",
@@ -19064,7 +19158,8 @@
         "ageDays": 101,
         "flags": []
       }
-    }
+    },
+    "rechecked": "2026-11-20"
   },
   "ZSeven-W/openpencil": {
     "repo": "ZSeven-W/openpencil",
@@ -19117,7 +19212,7 @@
   },
   "Leonxlnx/taste-skill": {
     "repo": "Leonxlnx/taste-skill",
-    "checked": "2026-10-30",
+    "checked": "2026-11-20",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -19125,7 +19220,7 @@
         "source": "public-page",
         "url": "https://github.com/Leonxlnx/taste-skill/security/advisories",
         "count": 0,
-        "latestRelease": "2.1.5",
+        "latestRelease": "2.5.1",
         "items": []
       },
       "searches": {
@@ -19148,21 +19243,20 @@
       "activity": {
         "source": "public-page",
         "canonical": "Leonxlnx/taste-skill",
-        "stars": 105971,
-        "forks": 7162,
-        "watchers": 294,
-        "openIssues": 7,
+        "stars": 119137,
+        "forks": 7979,
+        "watchers": 307,
+        "openIssues": 14,
         "hasIssues": true,
-        "contributors": 20,
-        "commits": 254,
+        "contributors": 23,
+        "commits": 321,
         "created": "2026-02-19",
-        "pushed": "2026-10-24",
+        "pushed": "2026-11-07",
         "archived": false,
-        "ageDays": 254,
+        "ageDays": 275,
         "flags": []
       }
-    },
-    "rechecked": "2026-11-06"
+    }
   },
   "nextlevelbuilder/ui-ux-pro-max-skill": {
     "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
@@ -19453,7 +19547,8 @@
         "ageDays": 242,
         "flags": []
       }
-    }
+    },
+    "rechecked": "2026-11-20"
   },
   "tt-a1i/archify": {
     "repo": "tt-a1i/archify",
@@ -19501,7 +19596,8 @@
         "ageDays": 206,
         "flags": []
       }
-    }
+    },
+    "rechecked": "2026-11-20"
   },
   "debpalash/VoiceStudio": {
     "repo": "debpalash/VoiceStudio",
@@ -19549,7 +19645,8 @@
         "ageDays": 212,
         "flags": []
       }
-    }
+    },
+    "rechecked": "2026-11-20"
   },
   "ayghri/i-have-adhd": {
     "repo": "ayghri/i-have-adhd",
@@ -19599,19 +19696,19 @@
   },
   "dream-num/univer": {
     "repo": "dream-num/univer",
-    "checked": "2026-09-27",
+    "checked": "2026-11-20",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
       "advisories": {
-        "source": "github-api",
+        "source": "public-page",
         "url": "https://github.com/dream-num/univer/security/advisories",
         "count": 0,
-        "latestRelease": "1.0.2",
+        "latestRelease": "1.5.2",
         "items": []
       },
       "searches": {
-        "engine": "exa",
+        "engine": "hn+nvd",
         "queries": [
           "dream-num/univer CVE",
           "dream-num/univer vulnerability",
@@ -19619,26 +19716,28 @@
           "dream-num/univer scam"
         ],
         "results": 11,
-        "errors": 1,
+        "errors": 0,
         "hits": [],
-        "fallbacks": 3,
+        "fallbacks": 4,
+        "nvd": {
+          "results": 0
+        },
         "cves": []
       },
       "activity": {
+        "source": "public-page",
         "canonical": "dream-num/univer",
-        "stars": 19966,
-        "forks": 1695,
-        "watchers": 317,
-        "openIssues": 152,
+        "stars": 30833,
+        "forks": 2783,
+        "watchers": 877,
+        "openIssues": 197,
         "hasIssues": true,
-        "contributors": 78,
-        "commits": 5809,
+        "contributors": 86,
+        "commits": 6123,
         "created": "2022-09-29",
-        "pushed": "2026-09-27",
+        "pushed": "2026-11-20",
         "archived": false,
-        "ageDays": 1459,
-        "homepage": "https://docs.univer.ai",
-        "license": "Apache-2.0",
+        "ageDays": 1514,
         "flags": []
       }
     }
@@ -19993,7 +20092,8 @@
         "ageDays": 297,
         "flags": []
       }
-    }
+    },
+    "rechecked": "2026-11-20"
   },
   "vectorize-io/hindsight": {
     "repo": "vectorize-io/hindsight",
@@ -20041,7 +20141,8 @@
         "ageDays": 373,
         "flags": []
       }
-    }
+    },
+    "rechecked": "2026-11-20"
   },
   "Niko1221/Strata": {
     "repo": "Niko1221/Strata",
@@ -20089,7 +20190,8 @@
         "ageDays": 44,
         "flags": []
       }
-    }
+    },
+    "rechecked": "2026-11-20"
   },
   "eternity4719/HowToLiveBetter": {
     "repo": "eternity4719/HowToLiveBetter",
@@ -20137,7 +20239,8 @@
         "ageDays": 61,
         "flags": []
       }
-    }
+    },
+    "rechecked": "2026-11-20"
   },
   "rohitg00/ai-engineering-from-scratch": {
     "repo": "rohitg00/ai-engineering-from-scratch",
@@ -20185,7 +20288,8 @@
         "ageDays": 234,
         "flags": []
       }
-    }
+    },
+    "rechecked": "2026-11-20"
   },
   "NVIDIA/OpenShell": {
     "repo": "NVIDIA/OpenShell",
@@ -20319,7 +20423,8 @@
         "ageDays": 256,
         "flags": []
       }
-    }
+    },
+    "rechecked": "2026-11-20"
   },
   "mvschwarz/openrig": {
     "repo": "mvschwarz/openrig",
@@ -22318,7 +22423,7 @@
         "flags": []
       }
     },
-    "rechecked": "2026-11-06"
+    "rechecked": "2026-11-20"
   },
   "storytold/filmcraft": {
     "repo": "storytold/filmcraft",
@@ -22367,7 +22472,7 @@
         "flags": []
       }
     },
-    "rechecked": "2026-11-06"
+    "rechecked": "2026-11-20"
   },
   "storytold/lightcraft": {
     "repo": "storytold/lightcraft",
@@ -22416,7 +22521,7 @@
         "flags": []
       }
     },
-    "rechecked": "2026-11-06"
+    "rechecked": "2026-11-20"
   },
   "rehan-remade/universal-modder": {
     "repo": "rehan-remade/universal-modder",
@@ -22538,11 +22643,11 @@
         "flags": []
       }
     },
-    "rechecked": "2026-11-06"
+    "rechecked": "2026-11-20"
   },
   "morluto/rea": {
     "repo": "morluto/rea",
-    "checked": "2026-10-30",
+    "checked": "2026-11-20",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -22550,7 +22655,7 @@
         "source": "public-page",
         "url": "https://github.com/morluto/rea/security/advisories",
         "count": 0,
-        "latestRelease": "6.8.0",
+        "latestRelease": "6.10.1",
         "items": []
       },
       "searches": {
@@ -22573,25 +22678,24 @@
       "activity": {
         "source": "public-page",
         "canonical": "morluto/rea",
-        "stars": 410266,
-        "forks": 102686,
-        "watchers": 1568,
-        "openIssues": 1321,
+        "stars": 470818,
+        "forks": 114987,
+        "watchers": 1769,
+        "openIssues": 1372,
         "hasIssues": true,
-        "contributors": 361,
-        "commits": 6247,
+        "contributors": 444,
+        "commits": 8880,
         "created": "2026-04-14",
-        "pushed": "2026-10-30",
+        "pushed": "2026-11-20",
         "archived": false,
-        "ageDays": 200,
+        "ageDays": 221,
         "flags": []
       }
-    },
-    "rechecked": "2026-11-06"
+    }
   },
   "storytold/artcraft": {
     "repo": "storytold/artcraft",
-    "checked": "2026-10-30",
+    "checked": "2026-11-20",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -22599,7 +22703,7 @@
         "source": "public-page",
         "url": "https://github.com/storytold/artcraft/security/advisories",
         "count": 0,
-        "latestRelease": "0.41.0",
+        "latestRelease": "0.41.1",
         "items": []
       },
       "searches": {
@@ -22610,7 +22714,7 @@
           "storytold/artcraft malware",
           "storytold/artcraft scam"
         ],
-        "results": 10,
+        "results": 20,
         "errors": 0,
         "hits": [],
         "fallbacks": 4,
@@ -22622,17 +22726,17 @@
       "activity": {
         "source": "public-page",
         "canonical": "storytold/artcraft",
-        "stars": 37736,
-        "forks": 5957,
-        "watchers": 218,
-        "openIssues": 586,
+        "stars": 41744,
+        "forks": 6458,
+        "watchers": 241,
+        "openIssues": 766,
         "hasIssues": true,
-        "contributors": 21,
-        "commits": 31,
+        "contributors": 25,
+        "commits": 65,
         "created": "2022-03-31",
-        "pushed": "2026-10-23",
+        "pushed": "2026-11-20",
         "archived": false,
-        "ageDays": 1675,
+        "ageDays": 1696,
         "flags": []
       }
     },
@@ -22643,12 +22747,11 @@
       "reasons": [
         "activity: 12368 stars on only 21 commit(s)"
       ]
-    },
-    "rechecked": "2026-11-06"
+    }
   },
   "anthropics/knowledge-work-plugins": {
     "repo": "anthropics/knowledge-work-plugins",
-    "checked": "2026-10-30",
+    "checked": "2026-11-20",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -22679,25 +22782,24 @@
       "activity": {
         "source": "public-page",
         "canonical": "anthropics/knowledge-work-plugins",
-        "stars": 33944,
-        "forks": 3731,
-        "watchers": 206,
-        "openIssues": 157,
+        "stars": 36603,
+        "forks": 4037,
+        "watchers": 228,
+        "openIssues": 172,
         "hasIssues": true,
         "contributors": 28,
-        "commits": 1128,
+        "commits": 1151,
         "created": "2026-01-23",
-        "pushed": "2026-10-28",
+        "pushed": "2026-11-19",
         "archived": false,
-        "ageDays": 281,
+        "ageDays": 302,
         "flags": []
       }
-    },
-    "rechecked": "2026-11-06"
+    }
   },
   "boykopovar/AnyPS5": {
     "repo": "boykopovar/AnyPS5",
-    "checked": "2026-10-30",
+    "checked": "2026-11-20",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -22705,7 +22807,7 @@
         "source": "public-page",
         "url": "https://github.com/boykopovar/AnyPS5/security/advisories",
         "count": 0,
-        "latestRelease": "0.1.3",
+        "latestRelease": "0.1.5",
         "items": []
       },
       "searches": {
@@ -22716,7 +22818,7 @@
           "boykopovar/AnyPS5 malware",
           "boykopovar/AnyPS5 scam"
         ],
-        "results": 2,
+        "results": 3,
         "errors": 0,
         "hits": [],
         "fallbacks": 4,
@@ -22728,36 +22830,46 @@
       "activity": {
         "source": "public-page",
         "canonical": "boykopovar/AnyPS5",
-        "stars": 49691,
-        "forks": 4693,
-        "watchers": 409,
-        "openIssues": 1655,
+        "stars": 58312,
+        "forks": 5634,
+        "watchers": 466,
+        "openIssues": 2332,
         "hasIssues": true,
-        "contributors": 708,
-        "commits": 22885,
+        "contributors": 1021,
+        "commits": 46600,
         "created": "2026-08-03",
-        "pushed": "2026-10-30",
+        "pushed": "2026-11-20",
         "archived": false,
-        "ageDays": 89,
+        "ageDays": 110,
         "flags": []
       }
-    },
-    "rechecked": "2026-11-06"
+    }
   },
   "DuarteSantos8/openGym": {
     "repo": "DuarteSantos8/openGym",
-    "checked": "2026-11-06",
+    "checked": "2026-11-20",
     "verdict": "FAIL",
     "reasons": [
-      "5 open advisory(ies): GHSA-g65f-rj2m-6wj9 high (unpatched), GHSA-568g-hg5j-h53q moderate (unpatched), GHSA-w724-p4hx-jfv9 moderate (unpatched), GHSA-375x-wfvj-jf7q high (unpatched), GHSA-48ff-v63h-99xr moderate (unpatched)"
+      "6 open advisory(ies): GHSA-699c-6p5r-q574 low (unpatched), GHSA-g65f-rj2m-6wj9 high (unpatched), GHSA-568g-hg5j-h53q moderate (unpatched), GHSA-w724-p4hx-jfv9 moderate (unpatched), GHSA-375x-wfvj-jf7q high (unpatched), GHSA-48ff-v63h-99xr moderate (unpatched)"
     ],
     "checks": {
       "advisories": {
         "source": "public-page",
         "url": "https://github.com/DuarteSantos8/openGym/security/advisories",
-        "count": 10,
-        "latestRelease": "1.4.4",
+        "count": 11,
+        "latestRelease": "1.4.5",
         "items": [
+          {
+            "ghsa": "GHSA-699c-6p5r-q574",
+            "cve": null,
+            "severity": "low",
+            "published": "2026-11-14",
+            "summary": "Media sync can upload one account's photos and videos into another account after a sign-out or account switch in another tab",
+            "patched": null,
+            "openPackages": [],
+            "status": "unpatched",
+            "latestPublished": "1.4.5"
+          },
           {
             "ghsa": "GHSA-g65f-rj2m-6wj9",
             "cve": null,
@@ -22767,7 +22879,7 @@
             "patched": null,
             "openPackages": [],
             "status": "unpatched",
-            "latestPublished": "1.4.4"
+            "latestPublished": "1.4.5"
           },
           {
             "ghsa": "GHSA-m248-q7m3-3283",
@@ -22778,7 +22890,7 @@
             "patched": null,
             "openPackages": [],
             "status": "fix-unverified",
-            "latestPublished": "1.4.4"
+            "latestPublished": "1.4.5"
           },
           {
             "ghsa": "GHSA-69j8-85pp-mf8j",
@@ -22789,7 +22901,7 @@
             "patched": null,
             "openPackages": [],
             "status": "fix-unverified",
-            "latestPublished": "1.4.4"
+            "latestPublished": "1.4.5"
           },
           {
             "ghsa": "GHSA-568g-hg5j-h53q",
@@ -22800,7 +22912,7 @@
             "patched": null,
             "openPackages": [],
             "status": "unpatched",
-            "latestPublished": "1.4.4"
+            "latestPublished": "1.4.5"
           },
           {
             "ghsa": "GHSA-w724-p4hx-jfv9",
@@ -22811,7 +22923,7 @@
             "patched": null,
             "openPackages": [],
             "status": "unpatched",
-            "latestPublished": "1.4.4"
+            "latestPublished": "1.4.5"
           },
           {
             "ghsa": "GHSA-375x-wfvj-jf7q",
@@ -22822,7 +22934,7 @@
             "patched": null,
             "openPackages": [],
             "status": "unpatched",
-            "latestPublished": "1.4.4"
+            "latestPublished": "1.4.5"
           },
           {
             "ghsa": "GHSA-48ff-v63h-99xr",
@@ -22833,7 +22945,7 @@
             "patched": null,
             "openPackages": [],
             "status": "unpatched",
-            "latestPublished": "1.4.4"
+            "latestPublished": "1.4.5"
           },
           {
             "ghsa": "GHSA-c84f-w7q3-jm72",
@@ -22844,7 +22956,7 @@
             "patched": null,
             "openPackages": [],
             "status": "patched",
-            "latestPublished": "1.4.4"
+            "latestPublished": "1.4.5"
           },
           {
             "ghsa": "GHSA-m5g5-7w6f-58m9",
@@ -22855,7 +22967,7 @@
             "patched": null,
             "openPackages": [],
             "status": "patched",
-            "latestPublished": "1.4.4"
+            "latestPublished": "1.4.5"
           },
           {
             "ghsa": "GHSA-4wq8-fpv6-2c4r",
@@ -22866,7 +22978,7 @@
             "patched": null,
             "openPackages": [],
             "status": "patched",
-            "latestPublished": "1.4.4"
+            "latestPublished": "1.4.5"
           }
         ]
       },
@@ -22890,24 +23002,24 @@
       "activity": {
         "source": "public-page",
         "canonical": "DuarteSantos8/openGym",
-        "stars": 19867,
-        "forks": 2651,
-        "watchers": 43,
-        "openIssues": 255,
+        "stars": 22977,
+        "forks": 3064,
+        "watchers": 48,
+        "openIssues": 376,
         "hasIssues": true,
-        "contributors": 113,
-        "commits": 2742,
+        "contributors": 126,
+        "commits": 3810,
         "created": "2026-07-18",
-        "pushed": "2026-11-04",
+        "pushed": "2026-11-15",
         "archived": false,
-        "ageDays": 112,
+        "ageDays": 126,
         "flags": []
       }
     }
   },
   "cathrynlavery/diagram-design": {
     "repo": "cathrynlavery/diagram-design",
-    "checked": "2026-10-30",
+    "checked": "2026-11-20",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -22938,21 +23050,20 @@
       "activity": {
         "source": "public-page",
         "canonical": "cathrynlavery/diagram-design",
-        "stars": 63151,
-        "forks": 4134,
-        "watchers": 153,
-        "openIssues": 46,
+        "stars": 68977,
+        "forks": 4632,
+        "watchers": 161,
+        "openIssues": 42,
         "hasIssues": true,
-        "contributors": 73,
-        "commits": 409,
+        "contributors": 82,
+        "commits": 473,
         "created": "2026-04-16",
-        "pushed": "2026-10-27",
+        "pushed": "2026-11-19",
         "archived": false,
-        "ageDays": 198,
+        "ageDays": 219,
         "flags": []
       }
-    },
-    "rechecked": "2026-11-06"
+    }
   },
   "coreyhaines31/marketingskills": {
     "repo": "coreyhaines31/marketingskills",
@@ -23048,7 +23159,8 @@
         "ageDays": 30,
         "flags": []
       }
-    }
+    },
+    "rechecked": "2026-11-20"
   },
   "storytold/wordcraft": {
     "repo": "storytold/wordcraft",
@@ -23096,7 +23208,8 @@
         "ageDays": 31,
         "flags": []
       }
-    }
+    },
+    "rechecked": "2026-11-20"
   },
   "yetone/magpie": {
     "repo": "yetone/magpie",
@@ -23144,11 +23257,12 @@
         "ageDays": 45,
         "flags": []
       }
-    }
+    },
+    "rechecked": "2026-11-20"
   },
   "mksglu/context-mode": {
     "repo": "mksglu/context-mode",
-    "checked": "2026-10-30",
+    "checked": "2026-11-20",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -23156,7 +23270,7 @@
         "source": "public-page",
         "url": "https://github.com/mksglu/context-mode/security/advisories",
         "count": 0,
-        "latestRelease": "1.0.169",
+        "latestRelease": "2.2.1",
         "items": []
       },
       "searches": {
@@ -23179,21 +23293,20 @@
       "activity": {
         "source": "public-page",
         "canonical": "mksglu/context-mode",
-        "stars": 32902,
-        "forks": 2273,
-        "watchers": 110,
-        "openIssues": null,
-        "hasIssues": false,
-        "contributors": 120,
-        "commits": 2257,
+        "stars": 34329,
+        "forks": 2360,
+        "watchers": 109,
+        "openIssues": 17,
+        "hasIssues": true,
+        "contributors": 119,
+        "commits": 4721,
         "created": "2026-02-23",
-        "pushed": "2026-10-30",
+        "pushed": "2026-11-20",
         "archived": false,
-        "ageDays": 250,
+        "ageDays": 271,
         "flags": []
       }
-    },
-    "rechecked": "2026-11-06"
+    }
   },
   "xerj-org/xerj": {
     "repo": "xerj-org/xerj",
@@ -23241,7 +23354,8 @@
         "ageDays": 130,
         "flags": []
       }
-    }
+    },
+    "rechecked": "2026-11-20"
   },
   "openai/math": {
     "repo": "openai/math",
@@ -24200,7 +24314,8 @@
       "reasons": [
         "1 report(s) to read"
       ]
-    }
+    },
+    "rechecked": "2026-11-20"
   },
   "tangency-labs/solidcraft": {
     "repo": "tangency-labs/solidcraft",
@@ -24293,7 +24408,8 @@
         "ageDays": 31,
         "flags": []
       }
-    }
+    },
+    "rechecked": "2026-11-20"
   },
   "Droid-Deck/DroidDeck": {
     "repo": "Droid-Deck/DroidDeck",
@@ -24341,7 +24457,8 @@
         "ageDays": 44,
         "flags": []
       }
-    }
+    },
+    "rechecked": "2026-11-20"
   },
   "anthropics/claude-plugins-official": {
     "repo": "anthropics/claude-plugins-official",
@@ -24389,7 +24506,8 @@
         "ageDays": 352,
         "flags": []
       }
-    }
+    },
+    "rechecked": "2026-11-20"
   },
   "tashfeenahmed/freellmapi": {
     "repo": "tashfeenahmed/freellmapi",
@@ -24437,7 +24555,8 @@
         "ageDays": 200,
         "flags": []
       }
-    }
+    },
+    "rechecked": "2026-11-20"
   },
   "Saffsanity/sill": {
     "repo": "Saffsanity/sill",
@@ -24485,7 +24604,8 @@
         "ageDays": 46,
         "flags": []
       }
-    }
+    },
+    "rechecked": "2026-11-20"
   },
   "deepseek-ai/DeepInfer": {
     "repo": "deepseek-ai/DeepInfer",
@@ -25290,7 +25410,8 @@
         "ageDays": 2808,
         "flags": []
       }
-    }
+    },
+    "rechecked": "2026-11-20"
   },
   "php/php-src": {
     "repo": "php/php-src",
@@ -26805,7 +26926,7 @@
   },
   "hmjz100/LinkSwift": {
     "repo": "hmjz100/LinkSwift",
-    "checked": "2026-10-30",
+    "checked": "2026-11-20",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -26824,7 +26945,7 @@
           "hmjz100/LinkSwift malware",
           "hmjz100/LinkSwift scam"
         ],
-        "results": 3,
+        "results": 4,
         "errors": 0,
         "hits": [],
         "fallbacks": 4,
@@ -26836,25 +26957,24 @@
       "activity": {
         "source": "public-page",
         "canonical": "hmjz100/LinkSwift",
-        "stars": 36514,
-        "forks": 2596,
-        "watchers": 92,
-        "openIssues": 50,
+        "stars": 40662,
+        "forks": 2931,
+        "watchers": 98,
+        "openIssues": 52,
         "hasIssues": true,
-        "contributors": 9,
-        "commits": 335,
+        "contributors": 12,
+        "commits": 340,
         "created": "2022-08-10",
-        "pushed": "2026-10-27",
+        "pushed": "2026-11-19",
         "archived": false,
-        "ageDays": 1543,
+        "ageDays": 1564,
         "flags": []
       }
-    },
-    "rechecked": "2026-11-06"
+    }
   },
   "anhao/ai-pose-gallery-zh": {
     "repo": "anhao/ai-pose-gallery-zh",
-    "checked": "2026-10-30",
+    "checked": "2026-11-20",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -26885,25 +27005,24 @@
       "activity": {
         "source": "public-page",
         "canonical": "anhao/ai-pose-gallery-zh",
-        "stars": 3726,
-        "forks": 965,
-        "watchers": 1,
-        "openIssues": 2,
+        "stars": 7420,
+        "forks": 1904,
+        "watchers": 19,
+        "openIssues": 16,
         "hasIssues": true,
-        "contributors": 3,
-        "commits": 11,
+        "contributors": 8,
+        "commits": 89,
         "created": "2026-10-27",
-        "pushed": "2026-10-30",
+        "pushed": "2026-11-18",
         "archived": false,
-        "ageDays": 4,
+        "ageDays": 25,
         "flags": []
       }
-    },
-    "rechecked": "2026-11-06"
+    }
   },
   "HKUDS/DeepTutor": {
     "repo": "HKUDS/DeepTutor",
-    "checked": "2026-10-30",
+    "checked": "2026-11-20",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -26911,7 +27030,7 @@
         "source": "public-page",
         "url": "https://github.com/HKUDS/DeepTutor/security/advisories",
         "count": 0,
-        "latestRelease": "1.7.0",
+        "latestRelease": "1.7.3",
         "items": []
       },
       "searches": {
@@ -26922,7 +27041,7 @@
           "HKUDS/DeepTutor malware",
           "HKUDS/DeepTutor scam"
         ],
-        "results": 3,
+        "results": 0,
         "errors": 0,
         "hits": [],
         "fallbacks": 4,
@@ -26934,25 +27053,24 @@
       "activity": {
         "source": "public-page",
         "canonical": "HKUDS/DeepTutor",
-        "stars": 51278,
-        "forks": 6290,
-        "watchers": 221,
-        "openIssues": 263,
+        "stars": 60972,
+        "forks": 7376,
+        "watchers": 233,
+        "openIssues": 373,
         "hasIssues": true,
-        "contributors": 236,
-        "commits": 3155,
+        "contributors": 332,
+        "commits": 4121,
         "created": "2025-12-28",
-        "pushed": "2026-10-28",
+        "pushed": "2026-11-20",
         "archived": false,
-        "ageDays": 307,
+        "ageDays": 328,
         "flags": []
       }
-    },
-    "rechecked": "2026-11-06"
+    }
   },
   "Nutlope/hallmark": {
     "repo": "Nutlope/hallmark",
-    "checked": "2026-10-30",
+    "checked": "2026-11-20",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -26971,7 +27089,7 @@
           "Nutlope/hallmark malware",
           "Nutlope/hallmark scam"
         ],
-        "results": 19,
+        "results": 20,
         "errors": 0,
         "hits": [],
         "fallbacks": 4,
@@ -26983,25 +27101,24 @@
       "activity": {
         "source": "public-page",
         "canonical": "Nutlope/hallmark",
-        "stars": 42417,
-        "forks": 2196,
-        "watchers": 81,
-        "openIssues": 66,
+        "stars": 58327,
+        "forks": 3176,
+        "watchers": 106,
+        "openIssues": 50,
         "hasIssues": true,
-        "contributors": 12,
-        "commits": 310,
+        "contributors": 16,
+        "commits": 349,
         "created": "2026-04-27",
-        "pushed": "2026-10-29",
+        "pushed": "2026-11-11",
         "archived": false,
-        "ageDays": 187,
+        "ageDays": 208,
         "flags": []
       }
-    },
-    "rechecked": "2026-11-06"
+    }
   },
   "Renhuai123/ziwei-doushu": {
     "repo": "Renhuai123/ziwei-doushu",
-    "checked": "2026-10-30",
+    "checked": "2026-11-20",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -27032,21 +27149,20 @@
       "activity": {
         "source": "public-page",
         "canonical": "Renhuai123/ziwei-doushu",
-        "stars": 10772,
-        "forks": 2154,
-        "watchers": 43,
-        "openIssues": 14,
+        "stars": 18972,
+        "forks": 3669,
+        "watchers": 68,
+        "openIssues": 1,
         "hasIssues": true,
-        "contributors": 5,
-        "commits": 55,
+        "contributors": 18,
+        "commits": 94,
         "created": "2026-05-01",
-        "pushed": "2026-10-27",
+        "pushed": "2026-11-20",
         "archived": false,
-        "ageDays": 183,
+        "ageDays": 204,
         "flags": []
       }
-    },
-    "rechecked": "2026-11-06"
+    }
   },
   "Zagitta/gpu-unlock": {
     "repo": "Zagitta/gpu-unlock",
@@ -27095,21 +27211,19 @@
         "flags": []
       }
     },
-    "rechecked": "2026-11-06"
+    "rechecked": "2026-11-20"
   },
   "Ebony-Vinyl/dsh-our-free-model": {
     "repo": "Ebony-Vinyl/dsh-our-free-model",
-    "checked": "2026-10-30",
+    "checked": "2026-11-20",
     "verdict": "PASS",
-    "reasons": [
-      "activity: very few watchers for the stars (40)"
-    ],
+    "reasons": [],
     "checks": {
       "advisories": {
         "source": "public-page",
         "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model/security/advisories",
         "count": 0,
-        "latestRelease": "2.7.3",
+        "latestRelease": "2.8.6",
         "items": []
       },
       "searches": {
@@ -27132,21 +27246,27 @@
       "activity": {
         "source": "public-page",
         "canonical": "Ebony-Vinyl/dsh-our-free-model",
-        "stars": 52123,
-        "forks": 1427,
-        "watchers": 40,
-        "openIssues": 375,
+        "stars": 81703,
+        "forks": 2300,
+        "watchers": 81,
+        "openIssues": 218,
         "hasIssues": true,
-        "contributors": 22,
-        "commits": 730,
+        "contributors": 41,
+        "commits": 918,
         "created": "2026-09-24",
-        "pushed": "2026-10-30",
+        "pushed": "2026-11-18",
         "archived": false,
-        "ageDays": 37,
+        "ageDays": 58,
         "flags": [
-          "very few watchers for the stars (40)"
+          "very few watchers for the stars (81)"
         ]
       }
+    },
+    "auto": {
+      "verdict": "REVIEW",
+      "reasons": [
+        "activity: very few watchers for the stars (81)"
+      ]
     },
     "settled": {
       "by": "routine",
@@ -27154,9 +27274,9 @@
       "note": "Activity flag only: 40 watchers on 52K stars is unusually low (0.08%), suggesting some stars may not be organic. No advisories, no CVEs, no malware or scam reports. 22 contributors, 730 commits, 1427 forks. The suspicious watcher ratio is a watch-out on the page.",
       "reasons": [
         "activity: very few watchers for the stars (40)"
-      ]
-    },
-    "rechecked": "2026-11-06"
+      ],
+      "carried": "2026-11-20"
+    }
   },
   "giaaibusi/ai-pose-gallery": {
     "repo": "giaaibusi/ai-pose-gallery",
@@ -27397,7 +27517,8 @@
         "ageDays": 7,
         "flags": []
       }
-    }
+    },
+    "rechecked": "2026-11-20"
   },
   "ccch1mneyyy/dsh-Go": {
     "repo": "ccch1mneyyy/dsh-Go",
@@ -27445,7 +27566,8 @@
         "ageDays": 13,
         "flags": []
       }
-    }
+    },
+    "rechecked": "2026-11-20"
   },
   "deepseek-ai/dsh-superagent-prototype": {
     "repo": "deepseek-ai/dsh-superagent-prototype",
@@ -27506,7 +27628,8 @@
       "reasons": [
         "activity: 20004 stars on 0 contributor(s); 20004 stars on only 1 commit(s)"
       ]
-    }
+    },
+    "rechecked": "2026-11-20"
   },
   "heydamir/unslop": {
     "repo": "heydamir/unslop",
@@ -27566,7 +27689,8 @@
       "reasons": [
         "activity: 10361 stars on only 12 commit(s)"
       ]
-    }
+    },
+    "rechecked": "2026-11-20"
   },
   "l0ng-ai/openidea": {
     "repo": "l0ng-ai/openidea",
@@ -27614,7 +27738,8 @@
         "ageDays": 17,
         "flags": []
       }
-    }
+    },
+    "rechecked": "2026-11-20"
   },
   "pingdotgg/t3code": {
     "repo": "pingdotgg/t3code",
@@ -27662,7 +27787,8 @@
         "ageDays": 272,
         "flags": []
       }
-    }
+    },
+    "rechecked": "2026-11-20"
   },
   "NVIDIA/auto-ontology": {
     "repo": "NVIDIA/auto-ontology",
@@ -27710,20 +27836,101 @@
         "ageDays": 194,
         "flags": []
       }
-    }
+    },
+    "rechecked": "2026-11-20"
   },
   "AgriciDaniel/claude-seo": {
     "repo": "AgriciDaniel/claude-seo",
-    "checked": "2026-11-06",
-    "verdict": "PASS",
-    "reasons": [],
+    "checked": "2026-11-20",
+    "verdict": "FAIL",
+    "reasons": [
+      "6 open advisory(ies): GHSA-9pc7-p6cr-942h moderate (unpatched), GHSA-xhpf-w7hf-f6ph low (unpatched), GHSA-xgff-93hv-6369 low (unpatched), GHSA-f8h8-fv8r-g2wh moderate (unpatched), GHSA-hxhx-mm7f-q4qm low (unpatched), GHSA-gc25-jx72-jj4q low (unpatched)"
+    ],
     "checks": {
       "advisories": {
         "source": "public-page",
         "url": "https://github.com/AgriciDaniel/claude-seo/security/advisories",
-        "count": 0,
-        "latestRelease": "2.5.0",
-        "items": []
+        "count": 7,
+        "latestRelease": "2.6.2",
+        "items": [
+          {
+            "ghsa": "GHSA-9pc7-p6cr-942h",
+            "cve": null,
+            "severity": "moderate",
+            "published": "2026-11-14",
+            "summary": "SSRF guard in Playwright paths does not cover redirect hops",
+            "patched": null,
+            "openPackages": [],
+            "status": "unpatched",
+            "latestPublished": "2.6.2"
+          },
+          {
+            "ghsa": "GHSA-xhpf-w7hf-f6ph",
+            "cve": null,
+            "severity": "low",
+            "published": "2026-11-14",
+            "summary": "OAuth sign-in requests Search Console write and Indexing scopes that the read-only scripts never use",
+            "patched": null,
+            "openPackages": [],
+            "status": "unpatched",
+            "latestPublished": "2.6.2"
+          },
+          {
+            "ghsa": "GHSA-xgff-93hv-6369",
+            "cve": null,
+            "severity": "low",
+            "published": "2026-11-14",
+            "summary": "`youtube_search.py` includes the Google API key in error messages",
+            "patched": null,
+            "openPackages": [],
+            "status": "unpatched",
+            "latestPublished": "2.6.2"
+          },
+          {
+            "ghsa": "GHSA-f8h8-fv8r-g2wh",
+            "cve": null,
+            "severity": "moderate",
+            "published": "2026-11-14",
+            "summary": "PDF report HTML injection / local file read, unbounded fetch in parse_html, and proxy redirect SSRF",
+            "patched": null,
+            "openPackages": [],
+            "status": "unpatched",
+            "latestPublished": "2.6.2"
+          },
+          {
+            "ghsa": "GHSA-4fm4-49gc-r4pf",
+            "cve": null,
+            "severity": "low",
+            "published": "2026-11-14",
+            "summary": "Playwright scripts launch Chromium with the sandbox disabled on audited URLs",
+            "patched": null,
+            "openPackages": [],
+            "status": "patched",
+            "latestPublished": "2.6.2"
+          },
+          {
+            "ghsa": "GHSA-hxhx-mm7f-q4qm",
+            "cve": null,
+            "severity": "low",
+            "published": "2026-11-14",
+            "summary": "Path traversal in scripts/verify_release.py allows hashing files outside the repo root (low)",
+            "patched": null,
+            "openPackages": [],
+            "status": "unpatched",
+            "latestPublished": "2.6.2"
+          },
+          {
+            "ghsa": "GHSA-gc25-jx72-jj4q",
+            "cve": null,
+            "severity": "low",
+            "published": "2026-11-14",
+            "summary": "Excel Formula Injection via Search-Console Query Terms in claude-seo Reports",
+            "patched": null,
+            "openPackages": [],
+            "status": "unpatched",
+            "latestPublished": "2.6.2"
+          }
+        ]
       },
       "searches": {
         "engine": "hn+nvd",
@@ -27745,17 +27952,17 @@
       "activity": {
         "source": "public-page",
         "canonical": "AgriciDaniel/claude-seo",
-        "stars": 26991,
-        "forks": 3502,
-        "watchers": 174,
-        "openIssues": 89,
+        "stars": 31046,
+        "forks": 3852,
+        "watchers": 169,
+        "openIssues": 59,
         "hasIssues": true,
-        "contributors": 29,
-        "commits": 412,
+        "contributors": 53,
+        "commits": 675,
         "created": "2026-02-07",
-        "pushed": "2026-10-22",
+        "pushed": "2026-11-15",
         "archived": false,
-        "ageDays": 273,
+        "ageDays": 287,
         "flags": []
       }
     }
@@ -27806,7 +28013,8 @@
         "ageDays": 88,
         "flags": []
       }
-    }
+    },
+    "rechecked": "2026-11-20"
   },
   "emilkowalski/skills": {
     "repo": "emilkowalski/skills",
@@ -27852,6 +28060,553 @@
         "pushed": "2026-11-04",
         "archived": false,
         "ageDays": 236,
+        "flags": []
+      }
+    }
+  },
+  "erkamyaman/rust-anything": {
+    "repo": "erkamyaman/rust-anything",
+    "checked": "2026-11-20",
+    "verdict": "PASS",
+    "reasons": [],
+    "checks": {
+      "advisories": {
+        "source": "public-page",
+        "url": "https://github.com/erkamyaman/rust-anything/security/advisories",
+        "count": 0,
+        "latestRelease": "2.1.0",
+        "items": []
+      },
+      "searches": {
+        "engine": "hn+nvd",
+        "queries": [
+          "erkamyaman/rust-anything CVE",
+          "erkamyaman/rust-anything vulnerability",
+          "erkamyaman/rust-anything malware",
+          "erkamyaman/rust-anything scam"
+        ],
+        "results": 1,
+        "errors": 0,
+        "hits": [],
+        "fallbacks": 4,
+        "nvd": {
+          "results": 0
+        },
+        "cves": []
+      },
+      "activity": {
+        "source": "public-page",
+        "canonical": "erkamyaman/rust-anything",
+        "stars": 5963,
+        "forks": 471,
+        "watchers": 17,
+        "openIssues": 5,
+        "hasIssues": true,
+        "contributors": 15,
+        "commits": 287,
+        "created": "2026-11-16",
+        "pushed": "2026-11-20",
+        "archived": false,
+        "ageDays": 5,
+        "flags": []
+      }
+    }
+  },
+  "mdiri-ai/SoduWork": {
+    "repo": "mdiri-ai/SoduWork",
+    "checked": "2026-11-20",
+    "verdict": "PASS",
+    "reasons": [],
+    "checks": {
+      "advisories": {
+        "source": "public-page",
+        "url": "https://github.com/mdiri-ai/SoduWork/security/advisories",
+        "count": 0,
+        "latestRelease": "1.13.19",
+        "items": []
+      },
+      "searches": {
+        "engine": "hn+nvd",
+        "queries": [
+          "mdiri-ai/SoduWork CVE",
+          "mdiri-ai/SoduWork vulnerability",
+          "mdiri-ai/SoduWork malware",
+          "mdiri-ai/SoduWork scam"
+        ],
+        "results": 1,
+        "errors": 0,
+        "hits": [],
+        "fallbacks": 4,
+        "nvd": {
+          "results": 0
+        },
+        "cves": []
+      },
+      "activity": {
+        "source": "public-page",
+        "canonical": "mdiri-ai/SoduWork",
+        "stars": 5272,
+        "forks": 418,
+        "watchers": 14,
+        "openIssues": 181,
+        "hasIssues": true,
+        "contributors": 40,
+        "commits": 1083,
+        "created": "2026-10-29",
+        "pushed": "2026-11-20",
+        "archived": false,
+        "ageDays": 23,
+        "flags": []
+      }
+    }
+  },
+  "elementalsouls/Claude-BugHunter": {
+    "repo": "elementalsouls/Claude-BugHunter",
+    "checked": "2026-11-20",
+    "verdict": "PASS",
+    "reasons": [],
+    "checks": {
+      "advisories": {
+        "source": "public-page",
+        "url": "https://github.com/elementalsouls/Claude-BugHunter/security/advisories",
+        "count": 0,
+        "latestRelease": "2.1.0",
+        "items": []
+      },
+      "searches": {
+        "engine": "hn+nvd",
+        "queries": [
+          "elementalsouls/Claude-BugHunter CVE",
+          "elementalsouls/Claude-BugHunter vulnerability",
+          "elementalsouls/Claude-BugHunter malware",
+          "elementalsouls/Claude-BugHunter scam"
+        ],
+        "results": 0,
+        "errors": 0,
+        "hits": [],
+        "fallbacks": 4,
+        "nvd": {
+          "results": 0
+        },
+        "cves": []
+      },
+      "activity": {
+        "source": "public-page",
+        "canonical": "elementalsouls/Claude-BugHunter",
+        "stars": 13367,
+        "forks": 1643,
+        "watchers": 65,
+        "openIssues": 14,
+        "hasIssues": true,
+        "contributors": 19,
+        "commits": 350,
+        "created": "2026-05-05",
+        "pushed": "2026-11-20",
+        "archived": false,
+        "ageDays": 200,
+        "flags": []
+      }
+    }
+  },
+  "anefzaoui/misterdownloadmanager": {
+    "repo": "anefzaoui/misterdownloadmanager",
+    "checked": "2026-11-20",
+    "verdict": "PASS",
+    "reasons": [],
+    "checks": {
+      "advisories": {
+        "source": "public-page",
+        "url": "https://github.com/anefzaoui/misterdownloadmanager/security/advisories",
+        "count": 0,
+        "latestRelease": "0.5.2",
+        "items": []
+      },
+      "searches": {
+        "engine": "hn+nvd",
+        "queries": [
+          "anefzaoui/misterdownloadmanager CVE",
+          "anefzaoui/misterdownloadmanager vulnerability",
+          "anefzaoui/misterdownloadmanager malware",
+          "anefzaoui/misterdownloadmanager scam"
+        ],
+        "results": 0,
+        "errors": 0,
+        "hits": [],
+        "fallbacks": 4,
+        "nvd": {
+          "results": 0
+        },
+        "cves": []
+      },
+      "activity": {
+        "source": "public-page",
+        "canonical": "anefzaoui/misterdownloadmanager",
+        "stars": 14087,
+        "forks": 1242,
+        "watchers": 70,
+        "openIssues": 78,
+        "hasIssues": true,
+        "contributors": 51,
+        "commits": 640,
+        "created": "2026-10-29",
+        "pushed": "2026-11-20",
+        "archived": false,
+        "ageDays": 23,
+        "flags": []
+      }
+    }
+  },
+  "libracoder/kiri": {
+    "repo": "libracoder/kiri",
+    "checked": "2026-11-20",
+    "verdict": "FAIL",
+    "reasons": [
+      "6 open advisory(ies): GHSA-wpff-823r-3w23 high (unpatched), GHSA-qf7g-72mh-h4fp low (unpatched), GHSA-4g46-535w-4v45 moderate (unpatched), GHSA-pcqf-qg5g-c5j8 critical (unpatched), GHSA-rprm-mrvg-qp96 high (unpatched), GHSA-4xv7-3m63-r6jv moderate (unpatched)"
+    ],
+    "checks": {
+      "advisories": {
+        "source": "public-page",
+        "url": "https://github.com/libracoder/kiri/security/advisories",
+        "count": 7,
+        "latestRelease": "0.2.2",
+        "items": [
+          {
+            "ghsa": "GHSA-wpff-823r-3w23",
+            "cve": null,
+            "severity": "high",
+            "published": "2026-11-19",
+            "summary": "A new volume's first fill follows links inside the volume: a container sharing it can make the engine write outside it",
+            "patched": null,
+            "openPackages": [],
+            "status": "unpatched",
+            "latestPublished": "0.2.2"
+          },
+          {
+            "ghsa": "GHSA-qf7g-72mh-h4fp",
+            "cve": null,
+            "severity": "low",
+            "published": "2026-11-19",
+            "summary": "The container-domain router's \"not found\" page listed running containers to any name",
+            "patched": null,
+            "openPackages": [],
+            "status": "unpatched",
+            "latestPublished": "0.2.2"
+          },
+          {
+            "ghsa": "GHSA-59gg-7j35-5826",
+            "cve": null,
+            "severity": "high",
+            "published": "2026-11-19",
+            "summary": "A container's working directory can be set to an inherited descriptor outside its root (CVE-2024-21626 pattern)",
+            "patched": null,
+            "openPackages": [],
+            "status": "fix-unverified",
+            "latestPublished": "0.2.2"
+          },
+          {
+            "ghsa": "GHSA-4g46-535w-4v45",
+            "cve": null,
+            "severity": "moderate",
+            "published": "2026-11-19",
+            "summary": "Containers reach any other container, past network isolation, through the container-domain router",
+            "patched": null,
+            "openPackages": [],
+            "status": "unpatched",
+            "latestPublished": "0.2.2"
+          },
+          {
+            "ghsa": "GHSA-pcqf-qg5g-c5j8",
+            "cve": null,
+            "severity": "critical",
+            "published": "2026-11-19",
+            "summary": "Container from an untrusted image reaches the host filesystem read-write (macOS)",
+            "patched": null,
+            "openPackages": [],
+            "status": "unpatched",
+            "latestPublished": "0.2.2"
+          },
+          {
+            "ghsa": "GHSA-rprm-mrvg-qp96",
+            "cve": null,
+            "severity": "high",
+            "published": "2026-11-19",
+            "summary": "Unprivileged container can crash the Kiri engine and every container via a malformed DNS query to the embedded resolver (127.0.0.11)",
+            "patched": null,
+            "openPackages": [],
+            "status": "unpatched",
+            "latestPublished": "0.2.2"
+          },
+          {
+            "ghsa": "GHSA-4xv7-3m63-r6jv",
+            "cve": null,
+            "severity": "moderate",
+            "published": "2026-11-19",
+            "summary": "Exec or copy issued right after start can run outside the container's filesystem",
+            "patched": null,
+            "openPackages": [],
+            "status": "unpatched",
+            "latestPublished": "0.2.2"
+          }
+        ]
+      },
+      "searches": {
+        "engine": "hn+nvd",
+        "queries": [
+          "libracoder/kiri CVE",
+          "libracoder/kiri vulnerability",
+          "libracoder/kiri malware",
+          "libracoder/kiri scam"
+        ],
+        "results": 20,
+        "errors": 0,
+        "hits": [],
+        "fallbacks": 4,
+        "nvd": {
+          "results": 0
+        },
+        "cves": []
+      },
+      "activity": {
+        "source": "public-page",
+        "canonical": "libracoder/kiri",
+        "stars": 11492,
+        "forks": 531,
+        "watchers": 36,
+        "openIssues": 198,
+        "hasIssues": true,
+        "contributors": 33,
+        "commits": 186,
+        "created": "2026-11-02",
+        "pushed": "2026-11-20",
+        "archived": false,
+        "ageDays": 19,
+        "flags": []
+      }
+    }
+  },
+  "JuneYaooo/rea-video": {
+    "repo": "JuneYaooo/rea-video",
+    "checked": "2026-11-20",
+    "verdict": "PASS",
+    "reasons": [],
+    "checks": {
+      "advisories": {
+        "source": "public-page",
+        "url": "https://github.com/JuneYaooo/rea-video/security/advisories",
+        "count": 0,
+        "latestRelease": "0.1.0",
+        "items": []
+      },
+      "searches": {
+        "engine": "hn+nvd",
+        "queries": [
+          "JuneYaooo/rea-video CVE",
+          "JuneYaooo/rea-video vulnerability",
+          "JuneYaooo/rea-video malware",
+          "JuneYaooo/rea-video scam"
+        ],
+        "results": 0,
+        "errors": 0,
+        "hits": [],
+        "fallbacks": 4,
+        "nvd": {
+          "results": 0
+        },
+        "cves": []
+      },
+      "activity": {
+        "source": "public-page",
+        "canonical": "JuneYaooo/rea-video",
+        "stars": 11255,
+        "forks": 1675,
+        "watchers": 21,
+        "openIssues": 8,
+        "hasIssues": true,
+        "contributors": 19,
+        "commits": 170,
+        "created": "2026-10-29",
+        "pushed": "2026-11-20",
+        "archived": false,
+        "ageDays": 23,
+        "flags": []
+      }
+    }
+  },
+  "sherlock-project/sherlock": {
+    "repo": "sherlock-project/sherlock",
+    "checked": "2026-11-20",
+    "verdict": "PASS",
+    "reasons": [],
+    "checks": {
+      "advisories": {
+        "source": "public-page",
+        "url": "https://github.com/sherlock-project/sherlock/security/advisories",
+        "count": 1,
+        "latestRelease": "0.16.2",
+        "items": [
+          {
+            "ghsa": "GHSA-v6wr-ccr4-x8g9",
+            "cve": "CVE-2026-44590",
+            "severity": "critical",
+            "published": "2026-05-07",
+            "summary": "Command Injection via pull_request_target in validate_modified_targets.yml",
+            "patched": "v0.16.1",
+            "openPackages": [],
+            "status": "patched",
+            "latestPublished": "0.16.2"
+          }
+        ]
+      },
+      "searches": {
+        "engine": "hn+nvd",
+        "queries": [
+          "sherlock-project/sherlock CVE",
+          "sherlock-project/sherlock vulnerability",
+          "sherlock-project/sherlock malware",
+          "sherlock-project/sherlock scam"
+        ],
+        "results": 16,
+        "errors": 0,
+        "hits": [],
+        "fallbacks": 4,
+        "nvd": {
+          "results": 0
+        },
+        "cves": []
+      },
+      "activity": {
+        "source": "public-page",
+        "canonical": "sherlock-project/sherlock",
+        "stars": 114838,
+        "forks": 13181,
+        "watchers": 1521,
+        "openIssues": 419,
+        "hasIssues": true,
+        "contributors": 284,
+        "commits": 2934,
+        "created": "2018-12-24",
+        "pushed": "2026-11-01",
+        "archived": false,
+        "ageDays": 2889,
+        "flags": []
+      }
+    }
+  },
+  "XiaoYouChR/Ghost-Downloader-3": {
+    "repo": "XiaoYouChR/Ghost-Downloader-3",
+    "checked": "2026-11-20",
+    "verdict": "PASS",
+    "reasons": [],
+    "checks": {
+      "advisories": {
+        "source": "public-page",
+        "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/security/advisories",
+        "count": 2,
+        "latestRelease": "4.5.11",
+        "items": [
+          {
+            "ghsa": "GHSA-w2gq-368f-g39f",
+            "cve": null,
+            "severity": "moderate",
+            "published": "2026-03-23",
+            "summary": "Path traversal in http_pack",
+            "patched": "3.8",
+            "openPackages": [],
+            "status": "patched",
+            "latestPublished": "4.5.11"
+          },
+          {
+            "ghsa": "GHSA-r6pj-mhff-75jp",
+            "cve": null,
+            "severity": "moderate",
+            "published": "2026-03-26",
+            "summary": "Browser Extension Service: Unauthenticated WebSocket Server with Cleartext Data Transmission",
+            "patched": "3.8",
+            "openPackages": [],
+            "status": "patched",
+            "latestPublished": "4.5.11"
+          }
+        ]
+      },
+      "searches": {
+        "engine": "hn+nvd",
+        "queries": [
+          "XiaoYouChR/Ghost-Downloader-3 CVE",
+          "XiaoYouChR/Ghost-Downloader-3 vulnerability",
+          "XiaoYouChR/Ghost-Downloader-3 malware",
+          "XiaoYouChR/Ghost-Downloader-3 scam"
+        ],
+        "results": 0,
+        "errors": 0,
+        "hits": [],
+        "fallbacks": 4,
+        "nvd": {
+          "results": 0
+        },
+        "cves": []
+      },
+      "activity": {
+        "source": "public-page",
+        "canonical": "XiaoYouChR/Ghost-Downloader-3",
+        "stars": 13342,
+        "forks": 826,
+        "watchers": 39,
+        "openIssues": 91,
+        "hasIssues": true,
+        "contributors": 21,
+        "commits": 1768,
+        "created": "2023-08-16",
+        "pushed": "2026-11-20",
+        "archived": false,
+        "ageDays": 1193,
+        "flags": []
+      }
+    }
+  },
+  "Tencent/LoopForge": {
+    "repo": "Tencent/LoopForge",
+    "checked": "2026-11-20",
+    "verdict": "PASS",
+    "reasons": [],
+    "checks": {
+      "advisories": {
+        "source": "public-page",
+        "url": "https://github.com/Tencent/LoopForge/security/advisories",
+        "count": 0,
+        "latestRelease": "0.4.0",
+        "items": []
+      },
+      "searches": {
+        "engine": "hn+nvd",
+        "queries": [
+          "Tencent/LoopForge CVE",
+          "Tencent/LoopForge vulnerability",
+          "Tencent/LoopForge malware",
+          "Tencent/LoopForge scam"
+        ],
+        "results": 1,
+        "errors": 0,
+        "hits": [],
+        "fallbacks": 4,
+        "nvd": {
+          "results": 0
+        },
+        "cves": []
+      },
+      "activity": {
+        "source": "public-page",
+        "canonical": "Tencent/LoopForge",
+        "stars": 5209,
+        "forks": 720,
+        "watchers": 99,
+        "openIssues": 273,
+        "hasIssues": true,
+        "contributors": 22,
+        "commits": 372,
+        "created": "2026-07-28",
+        "pushed": "2026-11-20",
+        "archived": false,
+        "ageDays": 116,
         "flags": []
       }
     }
