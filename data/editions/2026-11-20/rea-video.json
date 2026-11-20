@@ -1,0 +1,187 @@
+{
+  "repo": "JuneYaooo/rea-video",
+  "name": "rea-video",
+  "tagline": "A video detective that watches any clip shot by shot, tells you which parts are real and which are AI-made, and shows you how to remake it.",
+  "sentence": "Give it a video file, and it splits it into shots, labels each one as real footage, AI-generated, 3D animation, or screen recording - then writes a step-by-step plan to recreate the whole thing.",
+  "fit": "you",
+  "links": {
+    "website": "https://www.reavideo.ai",
+    "docs": "https://github.com/JuneYaooo/rea-video"
+  },
+  "visual": {
+    "src": "assets/shots/rea-video-unboxing.jpg",
+    "width": 1200,
+    "height": 822,
+    "alt": "rea-video analyzing an unboxing video: 12 shots labeled with confidence scores - shots 1, 4, 5, 7 marked 'real 88-93%', shot 6 at 'real 93%', shots 2, 3, 10 at 'AI video 53-72%', and shot 11 at 'AI video 53%'.",
+    "caption": "An unboxing video broken into 12 shots, each labeled as real footage or AI-generated with a confidence score."
+  },
+  "board": [
+    {
+      "role": "problem",
+      "say": "You can't tell which parts of a video are real footage and which are AI-generated - and if you wanted to recreate it, you wouldn't know where to start."
+    },
+    {
+      "role": "trigger",
+      "say": "You ask Claude Code to install rea-video and break down a video file on your computer."
+    },
+    {
+      "role": "input",
+      "say": "A video file - any format that ffmpeg (a video-processing tool) can read."
+    },
+    {
+      "role": "does",
+      "say": "Splits the video at every scene change and classifies each shot.",
+      "steps": [
+        "Detects scene changes and cuts the video into individual shots",
+        "Labels each shot as filmed, AI-generated, digital human, 3D render, code animation, or screen recording",
+        "Checks for embedded AI-generation markers like C2PA tags (digital stamps left by tools such as Google Veo)",
+        "Optionally, a vision-capable model reviews uncertain shots and writes a full remake plan"
+      ]
+    },
+    {
+      "role": "result",
+      "say": "A shot-by-shot breakdown of the entire video, with confidence scores.",
+      "outputs": [
+        {
+          "what": "Shot-by-shot classification",
+          "eg": "12 shots identified: 6 real footage (88-93% confidence), 5 AI-generated (53-99%), 1 3D render (99%)"
+        },
+        {
+          "what": "A VIDEO.md breakdown file",
+          "eg": "An open-format document listing each shot's type, timing, evidence, and frame-rate patterns"
+        },
+        {
+          "what": "A remake plan (optional)",
+          "eg": "Step-by-step instructions showing which tool made each AI shot and what prompt could recreate it"
+        }
+      ]
+    }
+  ],
+  "before": [
+    "You watch a viral video and can't tell which shots are filmed and which are AI-generated",
+    "Recreating a video's style means guessing at tools, prompts, and techniques shot by shot",
+    "Checking whether a video contains AI-generated content requires frame-by-frame manual inspection"
+  ],
+  "after": [
+    "Every shot is labeled with its type and a confidence score - real, AI, 3D, screen recording - in seconds",
+    "A remake plan tells you exactly which tools and prompts could recreate each shot",
+    "Embedded AI markers (like digital stamps from Google Veo) are detected automatically"
+  ],
+  "uses_note": "rea-video is 22 days old. Real-world testing beyond the developer's own demos is very early.",
+  "uses": [],
+  "pulse": {
+    "gain": "11.2K stars in 22 days since launch",
+    "history": [
+      ["2026-11-06", 2533],
+      ["2026-11-20", 11248]
+    ]
+  },
+  "coverage": [
+    {
+      "plat": "AlphaSignal",
+      "title": "rea-video Tears Apart Any Video Shot by Shot With 99.6% Accuracy",
+      "url": "https://alphasignal.ai/news/rea-video-tears-apart-any-video-shot-by-shot-with-99-6-accuracy",
+      "meta": "Nov 5, 2026 - 2,950 upvotes"
+    },
+    {
+      "plat": "Medium / Level Up Coding",
+      "title": "I Tried the Viral rea-video 0.1. It Called My Real Video AI.",
+      "url": "https://levelup.gitconnected.com/i-tried-the-viral-rea-video-0-1-it-called-my-real-video-ai-edf9905d59f1",
+      "meta": "Nov 2026",
+      "tone": "critical"
+    },
+    {
+      "plat": "Trendshift",
+      "title": "Monthly trending #21",
+      "url": "https://trendshift.io",
+      "meta": "Nov 2026"
+    },
+    {
+      "plat": "findarepo",
+      "title": "Listed in digest",
+      "url": "https://findarepo.com",
+      "meta": "Nov 20, 2026"
+    },
+    {
+      "plat": "Zoomit",
+      "title": "rea-video reverse engineering tool coverage",
+      "url": "https://www.zoomit.ir/ai-articles/470548-rea-video-reverse-engineering-tool/",
+      "meta": "Nov 2026"
+    }
+  ],
+  "trending": [
+    "trendshift: monthly #21",
+    "findarepo: listed in digest"
+  ],
+  "star_check": "findarepo: looks organic",
+  "try": {
+    "effort": "minutes",
+    "steps": [
+      "Ask Claude Code: 'Install https://github.com/JuneYaooo/rea-video' - it sets up Python, ffmpeg (a video-processing tool), and the skill automatically",
+      "Say 'Break down this video: /path/to/your-video.mp4' - it splits the video into shots and classifies each one",
+      "Read the VIDEO.md file it creates - each shot is listed with its type, timing, and confidence score"
+    ],
+    "paste": "/skillspector https://github.com/JuneYaooo/rea-video\nThen: Install https://github.com/JuneYaooo/rea-video, then break down a short video file on your computer. 10 minutes."
+  },
+  "footprint": {
+    "disk": "The tool itself is small (Python scripts). Two sound-separation models download on first use (sizes not published). Requires ffmpeg (a video-processing tool) and Python 3.10+.",
+    "memory": "no data found",
+    "runs_on": "Any machine with Python 3.10+ and ffmpeg - macOS, Windows, or Linux. Runs as a command-line tool through Claude Code or another coding agent. Optional: a vision-capable model (Gemini or Doubao) for reviewing uncertain shots.",
+    "source": {
+      "title": "rea-video GitHub",
+      "url": "https://github.com/JuneYaooo/rea-video"
+    }
+  },
+  "verdict": {
+    "best_for": [
+      "Content creators who want to understand how a viral video was made - which shots are real and which are AI",
+      "Anyone checking whether a video contains AI-generated content",
+      "Video producers who want a shot-by-shot blueprint for recreating a style"
+    ],
+    "skip_if": [
+      "You need legally certified AI detection - this is not a forensic or legal tool",
+      "You only work with long-form video (the tool is designed for short clips)",
+      "You want a point-and-click app - this runs through a coding agent like Claude Code"
+    ],
+    "alternatives": [
+      {
+        "name": "Hive Moderation",
+        "url": "https://hivemoderation.com",
+        "line": "A commercial AI-detection service with an API - detects AI-generated images and video but doesn't do shot-by-shot breakdown"
+      },
+      {
+        "name": "C2PA Verify",
+        "url": "https://contentcredentials.org/verify",
+        "line": "A free tool that reads content credentials (digital stamps) in images and video - checks provenance but doesn't classify shots"
+      }
+    ]
+  },
+  "watch": [
+    "**Accuracy claims are unverified.** The project and press say 98-99.6% accuracy, but no independent benchmark has confirmed these numbers. One hands-on test found it got 2 of 4 shots right on a phone clip.",
+    "**Very early.** Version 0.1.0 launched November 11, 2026. Expect rough edges and limited documentation (much of it is in Chinese for now).",
+    "**Not a legal tool.** The project itself says it is not a certified or legally recognized detector. Don't rely on it for legal or compliance decisions.",
+    "**Re-encoded video drops accuracy.** The project's own numbers say accuracy falls from 98%+ to 88.6% on re-encoded uploads (like videos downloaded from social media) without a vision model."
+  ],
+  "sources": [
+    {
+      "title": "rea-video GitHub",
+      "url": "https://github.com/JuneYaooo/rea-video",
+      "date": "2026-11-20"
+    },
+    {
+      "title": "rea-video website",
+      "url": "https://www.reavideo.ai",
+      "date": "2026-11-20"
+    },
+    {
+      "title": "AlphaSignal coverage",
+      "url": "https://alphasignal.ai/news/rea-video-tears-apart-any-video-shot-by-shot-with-99-6-accuracy",
+      "date": "2026-11-05"
+    },
+    {
+      "title": "Medium hands-on test",
+      "url": "https://levelup.gitconnected.com/i-tried-the-viral-rea-video-0-1-it-called-my-real-video-ai-edf9905d59f1",
+      "date": "2026-11-20"
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "repo": "erkamyaman/rust-anything",
+  "name": "rust-anything",
+  "tagline": "A tool that rewrites your app in Rust, one piece at a time, proving each piece still works.",
+  "sentence": "Records how your existing app behaves, then has a coding agent rewrite each piece in Rust and check it matches - like turning Prettier from JavaScript to Rust for 19x the speed.",
+  "fit": "developers",
+  "links": {
+    "docs": "https://github.com/erkamyaman/rust-anything"
+  },
+  "visual": {
+    "src": "assets/shots/rust-anything.png",
+    "width": 1280,
+    "height": 640,
+    "alt": "rust-anything 2.0 banner with a metal crab mascot and benchmark results: Prettier rewritten in Rust runs 19x faster with 17,224 runs checked and zero mismatches, json-server memory drops from 74 MB to 3.5 MB.",
+    "caption": "The project's benchmarks: Prettier 19x faster in Rust, json-server memory from 74 MB to 3.5 MB."
+  },
+  "board": [
+    {
+      "role": "problem",
+      "say": "Your app works but it's slow or uses too much memory, and rewriting it all at once is too risky."
+    },
+    {
+      "role": "trigger",
+      "say": "A developer runs a command that records how the app behaves today - every request and response."
+    },
+    {
+      "role": "input",
+      "say": "The piece of your app to rewrite (a file, a route, a function) and its recorded behavior."
+    },
+    {
+      "role": "does",
+      "say": "A coding agent rewrites the piece in Rust, then the tool checks it against the recording.",
+      "steps": [
+        "Records every input and output of the original code - the 'behavior tape'",
+        "A coding agent (like Claude Code) writes the Rust replacement",
+        "Replays the tape against the new Rust code and flags any mismatch",
+        "If it passes, swaps the Rust version in; if not, the agent fixes and retries"
+      ]
+    },
+    {
+      "role": "result",
+      "say": "A faster, leaner version of your app - proven to behave the same.",
+      "outputs": [
+        {
+          "what": "A Rust replacement for the piece you chose",
+          "eg": "Prettier's formatter rewritten in Rust: 19x faster, 17,224 runs checked with zero mismatches"
+        },
+        {
+          "what": "A parity report showing what changed",
+          "eg": "json-server ported to Rust: memory dropped from 74 MB to 3.5 MB, all routes match"
+        }
+      ]
+    }
+  ],
+  "before": [
+    "Rewriting a slow app means months of work and the risk that the new version doesn't do the same thing",
+    "Performance tuning in the original language hits a ceiling on speed and memory"
+  ],
+  "after": [
+    "Pick the slowest piece, record it, let a coding agent rewrite it in Rust, and prove it matches before it ships",
+    "Early benchmarks show 19x speed gains and memory dropping from 74 MB to 3.5 MB on real tools"
+  ],
+  "uses_note": "rust-anything is 4 days old. No independent user reports have been published yet.",
+  "uses": [],
+  "pulse": {
+    "gain": "5.9K stars in 4 days since launch",
+    "history": [
+      ["2026-11-20", 5950]
+    ]
+  },
+  "coverage": [
+    {
+      "plat": "explainx.ai",
+      "title": "rust-anything: Incremental Rewrite with Recorded Parity",
+      "url": "https://explainx.ai/blog/rust-anything-incremental-rewrite-recorded-parity-mcp-2026",
+      "meta": "Nov 18, 2026 - by Yash Thakker"
+    },
+    {
+      "plat": "Trendshift",
+      "title": "#1 Rust trending",
+      "url": "https://trendshift.io/repositories/363468",
+      "meta": "Nov 17, 2026"
+    },
+    {
+      "plat": "findarepo",
+      "title": "Listed in digest",
+      "url": "https://findarepo.com/repo/erkamyaman/rust-anything/",
+      "meta": "Nov 2026 - star credibility 88/100, looks organic"
+    }
+  ],
+  "trending": [
+    "trendshift: #1 Rust trending (Nov 17)",
+    "findarepo: looks organic (88/100)"
+  ],
+  "star_check": "findarepo: looks organic (88/100), single-day jump of +1.7K stars flagged but pattern consistent with genuine launch",
+  "try": {
+    "effort": "developer",
+    "steps": [
+      "Install with `cargo install rust-anything` or download a prebuilt binary from [GitHub Releases](https://github.com/erkamyaman/rust-anything/releases)",
+      "Run `rust-anything setup` in a TypeScript, Python, Go, Ruby, Java or C project to configure the agent and recording",
+      "Run `rust-anything record` on a module, then `rust-anything port` to have the agent rewrite it in Rust and check parity"
+    ],
+    "paste": "/skillspector https://github.com/erkamyaman/rust-anything\nThen: Install with `cargo install rust-anything`, run `rust-anything setup` in a small Node.js project, then `rust-anything record` and `rust-anything port` on one module. 10 minutes."
+  },
+  "footprint": {
+    "disk": "no data found (prebuilt binaries on GitHub Releases; cargo install compiles from source)",
+    "memory": "no data found",
+    "runs_on": "macOS, Windows, Linux. Needs the Rust toolchain for source install, or use prebuilt binaries. Works with Claude Code, Codex, Cursor and Gemini as the coding agent. Supports TypeScript, JavaScript, Python, Go, Ruby, Java, C (PHP and C# in preview).",
+    "source": {
+      "title": "rust-anything GitHub",
+      "url": "https://github.com/erkamyaman/rust-anything"
+    }
+  },
+  "verdict": {
+    "best_for": [
+      "Teams with slow Node.js or Python services that want Rust performance without a full rewrite",
+      "Developers who want proven parity before swapping any code",
+      "Anyone already using a coding agent who wants it to handle the rewrite"
+    ],
+    "skip_if": [
+      "You don't write code - this is a developer tool that needs Rust and a coding agent installed",
+      "Your app relies on timestamps or random values - recordings need extra setup for those",
+      "You need PHP or C# support - those bridges are still in preview"
+    ],
+    "alternatives": [
+      {
+        "name": "Manual Rust rewrites",
+        "url": "https://zeli.app/en/story/49315372",
+        "line": "Write Rust by hand and test manually - proven for the Linux kernel but slower and riskier for app code"
+      },
+      {
+        "name": "Craft Anything",
+        "repo": "storytold/craft-anything",
+        "url": "https://github.com/storytold/craft-anything",
+        "line": "Rebuilds any app from screenshots and visible behavior - broader scope, but doesn't target Rust performance"
+      }
+    ]
+  },
+  "watch": [
+    "**4 days old, single contributor.** The entire project is by one developer (erkamyaman). Early and unproven at scale.",
+    "**Author benchmarks only.** The 19x Prettier and 3.5 MB json-server numbers are from the maker's own demos, not independent tests.",
+    "**Recordings only cover what you test.** Concurrency bugs, security issues, and edge cases the tape never saw won't be caught.",
+    "**PHP and C# are partial.** Those language bridges are in preview and not yet full parity."
+  ],
+  "sources": [
+    {
+      "title": "rust-anything GitHub",
+      "url": "https://github.com/erkamyaman/rust-anything",
+      "date": "2026-11-20"
+    },
+    {
+      "title": "explainx.ai coverage",
+      "url": "https://explainx.ai/blog/rust-anything-incremental-rewrite-recorded-parity-mcp-2026",
+      "date": "2026-11-18"
+    },
+    {
+      "title": "Trendshift listing",
+      "url": "https://trendshift.io/repositories/363468",
+      "date": "2026-11-20"
+    },
+    {
+      "title": "findarepo listing",
+      "url": "https://findarepo.com/repo/erkamyaman/rust-anything/",
+      "date": "2026-11-20"
+    }
+  ]
+}

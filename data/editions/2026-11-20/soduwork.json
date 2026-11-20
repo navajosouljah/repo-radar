@@ -1,0 +1,155 @@
+{
+  "repo": "mdiri-ai/SoduWork",
+  "name": "SoduWork",
+  "tagline": "A team workspace where you file requests, AI agents do the work, and a human approves before it goes out.",
+  "sentence": "Routes your team's work requests - 'write a weekly brief,' 'review this contract' - to AI agents that do the job, with a human approval step before anything leaves the building.",
+  "fit": "developers",
+  "links": {
+    "docs": "https://dev.soduwork.ai"
+  },
+  "visual": {
+    "src": "assets/shots/soduwork.png",
+    "width": 2240,
+    "height": 2738,
+    "alt": "SoduWork product architecture diagram showing four layers: work entry points (desktop app, web admin console, planned mobile and web apps), a hub for collaboration and task dispatch with execution governance, an execution environment with local desktop, workstation runner and cloud runner options, and a capabilities layer with model services, plugins, file storage and business data.",
+    "caption": "SoduWork's architecture: requests come in through the desktop app, the hub dispatches work to AI agents, and results go through governance."
+  },
+  "board": [
+    {
+      "role": "problem",
+      "say": "Your team uses half a dozen AI tools, nobody tracks what was approved, and work slips through without review."
+    },
+    {
+      "role": "trigger",
+      "say": "A team member opens the SoduWork desktop app and files a request - 'draft this report' or 'audit last week's expenses.'"
+    },
+    {
+      "role": "input",
+      "say": "The request, any attached files, and the approval rules - who signs off and what the AI is allowed to do."
+    },
+    {
+      "role": "does",
+      "say": "The hub picks the right AI agent, the agent does the work, and a reviewer approves the result.",
+      "steps": [
+        "The hub reads the request and routes it to the right AI agent and workspace",
+        "The agent does the work - writes the draft, pulls the data, runs the check",
+        "The finished result goes to the designated reviewer for approval before it leaves",
+        "Every step is logged: who asked, which agent ran, what it produced, who approved"
+      ]
+    },
+    {
+      "role": "result",
+      "say": "Finished work with a complete record of who asked, what AI did, and who signed off.",
+      "outputs": [
+        {
+          "what": "A finished deliverable with an approval record",
+          "eg": "A weekly team brief drafted by AI, reviewed by the team lead, logged with every step"
+        },
+        {
+          "what": "A complete history of every request",
+          "eg": "The audit log shows 47 requests last month: 38 approved, 6 sent back for changes, 3 rejected"
+        }
+      ]
+    }
+  ],
+  "before": [
+    "Team members each use their own AI tools, and there's no central record of what AI produced or who approved it",
+    "Sensitive work goes through AI without a human checkpoint, and mistakes slip out unchecked"
+  ],
+  "after": [
+    "Every AI task goes through one system with a human approval step and a full audit log",
+    "The team sees all requests, results and approvals in one place instead of scattered across tools"
+  ],
+  "uses_note": "SoduWork is 22 days old. No independent user reports have been published yet.",
+  "uses": [],
+  "pulse": {
+    "gain": "5.3K stars in 22 days since launch",
+    "history": [
+      ["2026-11-20", 5253]
+    ]
+  },
+  "coverage": [
+    {
+      "plat": "Trendshift",
+      "title": "Daily trending #5",
+      "url": "https://trendshift.io",
+      "meta": "Nov 2026"
+    },
+    {
+      "plat": "findarepo",
+      "title": "Listed in digest",
+      "url": "https://findarepo.com/repo/mdiri-ai/SoduWork/",
+      "meta": "Nov 2026"
+    }
+  ],
+  "trending": [
+    "trendshift: daily trending #5",
+    "findarepo: listed in digest, looks organic"
+  ],
+  "star_check": "findarepo: looks organic",
+  "try": {
+    "effort": "developer",
+    "steps": [
+      "Download the desktop app for your OS from [GitHub Releases](https://github.com/mdiri-ai/SoduWork/releases/latest) (about 230 MB)",
+      "Start the hub server with `python3 ops/self-host/deploy.py up` (needs Python 3.12+ and Node.js 22.19+)",
+      "Open the desktop app, connect to the hub, and file a test request to see the full dispatch and approval flow"
+    ],
+    "paste": "/skillspector https://github.com/mdiri-ai/SoduWork\nThen: Clone the repo, run `python3 ops/self-host/deploy.py up` to start the hub, download the desktop app from Releases, and file a test request. 10 minutes."
+  },
+  "footprint": {
+    "disk": "About 232 MB for the Linux desktop app (.deb), 207 MB (.rpm). The hub server requires Python 3.12+ and Node.js 22.19+ installed.",
+    "memory": "no data found",
+    "runs_on": "Desktop app for Windows, macOS and Linux. The hub server needs Python 3.12+, Node.js 22.19+ and Git. Planned: mobile app and web app (not yet available).",
+    "source": {
+      "title": "SoduWork GitHub Releases",
+      "url": "https://github.com/mdiri-ai/SoduWork/releases"
+    }
+  },
+  "verdict": {
+    "best_for": [
+      "Teams that want one system for all AI work with human approval built in",
+      "Organizations that need an audit trail of every AI-generated deliverable",
+      "Developers building a governed AI workspace for their company"
+    ],
+    "skip_if": [
+      "You don't write code - setting up the hub needs Python and Node.js",
+      "You work solo - SoduWork is built for teams with approval workflows",
+      "You want a hosted service - as of November 2026, it's self-hosted only"
+    ],
+    "alternatives": [
+      {
+        "name": "Slack + individual AI tools",
+        "url": "https://slack.com",
+        "line": "What most teams use today - familiar but no central governance or audit trail for AI work"
+      },
+      {
+        "name": "Dify",
+        "url": "https://dify.ai",
+        "line": "An AI workflow platform - focuses on building AI apps rather than governing team-wide AI use"
+      }
+    ]
+  },
+  "watch": [
+    "**22 days old, no public users.** The project launched less than a month ago and no independent users have reported their experience.",
+    "**No independent coverage.** No blog posts, reviews or articles about SoduWork were found outside of trending aggregators.",
+    "**Needs a developer to set up.** The hub server requires Python 3.12+ and Node.js 22.19+, so a non-technical person can't get started alone.",
+    "**Website returned 403.** The main site at service.soduwork.ai was not accessible during review, so the hosted version could not be verified."
+  ],
+  "sources": [
+    {
+      "title": "SoduWork GitHub",
+      "url": "https://github.com/mdiri-ai/SoduWork",
+      "date": "2026-11-20"
+    },
+    {
+      "title": "SoduWork developer docs",
+      "url": "https://dev.soduwork.ai",
+      "date": "2026-11-20"
+    },
+    {
+      "title": "SoduWork GitHub Releases",
+      "url": "https://github.com/mdiri-ai/SoduWork/releases",
+      "date": "2026-11-20"
+    }
+  ]
+}

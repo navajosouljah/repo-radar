@@ -1,0 +1,177 @@
+{
+  "repo": "vercel-labs/agent-browser",
+  "name": "Agent Browser",
+  "tagline": "A tool that lets your AI assistant open, read, and click real web pages on your behalf.",
+  "sentence": "Gives your AI coding assistant a real web browser so it can fill forms, check pages, and test sites without you touching a mouse.",
+  "fit": "you",
+  "links": {
+    "website": "https://agent-browser.dev",
+    "docs": "https://agent-browser.dev/docs"
+  },
+  "board": [
+    {
+      "role": "problem",
+      "say": "Your AI assistant can write code but can't see or use the web pages it builds."
+    },
+    {
+      "role": "trigger",
+      "say": "You ask your AI assistant to open a page - it runs `agent-browser open <url>`."
+    },
+    {
+      "role": "input",
+      "say": "A web address, plus instructions like 'fill in the signup form' or 'check this page loads correctly.'"
+    },
+    {
+      "role": "does",
+      "say": "The browser opens the page and feeds a compact summary of every button, link, and field back to the assistant.",
+      "steps": [
+        "Opens a real Chrome browser and loads the page",
+        "Reads every interactive element (buttons, links, form fields) and labels each one with a short reference like @e1, @e2",
+        "The assistant reads those labels and says which to click, type into, or check",
+        "Takes a screenshot so the assistant can verify what happened"
+      ]
+    },
+    {
+      "role": "result",
+      "say": "The assistant completes web tasks and shows you proof.",
+      "outputs": [
+        {
+          "what": "Completed web actions",
+          "eg": "The assistant fills a contact form: types 'Jane Doe' into @e3 (name field), clicks @e7 (submit), and confirms the 'Thank you' message appeared"
+        },
+        {
+          "what": "Screenshots and recordings",
+          "eg": "A screenshot of the finished page, or a 60-frame-per-second video of the assistant navigating a checkout flow"
+        },
+        {
+          "what": "Performance numbers",
+          "eg": "Core Web Vitals report showing how fast the page loads and whether the layout shifts around"
+        }
+      ]
+    }
+  ],
+  "before": [
+    "Your AI assistant writes code but can't check whether the page actually works - you open a browser and test it yourself",
+    "Automating web tasks means learning scripting tools like Playwright, which are fragile and need updating when sites change"
+  ],
+  "after": [
+    "Your assistant opens pages, fills forms, clicks buttons, and takes screenshots to prove it worked",
+    "No scripting needed - the assistant reads the page like a person would and decides what to click next"
+  ],
+  "uses_note": "Agent Browser has 1.6 million installs on skills.sh, but specific named-user case studies are scarce. Most documented use is in tutorials and skill catalogs.",
+  "uses": [],
+  "pulse": {
+    "gain": "+8.7K stars this month, 53K total",
+    "history": [
+      ["2026-11-20", 52985]
+    ]
+  },
+  "coverage": [
+    {
+      "plat": "HyScaler",
+      "title": "How to Use Agent Browser",
+      "url": "https://hyscaler.com/insights/how-to-use-agent-browser/",
+      "meta": "Nov 16, 2026 - step-by-step guide with demo store walkthrough"
+    },
+    {
+      "plat": "Webfuse",
+      "title": "Agent Browser vs. Puppeteer & Playwright",
+      "url": "https://www.webfuse.com/blog/agent-browser-vs-puppeteer-and-playwright",
+      "meta": "Apr 2026 - comparison with token-count benchmark"
+    },
+    {
+      "plat": "Trendshift",
+      "title": "Monthly trending #25",
+      "url": "https://trendshift.io",
+      "meta": "Nov 2026"
+    },
+    {
+      "plat": "skills.sh",
+      "title": "All-time and trending lists",
+      "url": "https://skills.sh/vercel-labs/agent-browser",
+      "meta": "Nov 2026 - 1.6M installs"
+    }
+  ],
+  "trending": [
+    "trendshift: monthly trending #25",
+    "skills.sh: all-time and trending",
+    "findarepo: looks organic"
+  ],
+  "star_check": "findarepo: looks organic",
+  "try": {
+    "effort": "minutes",
+    "steps": [
+      "Install with npm: `npm install -g agent-browser`, then run `agent-browser install` to [download Chrome](https://agent-browser.dev/installation) (about 200 MB). Or use Homebrew: `brew install agent-browser`",
+      "Open a page: `agent-browser open https://example.com` - it launches Chrome and prints a snapshot of every clickable element",
+      "Tell it what to do: `agent-browser act 'click the first link'` and it clicks, then `agent-browser screenshot` to see the result"
+    ],
+    "paste": "/skillspector https://github.com/vercel-labs/agent-browser\nThen: npm install -g agent-browser && agent-browser install. Open a page with `agent-browser open <url>`, take a snapshot, and act on an element. 10 minutes."
+  },
+  "footprint": {
+    "disk": "About 20 MB for the binary, plus about 200 MB for Chrome for Testing (downloaded by `agent-browser install`).",
+    "memory": "no data found",
+    "runs_on": "macOS, Windows, Linux. Node.js 18+ required for the npm install path. Also available via Homebrew.",
+    "source": {
+      "title": "Agent Browser installation docs",
+      "url": "https://agent-browser.dev/installation"
+    }
+  },
+  "verdict": {
+    "best_for": [
+      "Anyone who uses Claude Code and wants their assistant to check web pages or fill forms",
+      "People building websites who want their AI assistant to verify the site works after each change",
+      "Anyone automating repetitive web tasks like filling applications or checking prices"
+    ],
+    "skip_if": [
+      "You don't use an AI coding assistant - this tool is designed for AI agents, not for browsing yourself",
+      "You need pixel-perfect browser test scripts - Playwright is still better for that",
+      "You're on a machine with less than 1 GB of free disk space"
+    ],
+    "alternatives": [
+      {
+        "name": "Playwright",
+        "url": "https://playwright.dev",
+        "line": "Microsoft's browser automation framework - more precise but requires writing scripts by hand"
+      },
+      {
+        "name": "Agent Desktop",
+        "repo": "vercel-labs/agent-desktop",
+        "url": "https://github.com/vercel-labs/agent-desktop",
+        "line": "From the same team - automates native desktop apps, not just web pages"
+      }
+    ]
+  },
+  "watch": [
+    "**Chromium download.** The first `agent-browser install` downloads about 200 MB of Chrome for Testing. This is a one-time cost, but it may surprise you on a metered connection.",
+    "**AI-only tool.** Agent Browser is designed for AI agents, not for people to use directly. Without an AI assistant like Claude Code, the snapshots and element references won't make much sense.",
+    "**Fast release cycle.** The project ships new versions frequently (v0.43.0 as of Nov 12, 2026). Commands and options may change between versions.",
+    "**No named case studies.** Despite 1.6 million installs, specific stories of teams or individuals using it in production are hard to find."
+  ],
+  "sources": [
+    {
+      "title": "Agent Browser GitHub",
+      "url": "https://github.com/vercel-labs/agent-browser",
+      "date": "2026-11-20"
+    },
+    {
+      "title": "Agent Browser docs",
+      "url": "https://agent-browser.dev",
+      "date": "2026-11-20"
+    },
+    {
+      "title": "skills.sh page",
+      "url": "https://skills.sh/vercel-labs/agent-browser",
+      "date": "2026-11-20"
+    },
+    {
+      "title": "HyScaler guide",
+      "url": "https://hyscaler.com/insights/how-to-use-agent-browser/",
+      "date": "2026-11-16"
+    },
+    {
+      "title": "Webfuse comparison",
+      "url": "https://www.webfuse.com/blog/agent-browser-vs-puppeteer-and-playwright",
+      "date": "2026-04"
+    }
+  ]
+}

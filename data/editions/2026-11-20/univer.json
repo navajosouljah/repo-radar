@@ -1,0 +1,193 @@
+{
+  "repo": "dream-num/univer",
+  "name": "Univer",
+  "tagline": "An open-source toolkit that adds real spreadsheets, documents and slides to any website or app.",
+  "sentence": "Gives developers a ready-made office editor - spreadsheets with 450+ Excel formulas, documents and slides - that they build right into a product, like having Google Sheets' formula engine inside your own app.",
+  "fit": "developers",
+  "links": {
+    "website": "https://univer.ai",
+    "demo": "https://univer.ai/demo/sheets",
+    "docs": "https://docs.univer.ai"
+  },
+  "visual": {
+    "src": "assets/shots/univer.webp",
+    "width": 3600,
+    "height": 1320,
+    "alt": "Univer Sheets editing a sales data spreadsheet with columns for Month, Region, Product, Units, ASP, Revenue, COGS, Gross margin, GM% and Row check, showing 23 rows of beverage product data across North America, Europe, APAC and LATAM regions.",
+    "caption": "Univer Sheets running in the browser with a full toolbar, formula bar and real-time data."
+  },
+  "board": [
+    {
+      "role": "problem",
+      "say": "Your team needs spreadsheets or documents inside your own product, but building an office editor from scratch would take years."
+    },
+    {
+      "role": "trigger",
+      "say": "A developer adds Univer's code packages to the project and sets up the editor view."
+    },
+    {
+      "role": "input",
+      "say": "The layout, formulas and permissions for the spreadsheet, document or slideshow your users will see."
+    },
+    {
+      "role": "does",
+      "say": "Renders a full office editor in the browser and keeps everyone's changes in sync.",
+      "steps": [
+        "Draws a spreadsheet, document or slide editor with a toolbar, formula bar and cell editing",
+        "Runs 450+ Excel-compatible formulas right in the browser - SUM, VLOOKUP, pivot tables and more",
+        "Syncs edits between users in real time so two people can work on the same sheet at once"
+      ]
+    },
+    {
+      "role": "result",
+      "say": "A working office editor inside your own product, not a redirect to Google Sheets.",
+      "outputs": [
+        {
+          "what": "An embedded spreadsheet editor",
+          "eg": "A sales dashboard with live formulas calculating revenue, COGS and gross margin across 4 regions"
+        },
+        {
+          "what": "Real-time collaboration",
+          "eg": "Two team members editing the same budget sheet at once, changes appearing instantly"
+        },
+        {
+          "what": "Server-side processing",
+          "eg": "A nightly job that reads an uploaded Excel file, runs calculations, and emails the result"
+        }
+      ]
+    }
+  ],
+  "before": [
+    "Teams switch to Google Sheets or Excel Online for any spreadsheet work, losing context and control",
+    "Building even a basic spreadsheet editor means years of formula logic, rendering and collaboration code"
+  ],
+  "after": [
+    "Spreadsheets, documents and slides live inside your own product, with 450+ Excel-compatible formulas",
+    "Real-time collaboration comes built in - no separate sync layer to build"
+  ],
+  "uses_note": "Univer says it has enterprise customers but names none publicly. The project is 4 years old with 30K+ stars and 6,100+ commits, so adoption is likely but not documented.",
+  "uses": [],
+  "pulse": {
+    "gain": "+7.2K stars this week, +8.1K this month",
+    "history": [
+      ["2026-10-23", 22734],
+      ["2026-11-20", 30831]
+    ]
+  },
+  "coverage": [
+    {
+      "plat": "Bright Coding",
+      "title": "Univer: The Isomorphic Spreadsheet Framework Developers Crave",
+      "url": "https://blog.brightcoding.dev/2026/02/06/univer-the-isomorphic-spreadsheet-framework-developers-crave",
+      "meta": "Feb 6, 2026 - promotional tone, no independent testing"
+    },
+    {
+      "plat": "LinuxLinks",
+      "title": "Univer: Build AI-Native Spreadsheets",
+      "url": "https://www.linuxlinks.com/univer-build-ai-native-spreadsheets/",
+      "meta": "Apr 5, 2026 - by Steve Emms, descriptive overview"
+    },
+    {
+      "plat": "36Kr",
+      "title": "Univer founders profile (Chinese)",
+      "url": "https://eu.36kr.com/zh/p/3675553046831752",
+      "meta": "2026 - Chinese tech press"
+    },
+    {
+      "plat": "Trendshift",
+      "title": "Monthly trending #22",
+      "url": "https://trendshift.io",
+      "meta": "Nov 2026"
+    },
+    {
+      "plat": "GitHub Trending",
+      "title": "Weekly trending",
+      "url": "https://github.com/trending",
+      "meta": "Nov 2026"
+    }
+  ],
+  "trending": [
+    "github-trending: weekly trending",
+    "trendshift: monthly trending #22"
+  ],
+  "try": {
+    "effort": "developer",
+    "steps": [
+      "Try the live spreadsheet demo at [Univer Sheets Demo](https://univer.ai/demo/sheets) - no install needed",
+      "Read the [Quick Start guide](https://docs.univer.ai/guides/sheets) to embed Univer Sheets in a project",
+      "Add `@univerjs/presets` and `@univerjs/preset-sheets-core` to your project and render an editor in under 50 lines"
+    ],
+    "paste": "/skillspector https://github.com/dream-num/univer\nThen: Create a new project with `pnpm create vite`, add `@univerjs/presets @univerjs/preset-sheets-core`, and follow the Quick Start to render a spreadsheet. 10 minutes."
+  },
+  "footprint": {
+    "disk": "About 500 KB browser bundle for sheets (estimate from third-party comparison, not independently verified).",
+    "memory": "Runs in the browser. Handles hundreds of thousands of cells (maker's claim, no independent benchmark).",
+    "runs_on": "Chrome 88+, Edge 88+, Safari 14.1+, Firefox. Node.js 18.17+ for headless (server-side calculations without a browser). No native app - it runs inside a website.",
+    "source": {
+      "title": "Univer docs",
+      "url": "https://docs.univer.ai"
+    }
+  },
+  "verdict": {
+    "best_for": [
+      "Teams building a product that needs spreadsheet or document editing built in",
+      "Developers who want Excel-compatible formulas without building a formula engine",
+      "Products that need real-time collaboration on structured data"
+    ],
+    "skip_if": [
+      "You don't write code - this is a developer toolkit, not a standalone app",
+      "You just need to read or write Excel files - a file-conversion library is simpler",
+      "You need mobile editing - mobile support is planned but not shipped yet"
+    ],
+    "alternatives": [
+      {
+        "name": "Google Sheets (embedded)",
+        "url": "https://developers.google.com/sheets",
+        "line": "The hosted option everyone knows - no code to maintain, but your data lives on Google's servers"
+      },
+      {
+        "name": "Handsontable",
+        "url": "https://handsontable.com",
+        "line": "Another spreadsheet component for the browser - commercial license, more mature but fewer office features"
+      },
+      {
+        "name": "Luckysheet",
+        "url": "https://github.com/dream-num/Luckysheet",
+        "line": "Univer's predecessor from the same team - simpler but no longer actively developed"
+      }
+    ]
+  },
+  "watch": [
+    "**No named customers.** The project says it has enterprise users but names none publicly. At 30K+ stars and 4 years old, adoption is likely but unverified.",
+    "**Developer tool, not a standalone app.** JJ can't use this directly - a developer has to embed it into a product first.",
+    "**Mobile is not ready.** The docs say mobile editing is planned but not shipped. Browser only for now.",
+    "**Slides still in development.** Univer Docs is a release candidate and Univer Slides is not complete yet - Sheets is the production-ready piece."
+  ],
+  "sources": [
+    {
+      "title": "Univer GitHub",
+      "url": "https://github.com/dream-num/univer",
+      "date": "2026-11-20"
+    },
+    {
+      "title": "Univer website",
+      "url": "https://univer.ai",
+      "date": "2026-11-20"
+    },
+    {
+      "title": "Univer docs",
+      "url": "https://docs.univer.ai",
+      "date": "2026-11-20"
+    },
+    {
+      "title": "Bright Coding blog",
+      "url": "https://blog.brightcoding.dev/2026/02/06/univer-the-isomorphic-spreadsheet-framework-developers-crave",
+      "date": "2026-02-06"
+    },
+    {
+      "title": "LinuxLinks review",
+      "url": "https://www.linuxlinks.com/univer-build-ai-native-spreadsheets/",
+      "date": "2026-04-05"
+    }
+  ]
+}

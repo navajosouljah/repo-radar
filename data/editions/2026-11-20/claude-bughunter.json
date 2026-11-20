@@ -1,0 +1,190 @@
+{
+  "repo": "elementalsouls/Claude-BugHunter",
+  "name": "Claude-BugHunter",
+  "tagline": "A skill pack that gives Claude Code 83 security-testing skills for authorized bug-bounty hunting.",
+  "sentence": "Install the pack, point it at a website you have permission to test, and it hunts for security flaws - broken logins, exposed data, misconfigured servers - then writes a submission-ready report.",
+  "fit": "you",
+  "links": {
+    "website": "https://elementalsouls.github.io/Claude-BugHunter",
+    "docs": "https://github.com/elementalsouls/Claude-BugHunter"
+  },
+  "board": [
+    {
+      "role": "problem",
+      "say": "You have permission to test a website's security, but hunting for real flaws takes dozens of specialized tools and days of manual work."
+    },
+    {
+      "role": "trigger",
+      "say": "You type /hunt in Claude Code and name the target domain."
+    },
+    {
+      "role": "input",
+      "say": "A domain or URL you have written authorization to test."
+    },
+    {
+      "role": "does",
+      "say": "Runs a full six-phase security test against the target.",
+      "steps": [
+        "Scans the target's public surface - subdomains, exposed pages, open ports",
+        "Maps what it finds and ranks which areas look most vulnerable",
+        "Hunts for real flaws using 681 patterns drawn from disclosed security reports",
+        "Validates each finding with a 7-question gate that checks scope, impact, and reproducibility"
+      ]
+    },
+    {
+      "role": "result",
+      "say": "A validated report ready to submit to the company's bug-bounty program.",
+      "outputs": [
+        {
+          "what": "A security report with steps to reproduce",
+          "eg": "Found a broken access control flaw on the admin page, rated HIGH, with a screenshot and steps to reproduce"
+        },
+        {
+          "what": "A false-positive filter",
+          "eg": "The 7-question gate caught a false positive caused by CDN caching - saved about 3 hours of report writing"
+        }
+      ]
+    }
+  ],
+  "before": [
+    "Testing a website's security means juggling a dozen separate tools, each with its own setup and syntax",
+    "Writing up a valid security report takes hours even after you find the flaw",
+    "False positives waste time and damage your reputation with bug-bounty programs"
+  ],
+  "after": [
+    "One command starts a full security sweep - reconnaissance, hunting, validation - in a single workflow",
+    "Findings come out as submission-ready reports with steps to reproduce and severity ratings",
+    "A built-in triage gate filters out false positives before they reach a human reviewer"
+  ],
+  "uses_note": "Claude-BugHunter has 31.5K total installs across 83 skills on skills.sh, but published reports of specific bounty results are rare - most hunters keep findings private until disclosure.",
+  "uses": [
+    {
+      "who": "TechLatest (security blog author)",
+      "what": "Tested against OWASP Juice Shop, a deliberately vulnerable training app",
+      "result": "Found 4 flaws: 2 broken access controls, a type confusion in coupon handling (HIGH), and an input validation gap (MEDIUM)",
+      "stat": "4 findings, 1 HIGH",
+      "source": {
+        "title": "Claude-BugHunter: The Open-Source AI Security Agent",
+        "url": "https://dev.to/techlatestnet/claude-bughunter-the-open-source-ai-security-agent-that-turns-claude-code-into-a-bug-bounty-4n7h",
+        "date": "2026-06-01"
+      }
+    }
+  ],
+  "pulse": {
+    "gain": "6.5K stars this week, 13.4K total",
+    "history": [
+      ["2026-11-20", 13354]
+    ]
+  },
+  "coverage": [
+    {
+      "plat": "The Menon Lab",
+      "title": "Claude-BugHunter: 83 AI Skills for Bug Bounty and Red Team Work",
+      "url": "https://themenonlab.blog/blog/claude-bughunter-ai-security-testing-skills/",
+      "meta": "Aug 30, 2026 - Dr. Prahlad G. Menon"
+    },
+    {
+      "plat": "DEV Community",
+      "title": "Claude-BugHunter: The Open-Source AI Security Agent That Turns Claude Code Into a Bug Bounty",
+      "url": "https://dev.to/techlatestnet/claude-bughunter-the-open-source-ai-security-agent-that-turns-claude-code-into-a-bug-bounty-4n7h",
+      "meta": "Jun 1, 2026 - TechLatest"
+    },
+    {
+      "plat": "skills.sh",
+      "title": "31.5K total installs across 83 skills",
+      "url": "https://www.skills.sh/elementalsouls/claude-bughunter",
+      "meta": "Nov 2026"
+    },
+    {
+      "plat": "Trendshift",
+      "title": "Daily #18, monthly #24",
+      "url": "https://trendshift.io",
+      "meta": "Nov 2026"
+    },
+    {
+      "plat": "findarepo",
+      "title": "Listed in digest, 3 consecutive days",
+      "url": "https://findarepo.com",
+      "meta": "Nov 18-20, 2026"
+    }
+  ],
+  "trending": [
+    "trendshift: daily #18, monthly #24",
+    "findarepo: listed 3 consecutive days"
+  ],
+  "try": {
+    "effort": "developer",
+    "steps": [
+      "In Claude Code, run `/plugin marketplace add elementalsouls/Claude-BugHunter` and then `/plugin install claude-bughunter@elementalsouls` to install the [83 skills](https://www.skills.sh/elementalsouls/claude-bughunter)",
+      "Type `/hunt` and name a target you have written authorization to test - it starts with reconnaissance and works through all six phases",
+      "Review the findings, check the triage gate results, and submit the report to the bug-bounty program"
+    ],
+    "paste": "/skillspector https://github.com/elementalsouls/Claude-BugHunter\nThen: /plugin marketplace add elementalsouls/Claude-BugHunter, then /plugin install claude-bughunter@elementalsouls, then /hunt against an authorized test target. 10 minutes."
+  },
+  "footprint": {
+    "disk": "Skill files only (text files copied to your Claude config folder). No standalone app or large downloads.",
+    "memory": "No additional memory beyond what Claude Code uses. Optional external tools (Burp Suite, ProjectDiscovery) have their own requirements.",
+    "runs_on": "Any machine running Claude Code - macOS, Windows, or Linux. The copy installer works on all three. Optional: Burp Suite for proxy-based testing, ProjectDiscovery tools for expanded scanning.",
+    "source": {
+      "title": "Claude-BugHunter GitHub",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter"
+    }
+  },
+  "verdict": {
+    "best_for": [
+      "Bug-bounty hunters who want an AI partner that knows 681 vulnerability patterns",
+      "Security teams running authorized penetration tests who want faster reconnaissance",
+      "Developers learning security testing who want structured methodology in their workflow"
+    ],
+    "skip_if": [
+      "You have no experience with security testing - the tool assumes you understand what it finds",
+      "You don't have written authorization to test the target - the tool is for legal, authorized testing only",
+      "You need internal network testing (Active Directory, post-exploitation) - the tool covers external attack surfaces only"
+    ],
+    "alternatives": [
+      {
+        "name": "Burp Suite",
+        "url": "https://portswigger.net/burp",
+        "line": "The industry-standard web security testing platform - commercial, with a free community edition for manual testing"
+      },
+      {
+        "name": "Nuclei",
+        "url": "https://github.com/projectdiscovery/nuclei",
+        "line": "An open-source vulnerability scanner with community-written templates - runs standalone, not as a Claude Code skill"
+      }
+    ]
+  },
+  "watch": [
+    "**Security audit flags on the install path.** Multiple security scanners (Snyk, Gen Agent Trust Hub) flagged the main skill's install instructions for referencing an external download URL. Review the install steps yourself before running them.",
+    "**Skill count varies.** Different listings say 71, 82, or 83 skills. The GitHub page itself says both 82 and 83. Treat the exact count as approximate.",
+    "**Authorized use only.** The tool is built for legal, authorized penetration testing. Using it without written permission from the target's owner is illegal in most places.",
+    "**AI safeguards may intervene.** Anthropic's safety system may block some offensive security actions even when authorized. The project points to Anthropic's Cyber Verification Program for adjusted safeguards."
+  ],
+  "sources": [
+    {
+      "title": "Claude-BugHunter GitHub",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "date": "2026-11-20"
+    },
+    {
+      "title": "Claude-BugHunter website",
+      "url": "https://elementalsouls.github.io/Claude-BugHunter",
+      "date": "2026-11-20"
+    },
+    {
+      "title": "skills.sh listing",
+      "url": "https://www.skills.sh/elementalsouls/claude-bughunter",
+      "date": "2026-11-20"
+    },
+    {
+      "title": "The Menon Lab blog review",
+      "url": "https://themenonlab.blog/blog/claude-bughunter-ai-security-testing-skills/",
+      "date": "2026-08-30"
+    },
+    {
+      "title": "DEV Community article",
+      "url": "https://dev.to/techlatestnet/claude-bughunter-the-open-source-ai-security-agent-that-turns-claude-code-into-a-bug-bounty-4n7h",
+      "date": "2026-06-01"
+    }
+  ]
+}

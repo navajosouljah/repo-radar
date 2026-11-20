@@ -1,0 +1,210 @@
+{
+  "repo": "sherlock-project/sherlock",
+  "name": "Sherlock",
+  "tagline": "Type a username and find every social network where someone has an account, across 400+ sites.",
+  "sentence": "Searches 400 social networks and websites at once to find which ones have an account with that username - like a people-search engine you run on your own computer.",
+  "fit": "you",
+  "links": {
+    "website": "https://sherlockproject.xyz",
+    "docs": "https://sherlockproject.xyz"
+  },
+  "visual": {
+    "src": "assets/shots/sherlock.png",
+    "width": 920,
+    "height": 1028,
+    "alt": "Sherlock running in a terminal, searching the username 'hackerman1337' and showing 29 found accounts across Instagram, Reddit, GitHub, Steam, and 25 other social networks, each with a direct link to the profile.",
+    "caption": "One command checks 400+ sites and lists every match with a clickable link."
+  },
+  "board": [
+    {
+      "role": "problem",
+      "say": "You want to find all the accounts tied to a username across social media, but checking 400 sites one by one would take hours."
+    },
+    {
+      "role": "trigger",
+      "say": "You type `sherlock <username>` in a terminal (the command line on your computer)."
+    },
+    {
+      "role": "input",
+      "say": "One or more usernames to search for."
+    },
+    {
+      "role": "does",
+      "say": "Sherlock visits 400+ websites and checks whether each one has a public profile with that username.",
+      "steps": [
+        "Sends a request to each of the 400+ sites in its database, asking for the profile page",
+        "Checks whether the response means 'this account exists' or 'no account here'",
+        "Collects every match with a direct link to the profile"
+      ]
+    },
+    {
+      "role": "result",
+      "say": "A list of every site where that username has a public account, with clickable links.",
+      "outputs": [
+        {
+          "what": "Found accounts",
+          "eg": "Searching 'hackerman1337' found 29 accounts: Instagram, Reddit, GitHub, Steam, and 25 more - each with a direct URL to the profile"
+        },
+        {
+          "what": "Export file",
+          "eg": "Results saved as a text, CSV, or Excel file: `sherlock hackerman1337 --csv` writes a spreadsheet you can sort and filter"
+        }
+      ]
+    }
+  ],
+  "before": [
+    "Finding someone's online accounts means opening dozens of sites and searching each one manually",
+    "People-search websites often charge fees and may not cover niche platforms like Steam or DeviantArt"
+  ],
+  "after": [
+    "One command checks 400+ sites in seconds and gives you a direct link to every match",
+    "Export results to a spreadsheet for easy reference - no subscription or sign-up needed"
+  ],
+  "uses": [
+    {
+      "who": "Journalists and investigators",
+      "what": "Used as a first-pass tool for mapping where a person's username appears across platforms",
+      "result": "Reporters use it as a reconnaissance step to decide which platforms need deeper manual review",
+      "stat": "400+ sites checked",
+      "source": {
+        "title": "Hongkiat: Find Usernames Across Social Networks with Sherlock",
+        "url": "https://www.hongkiat.com/blog/sherlock-username-search-tool-guide/",
+        "date": "2026"
+      }
+    },
+    {
+      "who": "Security researchers",
+      "what": "Map a username's digital footprint during penetration testing or personal security audits",
+      "result": "Quickly shows which platforms expose a profile under a given handle",
+      "stat": "114K+ stars",
+      "source": {
+        "title": "Trickest: Sherlock tool profile",
+        "url": "https://trickest.com/tools/sherlock",
+        "date": "2026-07"
+      }
+    }
+  ],
+  "pulse": {
+    "gain": "+20.4K stars this month, 115K total",
+    "history": [
+      ["2026-11-20", 114839]
+    ]
+  },
+  "coverage": [
+    {
+      "plat": "Hacker News",
+      "title": "Hunt down social media accounts by username across 400 social networks",
+      "url": "https://news.ycombinator.com/item?id=42509809",
+      "meta": "266 points"
+    },
+    {
+      "plat": "Hacker News",
+      "title": "Find usernames across social networks",
+      "url": "https://news.ycombinator.com/item?id=21671843",
+      "meta": "172 points"
+    },
+    {
+      "plat": "Hongkiat",
+      "title": "Find Usernames Across Social Networks with Sherlock",
+      "url": "https://www.hongkiat.com/blog/sherlock-username-search-tool-guide/",
+      "meta": "Step-by-step guide"
+    },
+    {
+      "plat": "Twisted Circuits",
+      "title": "Sherlock: The OSINT tool to discover usernames",
+      "url": "https://twistedcircuits.substack.com/p/sherlock-the-osint-tool-to-discover",
+      "meta": "Substack write-up"
+    },
+    {
+      "plat": "Trendshift",
+      "title": "Monthly trending #7",
+      "url": "https://trendshift.io",
+      "meta": "Nov 2026"
+    }
+  ],
+  "trending": [
+    "trendshift: monthly trending #7",
+    "findarepo: looks organic"
+  ],
+  "star_check": "findarepo: looks organic",
+  "try": {
+    "effort": "minutes",
+    "steps": [
+      "Install with pip: `pipx install sherlock-project` (or `pip install sherlock-project`). Requires [Python](https://www.python.org/downloads/) 3.9 or later",
+      "Search a username: `sherlock username123` - it checks 400+ sites and prints every match with a direct link to the profile",
+      "Export results: add `--csv` for a spreadsheet or `--xlsx` for Excel. A text file is also saved automatically"
+    ],
+    "paste": "/skillspector https://github.com/sherlock-project/sherlock\nThen: pipx install sherlock-project. Run `sherlock <any-username>` and review the results. 10 minutes."
+  },
+  "footprint": {
+    "disk": "About 39 KB for the Python package itself. Dependencies add a few MB. Total install under 10 MB.",
+    "memory": "no data found",
+    "runs_on": "Any OS with Python 3.9 or later: macOS, Windows, Linux. Also available as a Docker image.",
+    "source": {
+      "title": "sherlock-project on PyPI",
+      "url": "https://pypi.org/project/sherlock-project/",
+      "date": "2026-09-10"
+    }
+  },
+  "verdict": {
+    "best_for": [
+      "Anyone curious about where a username is registered across the internet",
+      "Journalists and researchers mapping a person's online presence",
+      "People checking their own digital footprint before a job search or public event"
+    ],
+    "skip_if": [
+      "You need to verify that accounts belong to the same person - Sherlock only confirms a username exists, not who owns it",
+      "You're not comfortable with a terminal (the command line on your computer) - there is no graphical interface",
+      "You want real-time monitoring - this is a one-time search, not a tracking tool"
+    ],
+    "alternatives": [
+      {
+        "name": "Maigret",
+        "repo": "soxoj/maigret",
+        "url": "https://github.com/soxoj/maigret",
+        "line": "A Sherlock fork with extra features like profile page parsing and recursive searches"
+      },
+      {
+        "name": "WhatsMyName",
+        "url": "https://whatsmyname.app",
+        "line": "A web-based alternative - no install needed, but searches fewer sites"
+      }
+    ]
+  },
+  "watch": [
+    "**False positives.** Some sites reuse usernames or return ambiguous results. Always click through to verify a match is real.",
+    "**Ethics matter.** The same tool that helps a journalist investigate can enable harassment. The project's own docs address this dual use - use it responsibly.",
+    "**Rate limiting.** Some sites block rapid lookups. Running Sherlock too often from the same IP address may get you temporarily blocked from individual sites.",
+    "**No identity verification.** Sherlock confirms a username exists on a site. It cannot confirm that two accounts with the same name belong to the same person."
+  ],
+  "sources": [
+    {
+      "title": "Sherlock GitHub",
+      "url": "https://github.com/sherlock-project/sherlock",
+      "date": "2026-11-20"
+    },
+    {
+      "title": "Sherlock project site",
+      "url": "https://sherlockproject.xyz",
+      "date": "2026-11-20"
+    },
+    {
+      "title": "PyPI: sherlock-project 0.16.2",
+      "url": "https://pypi.org/project/sherlock-project/",
+      "date": "2026-09-10"
+    },
+    {
+      "title": "Hacker News discussion (266 pts)",
+      "url": "https://news.ycombinator.com/item?id=42509809"
+    },
+    {
+      "title": "Hacker News discussion (172 pts)",
+      "url": "https://news.ycombinator.com/item?id=21671843"
+    },
+    {
+      "title": "Hongkiat guide",
+      "url": "https://www.hongkiat.com/blog/sherlock-username-search-tool-guide/",
+      "date": "2026"
+    }
+  ]
+}

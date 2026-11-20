@@ -1,0 +1,206 @@
+{
+  "repo": "XiaoYouChR/Ghost-Downloader-3",
+  "name": "Ghost Downloader",
+  "tagline": "A free download manager that handles files, torrents, YouTube videos, and live streams - faster than your browser.",
+  "sentence": "Download anything - files, torrents, YouTube and Bilibili videos, live streams - from one app that splits each download into parallel threads and resumes if your connection drops.",
+  "fit": "you",
+  "links": {
+    "website": "https://gd.xychr.com",
+    "docs": "https://github.com/XiaoYouChR/Ghost-Downloader-3"
+  },
+  "visual": {
+    "src": "assets/shots/ghost-downloader-android.webp",
+    "width": 1080,
+    "height": 2400,
+    "alt": "Ghost Downloader on Android showing 3 active downloads: a live-stream recording, an Ubuntu ISO at 2.9 MB/s (161 MB of 6.1 GB), and a Blender installer at 256 KB/s (249 MB of 304 MB), plus 3 completed downloads below.",
+    "caption": "The Android app downloading a live stream, an ISO, and an installer at the same time."
+  },
+  "board": [
+    {
+      "role": "problem",
+      "say": "Your browser's built-in downloader is slow, can't resume broken downloads, and doesn't handle torrents or video sites."
+    },
+    {
+      "role": "trigger",
+      "say": "You paste a link into the app, or the browser extension catches a download automatically."
+    },
+    {
+      "role": "input",
+      "say": "A URL - a file link, a torrent magnet link, a YouTube or Bilibili video, or a live stream."
+    },
+    {
+      "role": "does",
+      "say": "Splits the download into chunks and pulls them all at once.",
+      "steps": [
+        "Detects the file type and splits it into chunks sized for your connection speed",
+        "Downloads all chunks in parallel using multiple threads",
+        "For video sites, extracts the video at your chosen quality - up to 4K HDR with subtitles",
+        "Resumes automatically if your connection drops, picking up where it left off"
+      ]
+    },
+    {
+      "role": "result",
+      "say": "The file, saved to your computer - often several times faster than a browser download.",
+      "outputs": [
+        {
+          "what": "Faster file downloads",
+          "eg": "A 6.1 GB Ubuntu ISO downloading at 32.1 MB/s across 6 parallel connections"
+        },
+        {
+          "what": "Video downloads with options",
+          "eg": "A YouTube video saved at 4K with subtitles and your choice of format"
+        },
+        {
+          "what": "Live-stream recording",
+          "eg": "A Blender Conference live stream being recorded in the background while you work"
+        }
+      ]
+    }
+  ],
+  "before": [
+    "A broken download means starting over from scratch - your browser can't resume large files reliably",
+    "Downloading YouTube videos or torrents requires separate apps with separate setups",
+    "Large files crawl because your browser uses a single connection instead of splitting the work"
+  ],
+  "after": [
+    "Downloads resume automatically after a disconnect - even multi-gigabyte files pick up where they left off",
+    "Files, torrents, YouTube videos, Bilibili, and live streams all download from one app",
+    "Multi-threaded downloading uses your full bandwidth - a 6.1 GB file at 32 MB/s instead of a trickle"
+  ],
+  "uses_note": "Ghost Downloader has been around since August 2023 and has 13.3K GitHub stars, but independent speed-test comparisons against other download managers have not been published.",
+  "uses": [
+    {
+      "who": "VideoHelp user (Windows 11)",
+      "what": "Used Ghost Downloader v4.3.4 as a daily download manager",
+      "result": "Rated it 10 out of 10 overall",
+      "stat": "10/10",
+      "source": {
+        "title": "Ghost Downloader reviews on VideoHelp",
+        "url": "https://www.videohelp.com/software/Ghost-Downloader",
+        "date": "2026-08-21"
+      }
+    }
+  ],
+  "pulse": {
+    "gain": "13.3K total stars, still climbing after 3 years",
+    "history": [
+      ["2026-11-20", 13331]
+    ]
+  },
+  "coverage": [
+    {
+      "plat": "Neowin",
+      "title": "Ghost Downloader 3 v4.1.0 - release coverage",
+      "url": "https://www.neowin.net/software/ghost-downloader-3-v410/",
+      "meta": "2026"
+    },
+    {
+      "plat": "Neowin",
+      "title": "Ghost Downloader 3 is a smart tool for faster file downloads",
+      "url": "https://www.neowin.net/software/ghost-downloader-3-is-a-smart-tool-for-faster-file-downloads/",
+      "meta": "2026"
+    },
+    {
+      "plat": "VideoHelp",
+      "title": "Ghost Downloader - version history and reviews",
+      "url": "https://www.videohelp.com/software/Ghost-Downloader",
+      "meta": "Updated Nov 2026"
+    },
+    {
+      "plat": "Trendshift",
+      "title": "Daily trending #6",
+      "url": "https://trendshift.io",
+      "meta": "Nov 2026"
+    },
+    {
+      "plat": "AlternativeTo",
+      "title": "Ghost Downloader 3 alternatives and reviews",
+      "url": "https://alternativeto.net/software/ghost-downloader-3/about",
+      "meta": "Nov 2026"
+    }
+  ],
+  "trending": [
+    "trendshift: daily #6",
+    "github-trending: daily"
+  ],
+  "try": {
+    "effort": "minutes",
+    "steps": [
+      "Download the installer for your system from [GitHub Releases](https://github.com/XiaoYouChR/Ghost-Downloader-3/releases/latest) - about 39-91 MB depending on your platform",
+      "Install and open Ghost Downloader, then paste any file URL to test a download - try a large file to see the speed difference",
+      "Optional: install the [browser extension](https://addons.mozilla.org/addon/ghost-downloader/) to catch downloads automatically"
+    ],
+    "paste": "/skillspector https://github.com/XiaoYouChR/Ghost-Downloader-3\nThen: Download the installer from the Releases page, install it, and paste a file URL to test a download. 10 minutes."
+  },
+  "footprint": {
+    "disk": "About 39 MB (Windows arm64 installer), 64-68 MB (macOS DMG), 87-91 MB (Linux AppImage), 45 MB (Android APK).",
+    "memory": "no data found",
+    "runs_on": "Windows 10+ (x86_64, arm64), macOS 13.0+ (Intel and Apple Silicon), Linux with glibc 2.35+ (x86_64, arm64), Android 9.0+. Note: requires a CPU with AVX support (most processors made after 2011).",
+    "source": {
+      "title": "Ghost Downloader GitHub Releases",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/releases"
+    }
+  },
+  "verdict": {
+    "best_for": [
+      "Anyone tired of slow browser downloads who wants multi-threaded speed and automatic resume",
+      "People who regularly download YouTube or Bilibili videos and want quality and subtitle options",
+      "Anyone who wants torrents, direct downloads, and video-site downloads in one free app"
+    ],
+    "skip_if": [
+      "You only download a few small files a month - your browser is probably fine",
+      "You need enterprise features like centralized management or audit logs",
+      "You're on a very old CPU without AVX support (pre-2011 processors); Windows 7 users need the older v3.5.8"
+    ],
+    "alternatives": [
+      {
+        "name": "JDownloader",
+        "url": "https://jdownloader.org",
+        "line": "Open-source, Java-based download manager with broader file-hosting site support but a more cluttered interface"
+      },
+      {
+        "name": "Free Download Manager",
+        "url": "https://www.freedownloadmanager.org",
+        "line": "More established free download manager with torrent support - broader platform compatibility but no YouTube integration"
+      },
+      {
+        "name": "Internet Download Manager (IDM)",
+        "url": "https://www.internetdownloadmanager.com",
+        "line": "Paid ($25 one-time), Windows-only, long-standing speed champion - Ghost Downloader is the free, cross-platform alternative"
+      }
+    ]
+  },
+  "watch": [
+    "**'AI acceleration' is marketing.** The app mentions AI-enhanced acceleration, but no independent benchmark has tested this claim. The speed gains likely come from standard multi-threaded downloading.",
+    "**Antivirus false positives.** Some antivirus tools flag Ghost Downloader. If only a few engines flag it on VirusTotal, it is likely a false positive from the Python-based packaging.",
+    "**Development has slowed.** The developer (XiaoYouChR, a student) has noted that academic commitments have slowed development. The project is still active (latest release: v4.5.11 on November 20, 2026) but may have slower updates at times.",
+    "**Interface is partly in Chinese.** The app supports multiple languages, but some elements default to Chinese. Check Settings for language options."
+  ],
+  "sources": [
+    {
+      "title": "Ghost Downloader GitHub",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+      "date": "2026-11-20"
+    },
+    {
+      "title": "Ghost Downloader website",
+      "url": "https://gd.xychr.com",
+      "date": "2026-11-20"
+    },
+    {
+      "title": "GitHub Releases (v4.5.11)",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/releases",
+      "date": "2026-11-20"
+    },
+    {
+      "title": "VideoHelp listing and review",
+      "url": "https://www.videohelp.com/software/Ghost-Downloader",
+      "date": "2026-08-21"
+    },
+    {
+      "title": "Neowin v4.1.0 coverage",
+      "url": "https://www.neowin.net/software/ghost-downloader-3-v410/",
+      "date": "2026-11-20"
+    }
+  ]
+}
