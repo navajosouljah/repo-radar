@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ghost Downloader: A free download manager that handles files, torrents, YouTube videos, and live streams - faster than your browser. | Repo Radar</title>
+<meta name="description" content="Download anything - files, torrents, YouTube and Bilibili videos, live streams - from one app that splits each download into parallel threads and resumes if your connection drops.">
+<meta property="og:title" content="Ghost Downloader: A free download manager that handles files, torrents, YouTube videos, and live streams - faster than your browser. | Repo Radar">
+<meta property="og:description" content="Download anything - files, torrents, YouTube and Bilibili videos, live streams - from one app that splits each download into parallel threads and resumes if your connection drops.">
+<meta property="og:image" content="https://repo-radar-weekly.vercel.app/assets/shots/ghost-downloader-android.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='6' y='10' width='40' height='40' rx='3' fill='%23f7e38a' transform='rotate(-6 26 30)'/%3E%3Crect x='20' y='16' width='38' height='38' rx='3' fill='%23bfe8c9' transform='rotate(5 39 35)'/%3E%3Cpath d='M18 36c8-2 16-2 26 0' stroke='%232f3350' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;1,400&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Shantell+Sans:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="../../assets/radar.css">
+<script src="../../assets/radar.js" defer></script>
+</head>
+<body>
+<div class="wrap"><header class="topbar">
+  <a class="brand" href="../../index.html">Repo <span>Radar</span></a>
+  <nav aria-label="Site"><a href="../../index.html">This week's 10</a><a href="../../index.html#categories">Categories</a><a href="../../archive.html">Archive</a><a href="../../lookup.html">Look up a repo</a></nav>
+</header><p class="crumb">Edition 016 &middot; Week of November 20, 2026</p></div>
+<main class="wrap">
+<section class="answer" aria-labelledby="name">
+  <div>
+    <div class="kicker"><span class="rank-tag">#7 this week</span><span class="repo-id">XiaoYouChR/Ghost-Downloader-3</span></div>
+    <h1 id="name">Ghost Downloader</h1>
+    <p class="tagline">A free download manager that handles files, torrents, YouTube videos, and live streams - faster than your browser.</p>
+    <p class="sentence">Download anything - files, torrents, YouTube and Bilibili videos, live streams - from one app that splits each download into parallel threads and resumes if your connection drops.</p>
+    <div class="chips">
+      <span class="chip fit-you"><span class="dot" aria-hidden="true"></span>Use it yourself</span>
+      
+      
+    </div>
+    <div class="actions"><a class="btn primary" href="https://gd.xychr.com" rel="noopener">Visit the website <span class="arrow" aria-hidden="true">&#8599;</span></a><a class="btn quiet" href="https://github.com/XiaoYouChR/Ghost-Downloader-3" rel="noopener">GitHub</a></div>
+  </div>
+  <figure class="pinned">
+    <img src="../../assets/shots/ghost-downloader-android.webp" alt="Ghost Downloader on Android showing 3 active downloads: a live-stream recording, an Ubuntu ISO at 2.9 MB/s (161 MB of 6.1 GB), and a Blender installer at 256 KB/s (249 MB of 304 MB), plus 3 completed downloads below." width="1080" height="2400" loading="eager">
+    <figcaption>The Android app downloading a live stream, an ISO, and an installer at the same time.</figcaption>
+  </figure>
+</section>
+<div class="vitals" aria-label="At a glance">
+  <div class="vital"><span class="v-label">Popularity</span><span class="v-big">13.3K</span><span class="v-note">GitHub stars, <b>13.3K total stars, still climbing after 3 years</b></span></div>
+  <div class="vital"><span class="v-label">Buzz</span><span class="v-big">5</span><span class="v-note">independent write-ups and threads we found. <a href="#who">See them</a></span></div>
+  <div class="vital"><span class="v-label">Effort to try</span><span class="v-big" style="font-size:1.25rem">5 minutes</span><div class="meter" aria-hidden="true"><i class="on"></i><i class=""></i><i class=""></i></div></div>
+  <div class="vital safe"><span class="v-label">Safety check</span><span class="v-big">Passed</span><span class="v-note">Checked Nov 20: no open security issues</span></div>
+</div>
+<section class="q" id="how" aria-labelledby="how-h"><header><span class="q-num">1</span><h2 id="how-h">How does it work?</h2></header><div class="board"><div class="headline"><div class="note problem"><span class="role">Your problem</span><p class="say">Your browser's built-in downloader is slow, can't resume broken downloads, and doesn't handle torrents or video sites.</p></div></div>
+<div class="flow"><div class="note trigger"><span class="role">When it kicks in</span><p class="say">You paste a link into the app, or the browser extension catches a download automatically.</p></div><div class="note input"><span class="role">You give it</span><p class="say">A URL - a file link, a torrent magnet link, a YouTube or Bilibili video, or a live stream.</p></div><div class="note does"><span class="role">It does</span><p class="say">Splits the download into chunks and pulls them all at once.</p><ol class="steps-in"><li>Detects the file type and splits it into chunks sized for your connection speed</li><li>Downloads all chunks in parallel using multiple threads</li><li>For video sites, extracts the video at your chosen quality - up to 4K HDR with subtitles</li><li>Resumes automatically if your connection drops, picking up where it left off</li></ol></div><div class="note result"><span class="role">You get</span><p class="say">The file, saved to your computer - often several times faster than a browser download.</p><ul class="outputs"><li><b>Faster file downloads</b><span>A 6.1 GB Ubuntu ISO downloading at 32.1 MB/s across 6 parallel connections</span></li><li><b>Video downloads with options</b><span>A YouTube video saved at 4K with subtitles and your choice of format</span></li><li><b>Live-stream recording</b><span>A Blender Conference live stream being recorded in the background while you work</span></li></ul></div></div>
+</div>
+<p class="legend" aria-hidden="true"><span class="l-problem">the problem</span><span class="l-how">how it works</span><span class="l-result">what you get</span><span class="l-watch">watch out</span></p></section>
+<section class="q" id="changes" aria-labelledby="changes-h"><header><span class="q-num">2</span><h2 id="changes-h">What changes for me?</h2></header><div class="ba">
+  <div class="before"><h3>Without it</h3><ul><li>A broken download means starting over from scratch - your browser can't resume large files reliably</li><li>Downloading YouTube videos or torrents requires separate apps with separate setups</li><li>Large files crawl because your browser uses a single connection instead of splitting the work</li></ul></div>
+  <div class="after"><h3>With it</h3><ul><li>Downloads resume automatically after a disconnect - even multi-gigabyte files pick up where they left off</li><li>Files, torrents, YouTube videos, Bilibili, and live streams all download from one app</li><li>Multi-threaded downloading uses your full bandwidth - a 6.1 GB file at 32 MB/s instead of a trickle</li></ul></div>
+</div></section>
+<section class="q" id="try" aria-labelledby="try-h"><header><span class="q-num">3</span><h2 id="try-h">How hard is it to try?</h2></header><div class="try">
+  <div class="effort">
+    <h3 style="font-size:1.125rem">Effort</h3>
+    <div class="levels" role="img" aria-label="Effort: 5 minutes"><span class="on">5 minutes</span><span class="">About an hour</span><span class="">Needs a developer</span></div>
+    <ol class="steps"><li>Download the installer for your system from <a href="https://github.com/XiaoYouChR/Ghost-Downloader-3/releases/latest" rel="noopener">GitHub Releases</a> - about 39-91 MB depending on your platform</li><li>Run the installer you just downloaded, open <a href="https://github.com/XiaoYouChR/Ghost-Downloader-3" rel="noopener">Ghost Downloader</a>, then paste any file URL to test a download - try a large file to see the speed difference</li><li>Optional: install the <a href="https://addons.mozilla.org/addon/ghost-downloader/" rel="noopener">browser extension</a> to catch downloads automatically</li></ol>
+  </div>
+  <div class="try-side">
+    <div class="footprint"><h3>What it takes on your computer</h3><dl>
+    <div><dt>Space on disk</dt><dd>About 39 MB (Windows arm64 installer), 64-68 MB (macOS DMG), 87-91 MB (Linux AppImage), 45 MB (Android APK).</dd></div>
+    <div><dt>Memory while it runs</dt><dd>no data found</dd></div>
+    <div><dt>Runs on</dt><dd>Windows 10+ (x86_64, arm64), macOS 13.0+ (Intel and Apple Silicon), Linux with glibc 2.35+ (x86_64, arm64), Android 9.0+. Note: requires a CPU with AVX support (most processors made after 2011).</dd></div>
+  </dl><a class="src" href="https://github.com/XiaoYouChR/Ghost-Downloader-3/releases" rel="noopener">Source: Ghost Downloader GitHub Releases</a></div>
+    <div class="paste">
+      <p>Paste this into Claude Code. It runs your safety scan first, then a 10-minute test.</p>
+      <pre id="paste-ghost-downloader">/skillspector https://github.com/XiaoYouChR/Ghost-Downloader-3
+Then: Download the installer from the Releases page, install it, and paste a file URL to test a download. 10 minutes.</pre>
+      <button class="copy" type="button" data-copy="paste-ghost-downloader">Copy the prompt</button>
+    </div>
+  </div>
+</div></section>
+<section class="q" id="should" aria-labelledby="should-h"><header><span class="q-num">4</span><h2 id="should-h">Should I?</h2></header><div class="should">
+  <div class="yes"><h3>Great if you...</h3><ul><li>Anyone tired of slow browser downloads who wants multi-threaded speed and automatic resume</li><li>People who regularly download YouTube or Bilibili videos and want quality and subtitle options</li><li>Anyone who wants torrents, direct downloads, and video-site downloads in one free app</li></ul></div>
+  <div class="no"><h3>Skip it if...</h3><ul><li>You only download a few small files a month - your browser is probably fine</li><li>You need enterprise features like centralized management or audit logs</li><li>You're on a very old CPU without AVX support (pre-2011 processors); Windows 7 users need the older v3.5.8</li></ul></div>
+</div>
+<div class="alts"><h3>Instead, you could look at</h3><ul><li><a href="https://jdownloader.org" rel="noopener"><b>JDownloader</b></a><span>Open-source, Java-based download manager with broader file-hosting site support but a more cluttered interface</span></li><li><a href="https://www.freedownloadmanager.org" rel="noopener"><b>Free Download Manager</b></a><span>More established free download manager with torrent support - broader platform compatibility but no YouTube integration</span></li><li><a href="https://www.internetdownloadmanager.com" rel="noopener"><b>Internet Download Manager (IDM)</b></a><span>Paid ($25 one-time), Windows-only, long-standing speed champion - Ghost Downloader is the free, cross-platform alternative</span></li></ul></div></section>
+<section class="q" id="safe" aria-labelledby="safe-h"><header><span class="q-num">5</span><h2 id="safe-h">Is it safe?</h2></header><div class="safety">
+  <div>
+    <span class="stamp pass">PASSED</span>
+    <ul class="checks">
+      <li><div><b>Security advisories: 2</b><span><a href="https://github.com/XiaoYouChR/Ghost-Downloader-3/security/advisories" rel="noopener">GitHub's advisory list</a>, checked Nov 20, all fixed in a published release</span></div></li>
+      <li><div><b>Searches for CVEs, vulnerabilities, malware and scams</b><span>0 results read, including the national CVE database: nothing found</span></div></li>
+      <li class=""><div><b>Are the stars earned?</b><span>13.3K stars, 21 contributors, 1.8K commits</span></div></li>
+    </ul>
+    
+  </div>
+  <div><h3 style="font-size:1.125rem;margin-bottom:var(--s-3)">Watch out for</h3><ul class="watch"><li><b>'AI acceleration' is marketing.</b> The app mentions AI-enhanced acceleration, but no independent benchmark has tested this claim. The speed gains likely come from standard multi-threaded downloading.</li><li><b>Antivirus false positives.</b> Some antivirus tools flag Ghost Downloader. If only a few engines flag it on VirusTotal, it is likely a false positive from the Python-based packaging.</li><li><b>Development has slowed.</b> The developer (XiaoYouChR, a student) has noted that academic commitments have slowed development. The project is still active (latest release: v4.5.11 on November 20, 2026) but may have slower updates at times.</li><li><b>Interface is partly in Chinese.</b> The app supports multiple languages, but some elements default to Chinese. Check Settings for language options.</li></ul></div>
+</div></section>
+<section class="q" id="who" aria-labelledby="who-h"><header><span class="q-num">6</span><h2 id="who-h">Who's using it, and for what?</h2></header><p class="lede">Ghost Downloader has been around since August 2023 and has 13.3K GitHub stars, but independent speed-test comparisons against other download managers have not been published.</p><ol class="uses">
+  <li class="use"><span class="who-mark long" aria-hidden="true">10/10</span><div><h3>VideoHelp user (Windows 11)</h3><p>Used Ghost Downloader v4.3.4 as a daily download manager</p><p class="result">Rated it 10 out of 10 overall</p><a class="src" href="https://www.videohelp.com/software/Ghost-Downloader" rel="noopener">Ghost Downloader reviews on VideoHelp, Aug 21</a></div></li></ol>
+<div class="talk"><h3>Who's talking about it</h3>
+  <ul class="wall"><li class=""><span class="plat">Neowin</span><a href="https://www.neowin.net/software/ghost-downloader-3-v410/" rel="noopener">Ghost Downloader 3 v4.1.0 - release coverage</a><span class="meta">2026</span></li><li class=""><span class="plat">Neowin</span><a href="https://www.neowin.net/software/ghost-downloader-3-is-a-smart-tool-for-faster-file-downloads/" rel="noopener">Ghost Downloader 3 is a smart tool for faster file downloads</a><span class="meta">2026</span></li><li class=""><span class="plat">VideoHelp</span><a href="https://www.videohelp.com/software/Ghost-Downloader" rel="noopener">Ghost Downloader - version history and reviews</a><span class="meta">Updated Nov 2026</span></li><li class=""><span class="plat">Trendshift</span><a href="https://trendshift.io" rel="noopener">Daily trending #6</a><span class="meta">Nov 2026</span></li><li class=""><span class="plat">AlternativeTo</span><a href="https://alternativeto.net/software/ghost-downloader-3/about" rel="noopener">Ghost Downloader 3 alternatives and reviews</a><span class="meta">Nov 2026</span></li></ul>
+  <div class="trending"><span class="chip">trendshift: daily #6</span><span class="chip">github-trending: daily</span></div>
+</div></section>
+<section class="sources" aria-labelledby="src-h"><h2 id="src-h">Sources</h2><ol><li><a href="https://github.com/XiaoYouChR/Ghost-Downloader-3" rel="noopener">Ghost Downloader GitHub</a>, Nov 20</li><li><a href="https://gd.xychr.com" rel="noopener">Ghost Downloader website</a>, Nov 20</li><li><a href="https://github.com/XiaoYouChR/Ghost-Downloader-3/releases" rel="noopener">GitHub Releases (v4.5.11)</a>, Nov 20</li><li><a href="https://www.videohelp.com/software/Ghost-Downloader" rel="noopener">VideoHelp listing and review</a>, Aug 21</li><li><a href="https://www.neowin.net/software/ghost-downloader-3-v410/" rel="noopener">Neowin v4.1.0 coverage</a>, Nov 20</li></ol></section>
+<footer class="site-foot"><span>Repo Radar &middot; Edition 016 &middot; November 20, 2026</span><a href="./">&larr; Back to this week's 10</a></footer>
+</main>
+</body>
+</html>

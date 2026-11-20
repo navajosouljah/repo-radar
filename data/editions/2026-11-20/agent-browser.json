@@ -102,7 +102,7 @@
     "effort": "minutes",
     "steps": [
       "Install with npm: `npm install -g agent-browser`, then run `agent-browser install` to [download Chrome](https://agent-browser.dev/installation) (about 200 MB). Or use Homebrew: `brew install agent-browser`",
-      "Open a page: `agent-browser open https://example.com` - it launches Chrome and prints a snapshot of every clickable element",
+      "Open a page: run `agent-browser open` with [any URL](https://example.com) - it launches Chrome and prints a snapshot of every clickable element",
       "Tell it what to do: `agent-browser act 'click the first link'` and it clicks, then `agent-browser screenshot` to see the result"
     ],
     "paste": "/skillspector https://github.com/vercel-labs/agent-browser\nThen: npm install -g agent-browser && agent-browser install. Open a page with `agent-browser open <url>`, take a snapshot, and act on an element. 10 minutes."

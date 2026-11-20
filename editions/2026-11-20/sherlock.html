@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sherlock: Type a username and find every social network where someone has an account, across 400+ sites. | Repo Radar</title>
+<meta name="description" content="Searches 400 social networks and websites at once to find which ones have an account with that username - like a people-search engine you run on your own computer.">
+<meta property="og:title" content="Sherlock: Type a username and find every social network where someone has an account, across 400+ sites. | Repo Radar">
+<meta property="og:description" content="Searches 400 social networks and websites at once to find which ones have an account with that username - like a people-search engine you run on your own computer.">
+<meta property="og:image" content="https://repo-radar-weekly.vercel.app/assets/shots/sherlock.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='6' y='10' width='40' height='40' rx='3' fill='%23f7e38a' transform='rotate(-6 26 30)'/%3E%3Crect x='20' y='16' width='38' height='38' rx='3' fill='%23bfe8c9' transform='rotate(5 39 35)'/%3E%3Cpath d='M18 36c8-2 16-2 26 0' stroke='%232f3350' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;1,400&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Shantell+Sans:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="../../assets/radar.css">
+<script src="../../assets/radar.js" defer></script>
+</head>
+<body>
+<div class="wrap"><header class="topbar">
+  <a class="brand" href="../../index.html">Repo <span>Radar</span></a>
+  <nav aria-label="Site"><a href="../../index.html">This week's 10</a><a href="../../index.html#categories">Categories</a><a href="../../archive.html">Archive</a><a href="../../lookup.html">Look up a repo</a></nav>
+</header><p class="crumb">Edition 016 &middot; Week of November 20, 2026</p></div>
+<main class="wrap">
+<section class="answer" aria-labelledby="name">
+  <div>
+    <div class="kicker"><span class="rank-tag">#6 this week</span><span class="repo-id">sherlock-project/sherlock</span></div>
+    <h1 id="name">Sherlock</h1>
+    <p class="tagline">Type a username and find every social network where someone has an account, across 400+ sites.</p>
+    <p class="sentence">Searches 400 social networks and websites at once to find which ones have an account with that username - like a people-search engine you run on your own computer.</p>
+    <div class="chips">
+      <span class="chip fit-you"><span class="dot" aria-hidden="true"></span>Use it yourself</span>
+      
+      
+    </div>
+    <div class="actions"><a class="btn primary" href="https://sherlockproject.xyz" rel="noopener">Visit the website <span class="arrow" aria-hidden="true">&#8599;</span></a><a class="btn quiet" href="https://github.com/sherlock-project/sherlock" rel="noopener">GitHub</a></div>
+  </div>
+  <figure class="pinned">
+    <img src="../../assets/shots/sherlock.png" alt="Sherlock running in a terminal, searching the username 'hackerman1337' and showing 29 found accounts across Instagram, Reddit, GitHub, Steam, and 25 other social networks, each with a direct link to the profile." width="920" height="1028" loading="eager">
+    <figcaption>One command checks 400+ sites and lists every match with a clickable link.</figcaption>
+  </figure>
+</section>
+<div class="vitals" aria-label="At a glance">
+  <div class="vital"><span class="v-label">Popularity</span><span class="v-big">115K</span><span class="v-note">GitHub stars, <b>+20.4K stars this month, 115K total</b></span></div>
+  <div class="vital"><span class="v-label">Buzz</span><span class="v-big">5</span><span class="v-note">independent write-ups and threads we found. Biggest: <b>266 points on Hacker News</b>. <a href="#who">See them</a></span></div>
+  <div class="vital"><span class="v-label">Effort to try</span><span class="v-big" style="font-size:1.25rem">5 minutes</span><div class="meter" aria-hidden="true"><i class="on"></i><i class=""></i><i class=""></i></div></div>
+  <div class="vital safe"><span class="v-label">Safety check</span><span class="v-big">Passed</span><span class="v-note">Checked Nov 20: no open security issues</span></div>
+</div>
+<section class="q" id="how" aria-labelledby="how-h"><header><span class="q-num">1</span><h2 id="how-h">How does it work?</h2></header><div class="board"><div class="headline"><div class="note problem"><span class="role">Your problem</span><p class="say">You want to find all the accounts tied to a username across social media, but checking 400 sites one by one would take hours.</p></div></div>
+<div class="flow"><div class="note trigger"><span class="role">When it kicks in</span><p class="say">You type <code>sherlock &lt;username&gt;</code> in a terminal (the command line on your computer).</p></div><div class="note input"><span class="role">You give it</span><p class="say">One or more usernames to search for.</p></div><div class="note does"><span class="role">It does</span><p class="say">Sherlock visits 400+ websites and checks whether each one has a public profile with that username.</p><ol class="steps-in"><li>Sends a request to each of the 400+ sites in its database, asking for the profile page</li><li>Checks whether the response means 'this account exists' or 'no account here'</li><li>Collects every match with a direct link to the profile</li></ol></div><div class="note result"><span class="role">You get</span><p class="say">A list of every site where that username has a public account, with clickable links.</p><ul class="outputs"><li><b>Found accounts</b><span>Searching 'hackerman1337' found 29 accounts: Instagram, Reddit, GitHub, Steam, and 25 more - each with a direct URL to the profile</span></li><li><b>Export file</b><span>Results saved as a text, CSV, or Excel file: <code>sherlock hackerman1337 --csv</code> writes a spreadsheet you can sort and filter</span></li></ul></div></div>
+</div>
+<p class="legend" aria-hidden="true"><span class="l-problem">the problem</span><span class="l-how">how it works</span><span class="l-result">what you get</span><span class="l-watch">watch out</span></p></section>
+<section class="q" id="changes" aria-labelledby="changes-h"><header><span class="q-num">2</span><h2 id="changes-h">What changes for me?</h2></header><div class="ba">
+  <div class="before"><h3>Without it</h3><ul><li>Finding someone's online accounts means opening dozens of sites and searching each one manually</li><li>People-search websites often charge fees and may not cover niche platforms like Steam or DeviantArt</li></ul></div>
+  <div class="after"><h3>With it</h3><ul><li>One command checks 400+ sites in seconds and gives you a direct link to every match</li><li>Export results to a spreadsheet for easy reference - no subscription or sign-up needed</li></ul></div>
+</div></section>
+<section class="q" id="try" aria-labelledby="try-h"><header><span class="q-num">3</span><h2 id="try-h">How hard is it to try?</h2></header><div class="try">
+  <div class="effort">
+    <h3 style="font-size:1.125rem">Effort</h3>
+    <div class="levels" role="img" aria-label="Effort: 5 minutes"><span class="on">5 minutes</span><span class="">About an hour</span><span class="">Needs a developer</span></div>
+    <ol class="steps"><li>Install with pip: <code>pipx install sherlock-project</code> (or <code>pip install sherlock-project</code>). Requires <a href="https://www.python.org/downloads/" rel="noopener">Python</a> 3.9 or later</li><li>Search a username: <code>sherlock username123</code> - it checks 400+ sites and prints every match with a direct link to the profile</li><li>Export results: add <code>--csv</code> for a spreadsheet or <code>--xlsx</code> for Excel. A text file is also saved automatically</li></ol>
+  </div>
+  <div class="try-side">
+    <div class="footprint"><h3>What it takes on your computer</h3><dl>
+    <div><dt>Space on disk</dt><dd>About 39 KB for the Python package itself. Dependencies add a few MB. Total install under 10 MB.</dd></div>
+    <div><dt>Memory while it runs</dt><dd>no data found</dd></div>
+    <div><dt>Runs on</dt><dd>Any OS with Python 3.9 or later: macOS, Windows, Linux. Also available as a Docker image.</dd></div>
+  </dl><a class="src" href="https://pypi.org/project/sherlock-project/" rel="noopener">Source: sherlock-project on PyPI</a></div>
+    <div class="paste">
+      <p>Paste this into Claude Code. It runs your safety scan first, then a 10-minute test.</p>
+      <pre id="paste-sherlock">/skillspector https://github.com/sherlock-project/sherlock
+Then: pipx install sherlock-project. Run `sherlock &lt;any-username&gt;` and review the results. 10 minutes.</pre>
+      <button class="copy" type="button" data-copy="paste-sherlock">Copy the prompt</button>
+    </div>
+  </div>
+</div></section>
+<section class="q" id="should" aria-labelledby="should-h"><header><span class="q-num">4</span><h2 id="should-h">Should I?</h2></header><div class="should">
+  <div class="yes"><h3>Great if you...</h3><ul><li>Anyone curious about where a username is registered across the internet</li><li>Journalists and researchers mapping a person's online presence</li><li>People checking their own digital footprint before a job search or public event</li></ul></div>
+  <div class="no"><h3>Skip it if...</h3><ul><li>You need to verify that accounts belong to the same person - Sherlock only confirms a username exists, not who owns it</li><li>You're not comfortable with a terminal (the command line on your computer) - there is no graphical interface</li><li>You want real-time monitoring - this is a one-time search, not a tracking tool</li></ul></div>
+</div>
+<div class="alts"><h3>Instead, you could look at</h3><ul><li><a href="https://github.com/soxoj/maigret" rel="noopener"><b>Maigret</b></a><span>A Sherlock fork with extra features like profile page parsing and recursive searches</span></li><li><a href="https://whatsmyname.app" rel="noopener"><b>WhatsMyName</b></a><span>A web-based alternative - no install needed, but searches fewer sites</span></li></ul></div></section>
+<section class="q" id="safe" aria-labelledby="safe-h"><header><span class="q-num">5</span><h2 id="safe-h">Is it safe?</h2></header><div class="safety">
+  <div>
+    <span class="stamp pass">PASSED</span>
+    <ul class="checks">
+      <li><div><b>Security advisories: 1</b><span><a href="https://github.com/sherlock-project/sherlock/security/advisories" rel="noopener">GitHub's advisory list</a>, checked Nov 20, all fixed in a published release</span></div></li>
+      <li><div><b>Searches for CVEs, vulnerabilities, malware and scams</b><span>16 results read, including the national CVE database: nothing found</span></div></li>
+      <li class=""><div><b>Are the stars earned?</b><span>115K stars, 284 contributors, 2.9K commits. findarepo: looks organic</span></div></li>
+    </ul>
+    
+  </div>
+  <div><h3 style="font-size:1.125rem;margin-bottom:var(--s-3)">Watch out for</h3><ul class="watch"><li><b>False positives.</b> Some sites reuse usernames or return ambiguous results. Always click through to verify a match is real.</li><li><b>Ethics matter.</b> The same tool that helps a journalist investigate can enable harassment. The project's own docs address this dual use - use it responsibly.</li><li><b>Rate limiting.</b> Some sites block rapid lookups. Running Sherlock too often from the same IP address may get you temporarily blocked from individual sites.</li><li><b>No identity verification.</b> Sherlock confirms a username exists on a site. It cannot confirm that two accounts with the same name belong to the same person.</li></ul></div>
+</div></section>
+<section class="q" id="who" aria-labelledby="who-h"><header><span class="q-num">6</span><h2 id="who-h">Who's using it, and for what?</h2></header><ol class="uses">
+  <li class="use"><span class="who-mark long" aria-hidden="true">400+ sites checked</span><div><h3>Journalists and investigators</h3><p>Used as a first-pass tool for mapping where a person's username appears across platforms</p><p class="result">Reporters use it as a reconnaissance step to decide which platforms need deeper manual review</p><a class="src" href="https://www.hongkiat.com/blog/sherlock-username-search-tool-guide/" rel="noopener">Hongkiat: Find Usernames Across Social Networks with Sherlock, undefined undefined</a></div></li>
+  <li class="use"><span class="who-mark long" aria-hidden="true">114K+ stars</span><div><h3>Security researchers</h3><p>Map a username's digital footprint during penetration testing or personal security audits</p><p class="result">Quickly shows which platforms expose a profile under a given handle</p><a class="src" href="https://trickest.com/tools/sherlock" rel="noopener">Trickest: Sherlock tool profile, Jul undefined</a></div></li></ol>
+<div class="talk"><h3>Who's talking about it</h3>
+  <ul class="wall"><li class=""><span class="plat">Hacker News</span><a href="https://news.ycombinator.com/item?id=42509809" rel="noopener">Hunt down social media accounts by username across 400 social networks</a><span class="meta">266 points</span></li><li class=""><span class="plat">Hacker News</span><a href="https://news.ycombinator.com/item?id=21671843" rel="noopener">Find usernames across social networks</a><span class="meta">172 points</span></li><li class=""><span class="plat">Hongkiat</span><a href="https://www.hongkiat.com/blog/sherlock-username-search-tool-guide/" rel="noopener">Find Usernames Across Social Networks with Sherlock</a><span class="meta">Step-by-step guide</span></li><li class=""><span class="plat">Twisted Circuits</span><a href="https://twistedcircuits.substack.com/p/sherlock-the-osint-tool-to-discover" rel="noopener">Sherlock: The OSINT tool to discover usernames</a><span class="meta">Substack write-up</span></li><li class=""><span class="plat">Trendshift</span><a href="https://trendshift.io" rel="noopener">Monthly trending #7</a><span class="meta">Nov 2026</span></li></ul>
+  <div class="trending"><span class="chip">trendshift: monthly trending #7</span><span class="chip">findarepo: looks organic</span></div>
+</div></section>
+<section class="sources" aria-labelledby="src-h"><h2 id="src-h">Sources</h2><ol><li><a href="https://github.com/sherlock-project/sherlock" rel="noopener">Sherlock GitHub</a>, Nov 20</li><li><a href="https://sherlockproject.xyz" rel="noopener">Sherlock project site</a>, Nov 20</li><li><a href="https://pypi.org/project/sherlock-project/" rel="noopener">PyPI: sherlock-project 0.16.2</a>, Sep 10</li><li><a href="https://news.ycombinator.com/item?id=42509809" rel="noopener">Hacker News discussion (266 pts)</a></li><li><a href="https://news.ycombinator.com/item?id=21671843" rel="noopener">Hacker News discussion (172 pts)</a></li><li><a href="https://www.hongkiat.com/blog/sherlock-username-search-tool-guide/" rel="noopener">Hongkiat guide</a>, undefined undefined</li></ol></section>
+<footer class="site-foot"><span>Repo Radar &middot; Edition 016 &middot; November 20, 2026</span><a href="./">&larr; Back to this week's 10</a></footer>
+</main>
+</body>
+</html>

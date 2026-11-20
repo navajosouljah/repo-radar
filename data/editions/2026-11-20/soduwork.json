@@ -54,7 +54,7 @@
   ],
   "before": [
     "Team members each use their own AI tools, and there's no central record of what AI produced or who approved it",
-    "Sensitive work goes through AI without a human checkpoint, and mistakes slip out unchecked"
+    "Sensitive work goes through AI without a human review step, and mistakes slip out unchecked"
   ],
   "after": [
     "Every AI task goes through one system with a human approval step and a full audit log",
@@ -92,7 +92,7 @@
     "steps": [
       "Download the desktop app for your OS from [GitHub Releases](https://github.com/mdiri-ai/SoduWork/releases/latest) (about 230 MB)",
       "Start the hub server with `python3 ops/self-host/deploy.py up` (needs Python 3.12+ and Node.js 22.19+)",
-      "Open the desktop app, connect to the hub, and file a test request to see the full dispatch and approval flow"
+      "Open the desktop app you downloaded, connect to the hub at [localhost:3000](http://localhost:3000), and file a test request to see the full dispatch and approval flow"
     ],
     "paste": "/skillspector https://github.com/mdiri-ai/SoduWork\nThen: Clone the repo, run `python3 ops/self-host/deploy.py up` to start the hub, download the desktop app from Releases, and file a test request. 10 minutes."
   },

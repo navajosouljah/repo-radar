@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Claude-BugHunter: A skill pack that gives Claude Code 83 security-testing skills for authorized bug-bounty hunting. | Repo Radar</title>
+<meta name="description" content="Install the pack, point it at a website you have permission to test, and it hunts for security flaws - broken logins, exposed data, misconfigured servers - then writes a submission-ready report.">
+<meta property="og:title" content="Claude-BugHunter: A skill pack that gives Claude Code 83 security-testing skills for authorized bug-bounty hunting. | Repo Radar">
+<meta property="og:description" content="Install the pack, point it at a website you have permission to test, and it hunts for security flaws - broken logins, exposed data, misconfigured servers - then writes a submission-ready report.">
+<meta property="og:image" content="https://opengraph.githubassets.com/1/elementalsouls/Claude-BugHunter">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='6' y='10' width='40' height='40' rx='3' fill='%23f7e38a' transform='rotate(-6 26 30)'/%3E%3Crect x='20' y='16' width='38' height='38' rx='3' fill='%23bfe8c9' transform='rotate(5 39 35)'/%3E%3Cpath d='M18 36c8-2 16-2 26 0' stroke='%232f3350' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;1,400&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Shantell+Sans:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="../../assets/radar.css">
+<script src="../../assets/radar.js" defer></script>
+</head>
+<body>
+<div class="wrap"><header class="topbar">
+  <a class="brand" href="../../index.html">Repo <span>Radar</span></a>
+  <nav aria-label="Site"><a href="../../index.html">This week's 10</a><a href="../../index.html#categories">Categories</a><a href="../../archive.html">Archive</a><a href="../../lookup.html">Look up a repo</a></nav>
+</header><p class="crumb">Edition 016 &middot; Week of November 20, 2026</p></div>
+<main class="wrap">
+<section class="answer" aria-labelledby="name">
+  <div>
+    <div class="kicker"><span class="rank-tag">#3 this week</span><span class="repo-id">elementalsouls/Claude-BugHunter</span></div>
+    <h1 id="name">Claude-BugHunter</h1>
+    <p class="tagline">A skill pack that gives Claude Code 83 security-testing skills for authorized bug-bounty hunting.</p>
+    <p class="sentence">Install the pack, point it at a website you have permission to test, and it hunts for security flaws - broken logins, exposed data, misconfigured servers - then writes a submission-ready report.</p>
+    <div class="chips">
+      <span class="chip fit-you"><span class="dot" aria-hidden="true"></span>Use it yourself</span>
+      
+      
+    </div>
+    <div class="actions"><a class="btn primary" href="https://elementalsouls.github.io/Claude-BugHunter" rel="noopener">Visit the website <span class="arrow" aria-hidden="true">&#8599;</span></a><a class="btn quiet" href="https://github.com/elementalsouls/Claude-BugHunter" rel="noopener">GitHub</a></div>
+  </div>
+  <figure class="pinned">
+    <img src="https://opengraph.githubassets.com/1/elementalsouls/Claude-BugHunter" alt="Claude-BugHunter on GitHub" width="1200" height="600" loading="eager">
+    <figcaption>No demo published yet: this is its GitHub card.</figcaption>
+  </figure>
+</section>
+<div class="vitals" aria-label="At a glance">
+  <div class="vital"><span class="v-label">Popularity</span><span class="v-big">13.4K</span><span class="v-note">GitHub stars, <b>6.5K stars this week, 13.4K total</b></span></div>
+  <div class="vital"><span class="v-label">Buzz</span><span class="v-big">5</span><span class="v-note">independent write-ups and threads we found. <a href="#who">See them</a></span></div>
+  <div class="vital"><span class="v-label">Effort to try</span><span class="v-big" style="font-size:1.25rem">Needs a developer</span><div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i></div></div>
+  <div class="vital safe"><span class="v-label">Safety check</span><span class="v-big">Passed</span><span class="v-note">Checked Nov 20: no open security issues</span></div>
+</div>
+<section class="q" id="how" aria-labelledby="how-h"><header><span class="q-num">1</span><h2 id="how-h">How does it work?</h2></header><div class="board"><div class="headline"><div class="note problem"><span class="role">Your problem</span><p class="say">You have permission to test a website's security, but hunting for real flaws takes dozens of specialized tools and days of manual work.</p></div></div>
+<div class="flow"><div class="note trigger"><span class="role">When it kicks in</span><p class="say">You type /hunt in Claude Code and name the target domain.</p></div><div class="note input"><span class="role">You give it</span><p class="say">A domain or URL you have written authorization to test.</p></div><div class="note does"><span class="role">It does</span><p class="say">Runs a full six-phase security test against the target.</p><ol class="steps-in"><li>Scans the target's public surface - subdomains, exposed pages, open ports</li><li>Maps what it finds and ranks which areas look most vulnerable</li><li>Hunts for real flaws using 681 patterns drawn from disclosed security reports</li><li>Validates each finding with a 7-question gate that checks scope, impact, and reproducibility</li></ol></div><div class="note result"><span class="role">You get</span><p class="say">A validated report ready to submit to the company's bug-bounty program.</p><ul class="outputs"><li><b>A security report with steps to reproduce</b><span>Found a broken access control flaw on the admin page, rated HIGH, with a screenshot and steps to reproduce</span></li><li><b>A false-positive filter</b><span>The 7-question gate caught a false positive caused by CDN caching - saved about 3 hours of report writing</span></li></ul></div></div>
+</div>
+<p class="legend" aria-hidden="true"><span class="l-problem">the problem</span><span class="l-how">how it works</span><span class="l-result">what you get</span><span class="l-watch">watch out</span></p></section>
+<section class="q" id="changes" aria-labelledby="changes-h"><header><span class="q-num">2</span><h2 id="changes-h">What changes for me?</h2></header><div class="ba">
+  <div class="before"><h3>Without it</h3><ul><li>Testing a website's security means juggling a dozen separate tools, each with its own setup and syntax</li><li>Writing up a valid security report takes hours even after you find the flaw</li><li>False positives waste time and damage your reputation with bug-bounty programs</li></ul></div>
+  <div class="after"><h3>With it</h3><ul><li>One command starts a full security sweep - reconnaissance, hunting, validation - in a single workflow</li><li>Findings come out as submission-ready reports with steps to reproduce and severity ratings</li><li>A built-in triage gate filters out false positives before they reach a human reviewer</li></ul></div>
+</div></section>
+<section class="q" id="try" aria-labelledby="try-h"><header><span class="q-num">3</span><h2 id="try-h">How hard is it to try?</h2></header><div class="try">
+  <div class="effort">
+    <h3 style="font-size:1.125rem">Effort</h3>
+    <div class="levels" role="img" aria-label="Effort: Needs a developer"><span class="">5 minutes</span><span class="">About an hour</span><span class="on">Needs a developer</span></div>
+    <ol class="steps"><li>In Claude Code, run <code>/plugin marketplace add elementalsouls/Claude-BugHunter</code> and then <code>/plugin install claude-bughunter@elementalsouls</code> to install the <a href="https://www.skills.sh/elementalsouls/claude-bughunter" rel="noopener">83 skills</a></li><li>Type <code>/hunt</code> and name a target you have written authorization to test - it starts with reconnaissance and works through all six phases</li><li>Review the findings, check the triage gate results, and submit the report to the bug-bounty program</li></ol>
+  </div>
+  <div class="try-side">
+    <div class="footprint"><h3>What it takes on your computer</h3><dl>
+    <div><dt>Space on disk</dt><dd>Skill files only (text files copied to your Claude config folder). No standalone app or large downloads.</dd></div>
+    <div><dt>Memory while it runs</dt><dd>No additional memory beyond what Claude Code uses. Optional external tools (Burp Suite, ProjectDiscovery) have their own requirements.</dd></div>
+    <div><dt>Runs on</dt><dd>Any machine running Claude Code - macOS, Windows, or Linux. The copy installer works on all three. Optional: Burp Suite for proxy-based testing, ProjectDiscovery tools for expanded scanning.</dd></div>
+  </dl><a class="src" href="https://github.com/elementalsouls/Claude-BugHunter" rel="noopener">Source: Claude-BugHunter GitHub</a></div>
+    <div class="paste">
+      <p>Paste this into Claude Code. It runs your safety scan first, then a 10-minute test.</p>
+      <pre id="paste-claude-bughunter">/skillspector https://github.com/elementalsouls/Claude-BugHunter
+Then: /plugin marketplace add elementalsouls/Claude-BugHunter, then /plugin install claude-bughunter@elementalsouls, then /hunt against an authorized test target. 10 minutes.</pre>
+      <button class="copy" type="button" data-copy="paste-claude-bughunter">Copy the prompt</button>
+    </div>
+  </div>
+</div></section>
+<section class="q" id="should" aria-labelledby="should-h"><header><span class="q-num">4</span><h2 id="should-h">Should I?</h2></header><div class="should">
+  <div class="yes"><h3>Great if you...</h3><ul><li>Bug-bounty hunters who want an AI partner that knows 681 vulnerability patterns</li><li>Security teams running authorized penetration tests who want faster reconnaissance</li><li>Developers learning security testing who want structured methodology in their workflow</li></ul></div>
+  <div class="no"><h3>Skip it if...</h3><ul><li>You have no experience with security testing - the tool assumes you understand what it finds</li><li>You don't have written authorization to test the target - the tool is for legal, authorized testing only</li><li>You need internal network testing (Active Directory, post-exploitation) - the tool covers external attack surfaces only</li></ul></div>
+</div>
+<div class="alts"><h3>Instead, you could look at</h3><ul><li><a href="https://portswigger.net/burp" rel="noopener"><b>Burp Suite</b></a><span>The industry-standard web security testing platform - commercial, with a free community edition for manual testing</span></li><li><a href="https://github.com/projectdiscovery/nuclei" rel="noopener"><b>Nuclei</b></a><span>An open-source vulnerability scanner with community-written templates - runs standalone, not as a Claude Code skill</span></li></ul></div></section>
+<section class="q" id="safe" aria-labelledby="safe-h"><header><span class="q-num">5</span><h2 id="safe-h">Is it safe?</h2></header><div class="safety">
+  <div>
+    <span class="stamp pass">PASSED</span>
+    <ul class="checks">
+      <li><div><b>Security advisories: 0</b><span><a href="https://github.com/elementalsouls/Claude-BugHunter/security/advisories" rel="noopener">GitHub's advisory list</a>, checked Nov 20</span></div></li>
+      <li><div><b>Searches for CVEs, vulnerabilities, malware and scams</b><span>0 results read, including the national CVE database: nothing found</span></div></li>
+      <li class=""><div><b>Are the stars earned?</b><span>13.4K stars, 19 contributors, 350 commits</span></div></li>
+    </ul>
+    
+  </div>
+  <div><h3 style="font-size:1.125rem;margin-bottom:var(--s-3)">Watch out for</h3><ul class="watch"><li><b>Security audit flags on the install path.</b> Multiple security scanners (Snyk, Gen Agent Trust Hub) flagged the main skill's install instructions for referencing an external download URL. Review the install steps yourself before running them.</li><li><b>Skill count varies.</b> Different listings say 71, 82, or 83 skills. The GitHub page itself says both 82 and 83. Treat the exact count as approximate.</li><li><b>Authorized use only.</b> The tool is built for legal, authorized penetration testing. Using it without written permission from the target's owner is illegal in most places.</li><li><b>AI safeguards may intervene.</b> Anthropic's safety system may block some offensive security actions even when authorized. The project points to Anthropic's Cyber Verification Program for adjusted safeguards.</li></ul></div>
+</div></section>
+<section class="q" id="who" aria-labelledby="who-h"><header><span class="q-num">6</span><h2 id="who-h">Who's using it, and for what?</h2></header><p class="lede">Claude-BugHunter has 31.5K total installs across 83 skills on skills.sh, but published reports of specific bounty results are rare - most hunters keep findings private until disclosure.</p><ol class="uses">
+  <li class="use"><span class="who-mark long" aria-hidden="true">4 findings, 1 HIGH</span><div><h3>TechLatest (security blog author)</h3><p>Tested against OWASP Juice Shop, a deliberately vulnerable training app</p><p class="result">Found 4 flaws: 2 broken access controls, a type confusion in coupon handling (HIGH), and an input validation gap (MEDIUM)</p><a class="src" href="https://dev.to/techlatestnet/claude-bughunter-the-open-source-ai-security-agent-that-turns-claude-code-into-a-bug-bounty-4n7h" rel="noopener">Claude-BugHunter: The Open-Source AI Security Agent, Jun 1</a></div></li></ol>
+<div class="talk"><h3>Who's talking about it</h3>
+  <ul class="wall"><li class=""><span class="plat">The Menon Lab</span><a href="https://themenonlab.blog/blog/claude-bughunter-ai-security-testing-skills/" rel="noopener">Claude-BugHunter: 83 AI Skills for Bug Bounty and Red Team Work</a><span class="meta">Aug 30, 2026 - Dr. Prahlad G. Menon</span></li><li class=""><span class="plat">DEV Community</span><a href="https://dev.to/techlatestnet/claude-bughunter-the-open-source-ai-security-agent-that-turns-claude-code-into-a-bug-bounty-4n7h" rel="noopener">Claude-BugHunter: The Open-Source AI Security Agent That Turns Claude Code Into a Bug Bounty</a><span class="meta">Jun 1, 2026 - TechLatest</span></li><li class=""><span class="plat">skills.sh</span><a href="https://www.skills.sh/elementalsouls/claude-bughunter" rel="noopener">31.5K total installs across 83 skills</a><span class="meta">Nov 2026</span></li><li class=""><span class="plat">Trendshift</span><a href="https://trendshift.io" rel="noopener">Daily #18, monthly #24</a><span class="meta">Nov 2026</span></li><li class=""><span class="plat">findarepo</span><a href="https://findarepo.com" rel="noopener">Listed in digest, 3 consecutive days</a><span class="meta">Nov 18-20, 2026</span></li></ul>
+  <div class="trending"><span class="chip">trendshift: daily #18, monthly #24</span><span class="chip">findarepo: listed 3 consecutive days</span></div>
+</div></section>
+<section class="sources" aria-labelledby="src-h"><h2 id="src-h">Sources</h2><ol><li><a href="https://github.com/elementalsouls/Claude-BugHunter" rel="noopener">Claude-BugHunter GitHub</a>, Nov 20</li><li><a href="https://elementalsouls.github.io/Claude-BugHunter" rel="noopener">Claude-BugHunter website</a>, Nov 20</li><li><a href="https://www.skills.sh/elementalsouls/claude-bughunter" rel="noopener">skills.sh listing</a>, Nov 20</li><li><a href="https://themenonlab.blog/blog/claude-bughunter-ai-security-testing-skills/" rel="noopener">The Menon Lab blog review</a>, Aug 30</li><li><a href="https://dev.to/techlatestnet/claude-bughunter-the-open-source-ai-security-agent-that-turns-claude-code-into-a-bug-bounty-4n7h" rel="noopener">DEV Community article</a>, Jun 1</li></ol></section>
+<footer class="site-foot"><span>Repo Radar &middot; Edition 016 &middot; November 20, 2026</span><a href="./">&larr; Back to this week's 10</a></footer>
+</main>
+</body>
+</html>

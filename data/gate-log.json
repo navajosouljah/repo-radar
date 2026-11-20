@@ -16190,12 +16190,12 @@
   },
   "projectdiscovery/nuclei": {
     "repo": "projectdiscovery/nuclei",
-    "checked": "2026-09-27",
+    "checked": "2026-11-20",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
       "advisories": {
-        "source": "github-api",
+        "source": "public-page",
         "url": "https://github.com/projectdiscovery/nuclei/security/advisories",
         "count": 11,
         "latestRelease": "3.11.1",
@@ -16208,67 +16208,74 @@
             "summary": "Arbitrary Code Execution via Goja JavaScript Engine Vulnerability",
             "patched": "3.10.0",
             "openPackages": [],
-            "status": "patched"
+            "status": "patched",
+            "latestPublished": "3.11.1"
           },
           {
             "ghsa": "GHSA-jpf4-98qj-qr67",
             "cve": "CVE-2026-76802",
-            "severity": "medium",
+            "severity": "moderate",
             "published": "2026-07-16",
             "summary": "Arbitrary Command Execution via DAST Code Signature Bypass",
             "patched": "3.10.0",
             "openPackages": [],
-            "status": "patched"
+            "status": "patched",
+            "latestPublished": "3.11.1"
           },
           {
             "ghsa": "GHSA-xhmx-w2j4-rw3q",
             "cve": "CVE-2026-76803",
-            "severity": "medium",
+            "severity": "moderate",
             "published": "2026-07-16",
             "summary": "Local File Read via MySQL Client Sandbox Bypass",
             "patched": "3.10.0",
             "openPackages": [],
-            "status": "patched"
+            "status": "patched",
+            "latestPublished": "3.11.1"
           },
           {
             "ghsa": "GHSA-qgw5-7j4f-fg97",
             "cve": "CVE-2026-76804",
-            "severity": "medium",
+            "severity": "moderate",
             "published": "2026-07-16",
             "summary": "Local File Read via Workflow File-Protocol Gate Bypass",
             "patched": "3.10.0",
             "openPackages": [],
-            "status": "patched"
+            "status": "patched",
+            "latestPublished": "3.11.1"
           },
           {
             "ghsa": "GHSA-jpvm-9frm-hjcq",
             "cve": "CVE-2026-76805",
-            "severity": "medium",
+            "severity": "moderate",
             "published": "2026-07-16",
             "summary": "Environment Variable Disclosure via Response-Derived Data in DAST/Fuzz Mode",
             "patched": "3.10.0",
             "openPackages": [],
-            "status": "patched"
+            "status": "patched",
+            "latestPublished": "3.11.1"
           },
           {
             "ghsa": "GHSA-29rg-wmcw-hpf4",
             "cve": "CVE-2026-41646",
-            "severity": "medium",
+            "severity": "moderate",
             "published": "2026-04-18",
             "summary": "Local File Read via require() Module Loader Bypass",
             "patched": "3.8.0",
             "openPackages": [],
-            "status": "patched"
+            "status": "patched",
+            "latestPublished": "3.11.1"
           },
           {
             "ghsa": "GHSA-jm34-66cf-qpvr",
             "cve": "CVE-2026-41645",
-            "severity": "medium",
+            "severity": "moderate",
             "published": "2026-04-18",
             "summary": "Environment variable disclosure via Response-Derived DSL Expressions",
             "patched": "3.8.0",
             "openPackages": [],
-            "status": "patched"
+            "status": "patched",
+            "latestPublished": "3.11.1"
           },
           {
             "ghsa": "GHSA-7h5p-mmpp-hgmm",
@@ -16278,7 +16285,8 @@
             "summary": "Nuclei Template Signature Verification Bypass",
             "patched": "3.3.2",
             "openPackages": [],
-            "status": "patched"
+            "status": "patched",
+            "latestPublished": "3.11.1"
           },
           {
             "ghsa": "GHSA-c3q9-c27p-cw9h",
@@ -16288,7 +16296,8 @@
             "summary": "Unsigned code template execution through workflows in projectdiscovery/nuclei",
             "patched": "3.3.0",
             "openPackages": [],
-            "status": "patched"
+            "status": "patched",
+            "latestPublished": "3.11.1"
           },
           {
             "ghsa": "GHSA-w5wx-6g2r-r78q",
@@ -16298,29 +16307,31 @@
             "summary": "Unsigned code template execution through workflows in projectdiscovery/nuclei",
             "patched": "3.2.0",
             "openPackages": [],
-            "status": "patched"
+            "status": "patched",
+            "latestPublished": "3.11.1"
           },
           {
             "ghsa": "GHSA-2xx4-jj5v-6mff",
             "cve": "CVE-2023-37896",
-            "severity": "medium",
+            "severity": "moderate",
             "published": "2023-08-04",
             "summary": "Nuclei < 2.9.9 - Sandbox restriction bypass",
             "patched": "2.9.9",
             "openPackages": [],
-            "status": "patched"
+            "status": "patched",
+            "latestPublished": "3.11.1"
           }
         ]
       },
       "searches": {
-        "engine": "exa+hn+nvd",
+        "engine": "hn+nvd",
         "queries": [
           "projectdiscovery/nuclei CVE",
           "projectdiscovery/nuclei vulnerability",
           "projectdiscovery/nuclei malware",
           "projectdiscovery/nuclei scam"
         ],
-        "results": 15,
+        "results": 19,
         "errors": 0,
         "hits": [
           {
@@ -16348,43 +16359,35 @@
           {
             "id": "CVE-2026-41282",
             "ghsa": "GHSA-vrr8-h7fq-ghr8",
-            "severity": "medium",
-            "fix": null,
-            "status": "unpatched"
+            "severity": "moderate",
+            "fix": "3.8.0",
+            "status": "patched"
           }
         ]
       },
       "activity": {
+        "source": "public-page",
         "canonical": "projectdiscovery/nuclei",
-        "stars": 31566,
-        "forks": 3899,
-        "watchers": 289,
-        "openIssues": 107,
+        "stars": 33141,
+        "forks": 4042,
+        "watchers": 282,
+        "openIssues": 108,
         "hasIssues": true,
-        "contributors": 280,
-        "commits": 6600,
+        "contributors": 300,
+        "commits": 7250,
         "created": "2020-04-03",
-        "pushed": "2026-09-26",
+        "pushed": "2026-11-19",
         "archived": false,
-        "ageDays": 2368,
-        "homepage": "https://docs.projectdiscovery.io/tools/nuclei",
-        "license": "MIT",
+        "ageDays": 2423,
         "flags": []
       }
-    },
-    "auto": {
-      "verdict": "FAIL",
-      "reasons": [
-        "1 open CVE(s) found by search: CVE-2026-41282 medium (unpatched)"
-      ]
     },
     "settled": {
       "by": "human review",
       "date": "2026-09-27",
       "note": "The flagged hits were unrelated Hacker News comments.",
       "carried": "2026-09-27"
-    },
-    "rechecked": "2026-10-10"
+    }
   },
   "robbietilton/Compositor": {
     "repo": "robbietilton/Compositor",
@@ -23839,7 +23842,7 @@
   },
   "BurntSushi/ripgrep": {
     "repo": "BurntSushi/ripgrep",
-    "checked": "2026-10-16",
+    "checked": "2026-11-20",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -23870,17 +23873,17 @@
       "activity": {
         "source": "public-page",
         "canonical": "BurntSushi/ripgrep",
-        "stars": 69148,
-        "forks": 5616,
-        "watchers": 318,
-        "openIssues": 215,
+        "stars": 70091,
+        "forks": 3583,
+        "watchers": 314,
+        "openIssues": 212,
         "hasIssues": true,
-        "contributors": 447,
-        "commits": 2287,
+        "contributors": 461,
+        "commits": 2317,
         "created": "2016-03-11",
-        "pushed": "2026-08-04",
+        "pushed": "2026-11-20",
         "archived": false,
-        "ageDays": 3872,
+        "ageDays": 3907,
         "flags": []
       }
     }
@@ -28609,6 +28612,163 @@
         "ageDays": 116,
         "flags": []
       }
+    }
+  },
+  "vercel-labs/agent-desktop": {
+    "repo": "vercel-labs/agent-desktop",
+    "checked": "2026-11-20",
+    "verdict": "PASS",
+    "reasons": [],
+    "checks": {
+      "advisories": {
+        "source": "public-page",
+        "url": "https://github.com/vercel-labs/agent-desktop/security/advisories",
+        "count": 0,
+        "latestRelease": "1.3.1",
+        "items": []
+      },
+      "searches": {
+        "engine": "hn+nvd",
+        "queries": [
+          "vercel-labs/agent-desktop CVE",
+          "vercel-labs/agent-desktop vulnerability",
+          "vercel-labs/agent-desktop malware",
+          "vercel-labs/agent-desktop scam"
+        ],
+        "results": 10,
+        "errors": 0,
+        "hits": [],
+        "fallbacks": 4,
+        "nvd": {
+          "results": 0
+        },
+        "cves": []
+      },
+      "activity": {
+        "source": "public-page",
+        "canonical": "vercel-labs/agent-desktop",
+        "stars": 25669,
+        "forks": 1924,
+        "watchers": 56,
+        "openIssues": 268,
+        "hasIssues": true,
+        "contributors": 21,
+        "commits": 351,
+        "created": "2026-02-19",
+        "pushed": "2026-11-17",
+        "archived": false,
+        "ageDays": 275,
+        "flags": []
+      }
+    }
+  },
+  "soxoj/maigret": {
+    "repo": "soxoj/maigret",
+    "checked": "2026-11-20",
+    "verdict": "PASS",
+    "reasons": [],
+    "checks": {
+      "advisories": {
+        "source": "public-page",
+        "url": "https://github.com/soxoj/maigret/security/advisories",
+        "count": 0,
+        "latestRelease": "0.6.6",
+        "items": []
+      },
+      "searches": {
+        "engine": "hn+nvd",
+        "queries": [
+          "soxoj/maigret CVE",
+          "soxoj/maigret vulnerability",
+          "soxoj/maigret malware",
+          "soxoj/maigret scam"
+        ],
+        "results": 20,
+        "errors": 0,
+        "hits": [],
+        "fallbacks": 4,
+        "nvd": {
+          "results": 0
+        },
+        "cves": []
+      },
+      "activity": {
+        "source": "public-page",
+        "canonical": "soxoj/maigret",
+        "stars": 41082,
+        "forks": 3322,
+        "watchers": 186,
+        "openIssues": 66,
+        "hasIssues": true,
+        "contributors": 106,
+        "commits": 1802,
+        "created": "2020-06-27",
+        "pushed": "2026-11-19",
+        "archived": false,
+        "ageDays": 2338,
+        "flags": []
+      }
+    }
+  },
+  "dream-num/Luckysheet": {
+    "repo": "dream-num/Luckysheet",
+    "checked": "2026-11-20",
+    "verdict": "PASS",
+    "reasons": [
+      "activity: very few watchers for the stars (6); archived"
+    ],
+    "checks": {
+      "advisories": {
+        "source": "public-page",
+        "url": "https://github.com/dream-num/Luckysheet/security/advisories",
+        "count": 0,
+        "latestRelease": "2.1.13",
+        "items": []
+      },
+      "searches": {
+        "engine": "hn+nvd",
+        "queries": [
+          "dream-num/Luckysheet CVE",
+          "dream-num/Luckysheet vulnerability",
+          "dream-num/Luckysheet malware",
+          "dream-num/Luckysheet scam"
+        ],
+        "results": 2,
+        "errors": 0,
+        "hits": [],
+        "fallbacks": 4,
+        "nvd": {
+          "results": 0
+        },
+        "cves": []
+      },
+      "activity": {
+        "source": "public-page",
+        "canonical": "dream-num/Luckysheet",
+        "stars": 16623,
+        "forks": 2596,
+        "watchers": 6,
+        "openIssues": 685,
+        "hasIssues": true,
+        "contributors": 73,
+        "commits": 1426,
+        "created": "2020-05-15",
+        "pushed": "2025-08-19",
+        "archived": true,
+        "ageDays": 2381,
+        "flags": [
+          "very few watchers for the stars (6)",
+          "archived"
+        ]
+      }
+    },
+    "settled": {
+      "by": "routine",
+      "date": "2026-11-20",
+      "note": "Activity flags only: repo is archived (read-only, no new code possible) and has low watchers relative to stars. This is dream-num's predecessor project, superseded by Univer. Being archived is safer - no attack surface for new malicious commits.",
+      "reasons": [
+        "activity: very few watchers for the stars (6); archived"
+      ]
     }
   }
 }

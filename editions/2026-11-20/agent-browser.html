@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agent Browser: A tool that lets your AI assistant open, read, and click real web pages on your behalf. | Repo Radar</title>
+<meta name="description" content="Gives your AI coding assistant a real web browser so it can fill forms, check pages, and test sites without you touching a mouse.">
+<meta property="og:title" content="Agent Browser: A tool that lets your AI assistant open, read, and click real web pages on your behalf. | Repo Radar">
+<meta property="og:description" content="Gives your AI coding assistant a real web browser so it can fill forms, check pages, and test sites without you touching a mouse.">
+<meta property="og:image" content="https://opengraph.githubassets.com/1/vercel-labs/agent-browser">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='6' y='10' width='40' height='40' rx='3' fill='%23f7e38a' transform='rotate(-6 26 30)'/%3E%3Crect x='20' y='16' width='38' height='38' rx='3' fill='%23bfe8c9' transform='rotate(5 39 35)'/%3E%3Cpath d='M18 36c8-2 16-2 26 0' stroke='%232f3350' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;1,400&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Shantell+Sans:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="../../assets/radar.css">
+<script src="../../assets/radar.js" defer></script>
+</head>
+<body>
+<div class="wrap"><header class="topbar">
+  <a class="brand" href="../../index.html">Repo <span>Radar</span></a>
+  <nav aria-label="Site"><a href="../../index.html">This week's 10</a><a href="../../index.html#categories">Categories</a><a href="../../archive.html">Archive</a><a href="../../lookup.html">Look up a repo</a></nav>
+</header><p class="crumb">Edition 016 &middot; Week of November 20, 2026</p></div>
+<main class="wrap">
+<section class="answer" aria-labelledby="name">
+  <div>
+    <div class="kicker"><span class="rank-tag">#1 this week</span><span class="repo-id">vercel-labs/agent-browser</span></div>
+    <h1 id="name">Agent Browser</h1>
+    <p class="tagline">A tool that lets your AI assistant open, read, and click real web pages on your behalf.</p>
+    <p class="sentence">Gives your AI coding assistant a real web browser so it can fill forms, check pages, and test sites without you touching a mouse.</p>
+    <div class="chips">
+      <span class="chip fit-you"><span class="dot" aria-hidden="true"></span>Use it yourself</span>
+      
+      
+    </div>
+    <div class="actions"><a class="btn primary" href="https://agent-browser.dev" rel="noopener">Visit the website <span class="arrow" aria-hidden="true">&#8599;</span></a><a class="btn quiet" href="https://github.com/vercel-labs/agent-browser" rel="noopener">GitHub</a></div>
+  </div>
+  <figure class="pinned">
+    <img src="https://opengraph.githubassets.com/1/vercel-labs/agent-browser" alt="Agent Browser on GitHub" width="1200" height="600" loading="eager">
+    <figcaption>No demo published yet: this is its GitHub card.</figcaption>
+  </figure>
+</section>
+<div class="vitals" aria-label="At a glance">
+  <div class="vital"><span class="v-label">Popularity</span><span class="v-big">53K</span><span class="v-note">GitHub stars, <b>+8.7K stars this month, 53K total</b></span></div>
+  <div class="vital"><span class="v-label">Buzz</span><span class="v-big">4</span><span class="v-note">independent write-ups and threads we found. <a href="#who">See them</a></span></div>
+  <div class="vital"><span class="v-label">Effort to try</span><span class="v-big" style="font-size:1.25rem">5 minutes</span><div class="meter" aria-hidden="true"><i class="on"></i><i class=""></i><i class=""></i></div></div>
+  <div class="vital safe"><span class="v-label">Safety check</span><span class="v-big">Passed</span><span class="v-note">Checked Nov 20: no open security issues</span></div>
+</div>
+<section class="q" id="how" aria-labelledby="how-h"><header><span class="q-num">1</span><h2 id="how-h">How does it work?</h2></header><div class="board"><div class="headline"><div class="note problem"><span class="role">Your problem</span><p class="say">Your AI assistant can write code but can't see or use the web pages it builds.</p></div></div>
+<div class="flow"><div class="note trigger"><span class="role">When it kicks in</span><p class="say">You ask your AI assistant to open a page - it runs <code>agent-browser open &lt;url&gt;</code>.</p></div><div class="note input"><span class="role">You give it</span><p class="say">A web address, plus instructions like 'fill in the signup form' or 'check this page loads correctly.'</p></div><div class="note does"><span class="role">It does</span><p class="say">The browser opens the page and feeds a compact summary of every button, link, and field back to the assistant.</p><ol class="steps-in"><li>Opens a real Chrome browser and loads the page</li><li>Reads every interactive element (buttons, links, form fields) and labels each one with a short reference like @e1, @e2</li><li>The assistant reads those labels and says which to click, type into, or check</li><li>Takes a screenshot so the assistant can verify what happened</li></ol></div><div class="note result"><span class="role">You get</span><p class="say">The assistant completes web tasks and shows you proof.</p><ul class="outputs"><li><b>Completed web actions</b><span>The assistant fills a contact form: types 'Jane Doe' into @e3 (name field), clicks @e7 (submit), and confirms the 'Thank you' message appeared</span></li><li><b>Screenshots and recordings</b><span>A screenshot of the finished page, or a 60-frame-per-second video of the assistant navigating a checkout flow</span></li><li><b>Performance numbers</b><span>Core Web Vitals report showing how fast the page loads and whether the layout shifts around</span></li></ul></div></div>
+</div>
+<p class="legend" aria-hidden="true"><span class="l-problem">the problem</span><span class="l-how">how it works</span><span class="l-result">what you get</span><span class="l-watch">watch out</span></p></section>
+<section class="q" id="changes" aria-labelledby="changes-h"><header><span class="q-num">2</span><h2 id="changes-h">What changes for me?</h2></header><div class="ba">
+  <div class="before"><h3>Without it</h3><ul><li>Your AI assistant writes code but can't check whether the page actually works - you open a browser and test it yourself</li><li>Automating web tasks means learning scripting tools like Playwright, which are fragile and need updating when sites change</li></ul></div>
+  <div class="after"><h3>With it</h3><ul><li>Your assistant opens pages, fills forms, clicks buttons, and takes screenshots to prove it worked</li><li>No scripting needed - the assistant reads the page like a person would and decides what to click next</li></ul></div>
+</div></section>
+<section class="q" id="try" aria-labelledby="try-h"><header><span class="q-num">3</span><h2 id="try-h">How hard is it to try?</h2></header><div class="try">
+  <div class="effort">
+    <h3 style="font-size:1.125rem">Effort</h3>
+    <div class="levels" role="img" aria-label="Effort: 5 minutes"><span class="on">5 minutes</span><span class="">About an hour</span><span class="">Needs a developer</span></div>
+    <ol class="steps"><li>Install with npm: <code>npm install -g agent-browser</code>, then run <code>agent-browser install</code> to <a href="https://agent-browser.dev/installation" rel="noopener">download Chrome</a> (about 200 MB). Or use Homebrew: <code>brew install agent-browser</code></li><li>Open a page: run <code>agent-browser open</code> with <a href="https://example.com" rel="noopener">any URL</a> - it launches Chrome and prints a snapshot of every clickable element</li><li>Tell it what to do: <code>agent-browser act 'click the first link'</code> and it clicks, then <code>agent-browser screenshot</code> to see the result</li></ol>
+  </div>
+  <div class="try-side">
+    <div class="footprint"><h3>What it takes on your computer</h3><dl>
+    <div><dt>Space on disk</dt><dd>About 20 MB for the binary, plus about 200 MB for Chrome for Testing (downloaded by <code>agent-browser install</code>).</dd></div>
+    <div><dt>Memory while it runs</dt><dd>no data found</dd></div>
+    <div><dt>Runs on</dt><dd>macOS, Windows, Linux. Node.js 18+ required for the npm install path. Also available via Homebrew.</dd></div>
+  </dl><a class="src" href="https://agent-browser.dev/installation" rel="noopener">Source: Agent Browser installation docs</a></div>
+    <div class="paste">
+      <p>Paste this into Claude Code. It runs your safety scan first, then a 10-minute test.</p>
+      <pre id="paste-agent-browser">/skillspector https://github.com/vercel-labs/agent-browser
+Then: npm install -g agent-browser &amp;&amp; agent-browser install. Open a page with `agent-browser open &lt;url&gt;`, take a snapshot, and act on an element. 10 minutes.</pre>
+      <button class="copy" type="button" data-copy="paste-agent-browser">Copy the prompt</button>
+    </div>
+  </div>
+</div></section>
+<section class="q" id="should" aria-labelledby="should-h"><header><span class="q-num">4</span><h2 id="should-h">Should I?</h2></header><div class="should">
+  <div class="yes"><h3>Great if you...</h3><ul><li>Anyone who uses Claude Code and wants their assistant to check web pages or fill forms</li><li>People building websites who want their AI assistant to verify the site works after each change</li><li>Anyone automating repetitive web tasks like filling applications or checking prices</li></ul></div>
+  <div class="no"><h3>Skip it if...</h3><ul><li>You don't use an AI coding assistant - this tool is designed for AI agents, not for browsing yourself</li><li>You need pixel-perfect browser test scripts - Playwright is still better for that</li><li>You're on a machine with less than 1 GB of free disk space</li></ul></div>
+</div>
+<div class="alts"><h3>Instead, you could look at</h3><ul><li><a href="https://playwright.dev" rel="noopener"><b>Playwright</b></a><span>Microsoft's browser automation framework - more precise but requires writing scripts by hand</span></li><li><a href="https://github.com/vercel-labs/agent-desktop" rel="noopener"><b>Agent Desktop</b></a><span>From the same team - automates native desktop apps, not just web pages</span></li></ul></div></section>
+<section class="q" id="safe" aria-labelledby="safe-h"><header><span class="q-num">5</span><h2 id="safe-h">Is it safe?</h2></header><div class="safety">
+  <div>
+    <span class="stamp pass">PASSED</span>
+    <ul class="checks">
+      <li><div><b>Security advisories: 0</b><span><a href="https://github.com/vercel-labs/agent-browser/security/advisories" rel="noopener">GitHub's advisory list</a>, checked Nov 20</span></div></li>
+      <li><div><b>Searches for CVEs, vulnerabilities, malware and scams</b><span>12 results read, including the national CVE database: nothing found</span></div></li>
+      <li class=""><div><b>Are the stars earned?</b><span>53K stars, 201 contributors, 862 commits. findarepo: looks organic</span></div></li>
+    </ul>
+    
+  </div>
+  <div><h3 style="font-size:1.125rem;margin-bottom:var(--s-3)">Watch out for</h3><ul class="watch"><li><b>Chromium download.</b> The first <code>agent-browser install</code> downloads about 200 MB of Chrome for Testing. This is a one-time cost, but it may surprise you on a metered connection.</li><li><b>AI-only tool.</b> Agent Browser is designed for AI agents, not for people to use directly. Without an AI assistant like Claude Code, the snapshots and element references won't make much sense.</li><li><b>Fast release cycle.</b> The project ships new versions frequently (v0.43.0 as of Nov 12, 2026). Commands and options may change between versions.</li><li><b>No named case studies.</b> Despite 1.6 million installs, specific stories of teams or individuals using it in production are hard to find.</li></ul></div>
+</div></section>
+<section class="q" id="who" aria-labelledby="who-h"><header><span class="q-num">6</span><h2 id="who-h">Who's using it, and for what?</h2></header><p class="lede">Agent Browser has 1.6 million installs on skills.sh, but specific named-user case studies are scarce. Most documented use is in tutorials and skill catalogs.</p><p class="thin">We couldn't find anyone describing real use of it yet. That's normal for a brand-new repo, and it's worth knowing.</p>
+<div class="talk"><h3>Who's talking about it</h3>
+  <ul class="wall"><li class=""><span class="plat">HyScaler</span><a href="https://hyscaler.com/insights/how-to-use-agent-browser/" rel="noopener">How to Use Agent Browser</a><span class="meta">Nov 16, 2026 - step-by-step guide with demo store walkthrough</span></li><li class=""><span class="plat">Webfuse</span><a href="https://www.webfuse.com/blog/agent-browser-vs-puppeteer-and-playwright" rel="noopener">Agent Browser vs. Puppeteer &amp; Playwright</a><span class="meta">Apr 2026 - comparison with token-count benchmark</span></li><li class=""><span class="plat">Trendshift</span><a href="https://trendshift.io" rel="noopener">Monthly trending #25</a><span class="meta">Nov 2026</span></li><li class=""><span class="plat">skills.sh</span><a href="https://skills.sh/vercel-labs/agent-browser" rel="noopener">All-time and trending lists</a><span class="meta">Nov 2026 - 1.6M installs</span></li></ul>
+  <div class="trending"><span class="chip">trendshift: monthly trending #25</span><span class="chip">skills.sh: all-time and trending</span><span class="chip">findarepo: looks organic</span></div>
+</div></section>
+<section class="sources" aria-labelledby="src-h"><h2 id="src-h">Sources</h2><ol><li><a href="https://github.com/vercel-labs/agent-browser" rel="noopener">Agent Browser GitHub</a>, Nov 20</li><li><a href="https://agent-browser.dev" rel="noopener">Agent Browser docs</a>, Nov 20</li><li><a href="https://skills.sh/vercel-labs/agent-browser" rel="noopener">skills.sh page</a>, Nov 20</li><li><a href="https://hyscaler.com/insights/how-to-use-agent-browser/" rel="noopener">HyScaler guide</a>, Nov 16</li><li><a href="https://www.webfuse.com/blog/agent-browser-vs-puppeteer-and-playwright" rel="noopener">Webfuse comparison</a>, Apr undefined</li></ol></section>
+<footer class="site-foot"><span>Repo Radar &middot; Edition 016 &middot; November 20, 2026</span><a href="./">&larr; Back to this week's 10</a></footer>
+</main>
+</body>
+</html>

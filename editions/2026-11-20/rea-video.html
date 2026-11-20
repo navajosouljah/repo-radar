@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>rea-video: A video detective that watches any clip shot by shot, tells you which parts are real and which are AI-made, and shows you how to remake it. | Repo Radar</title>
+<meta name="description" content="Give it a video file, and it splits it into shots, labels each one as real footage, AI-generated, 3D animation, or screen recording - then writes a step-by-step plan to recreate the whole thing.">
+<meta property="og:title" content="rea-video: A video detective that watches any clip shot by shot, tells you which parts are real and which are AI-made, and shows you how to remake it. | Repo Radar">
+<meta property="og:description" content="Give it a video file, and it splits it into shots, labels each one as real footage, AI-generated, 3D animation, or screen recording - then writes a step-by-step plan to recreate the whole thing.">
+<meta property="og:image" content="https://repo-radar-weekly.vercel.app/assets/shots/rea-video-unboxing.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='6' y='10' width='40' height='40' rx='3' fill='%23f7e38a' transform='rotate(-6 26 30)'/%3E%3Crect x='20' y='16' width='38' height='38' rx='3' fill='%23bfe8c9' transform='rotate(5 39 35)'/%3E%3Cpath d='M18 36c8-2 16-2 26 0' stroke='%232f3350' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;1,400&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Shantell+Sans:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="../../assets/radar.css">
+<script src="../../assets/radar.js" defer></script>
+</head>
+<body>
+<div class="wrap"><header class="topbar">
+  <a class="brand" href="../../index.html">Repo <span>Radar</span></a>
+  <nav aria-label="Site"><a href="../../index.html">This week's 10</a><a href="../../index.html#categories">Categories</a><a href="../../archive.html">Archive</a><a href="../../lookup.html">Look up a repo</a></nav>
+</header><p class="crumb">Edition 016 &middot; Week of November 20, 2026</p></div>
+<main class="wrap">
+<section class="answer" aria-labelledby="name">
+  <div>
+    <div class="kicker"><span class="rank-tag">#4 this week</span><span class="repo-id">JuneYaooo/rea-video</span></div>
+    <h1 id="name">rea-video</h1>
+    <p class="tagline">A video detective that watches any clip shot by shot, tells you which parts are real and which are AI-made, and shows you how to remake it.</p>
+    <p class="sentence">Give it a video file, and it splits it into shots, labels each one as real footage, AI-generated, 3D animation, or screen recording - then writes a step-by-step plan to recreate the whole thing.</p>
+    <div class="chips">
+      <span class="chip fit-you"><span class="dot" aria-hidden="true"></span>Use it yourself</span>
+      
+      
+    </div>
+    <div class="actions"><a class="btn primary" href="https://www.reavideo.ai" rel="noopener">Visit the website <span class="arrow" aria-hidden="true">&#8599;</span></a><a class="btn quiet" href="https://github.com/JuneYaooo/rea-video" rel="noopener">GitHub</a></div>
+  </div>
+  <figure class="pinned">
+    <img src="../../assets/shots/rea-video-unboxing.jpg" alt="rea-video analyzing an unboxing video: 12 shots labeled with confidence scores - shots 1, 4, 5, 7 marked 'real 88-93%', shot 6 at 'real 93%', shots 2, 3, 10 at 'AI video 53-72%', and shot 11 at 'AI video 53%'." width="1200" height="822" loading="eager">
+    <figcaption>An unboxing video broken into 12 shots, each labeled as real footage or AI-generated with a confidence score.</figcaption>
+  </figure>
+</section>
+<div class="vitals" aria-label="At a glance">
+  <div class="vital"><span class="v-label">Popularity</span><span class="v-big">11.3K</span><span class="v-note">GitHub stars, <b>11.2K stars in 22 days since launch</b></span><svg viewBox="0 0 100 32" preserveAspectRatio="none" aria-hidden="true"><path d="M0.0 24.1 L100.0 4.0" fill="none" stroke="var(--green-ink)" stroke-width="2.5" vector-effect="non-scaling-stroke" stroke-linecap="round"/></svg></div>
+  <div class="vital"><span class="v-label">Buzz</span><span class="v-big">5</span><span class="v-note">independent write-ups and threads we found. <a href="#who">See them</a></span></div>
+  <div class="vital"><span class="v-label">Effort to try</span><span class="v-big" style="font-size:1.25rem">5 minutes</span><div class="meter" aria-hidden="true"><i class="on"></i><i class=""></i><i class=""></i></div></div>
+  <div class="vital safe"><span class="v-label">Safety check</span><span class="v-big">Passed</span><span class="v-note">Checked Nov 20: no open security issues</span></div>
+</div>
+<section class="q" id="how" aria-labelledby="how-h"><header><span class="q-num">1</span><h2 id="how-h">How does it work?</h2></header><div class="board"><div class="headline"><div class="note problem"><span class="role">Your problem</span><p class="say">You can't tell which parts of a video are real footage and which are AI-generated - and if you wanted to recreate it, you wouldn't know where to start.</p></div></div>
+<div class="flow"><div class="note trigger"><span class="role">When it kicks in</span><p class="say">You ask Claude Code to install rea-video and break down a video file on your computer.</p></div><div class="note input"><span class="role">You give it</span><p class="say">A video file - any format that ffmpeg (a video-processing tool) can read.</p></div><div class="note does"><span class="role">It does</span><p class="say">Splits the video at every scene change and classifies each shot.</p><ol class="steps-in"><li>Detects scene changes and cuts the video into individual shots</li><li>Labels each shot as filmed, AI-generated, digital human, 3D render, code animation, or screen recording</li><li>Checks for embedded AI-generation markers like C2PA tags (digital stamps left by tools such as Google Veo)</li><li>Optionally, a vision-capable model reviews uncertain shots and writes a full remake plan</li></ol></div><div class="note result"><span class="role">You get</span><p class="say">A shot-by-shot breakdown of the entire video, with confidence scores.</p><ul class="outputs"><li><b>Shot-by-shot classification</b><span>12 shots identified: 6 real footage (88-93% confidence), 5 AI-generated (53-99%), 1 3D render (99%)</span></li><li><b>A VIDEO.md breakdown file</b><span>An open-format document listing each shot's type, timing, evidence, and frame-rate patterns</span></li><li><b>A remake plan (optional)</b><span>Step-by-step instructions showing which tool made each AI shot and what prompt could recreate it</span></li></ul></div></div>
+</div>
+<p class="legend" aria-hidden="true"><span class="l-problem">the problem</span><span class="l-how">how it works</span><span class="l-result">what you get</span><span class="l-watch">watch out</span></p></section>
+<section class="q" id="changes" aria-labelledby="changes-h"><header><span class="q-num">2</span><h2 id="changes-h">What changes for me?</h2></header><div class="ba">
+  <div class="before"><h3>Without it</h3><ul><li>You watch a viral video and can't tell which shots are filmed and which are AI-generated</li><li>Recreating a video's style means guessing at tools, prompts, and techniques shot by shot</li><li>Checking whether a video contains AI-generated content requires frame-by-frame manual inspection</li></ul></div>
+  <div class="after"><h3>With it</h3><ul><li>Every shot is labeled with its type and a confidence score - real, AI, 3D, screen recording - in seconds</li><li>A remake plan tells you exactly which tools and prompts could recreate each shot</li><li>Embedded AI markers (like digital stamps from Google Veo) are detected automatically</li></ul></div>
+</div></section>
+<section class="q" id="try" aria-labelledby="try-h"><header><span class="q-num">3</span><h2 id="try-h">How hard is it to try?</h2></header><div class="try">
+  <div class="effort">
+    <h3 style="font-size:1.125rem">Effort</h3>
+    <div class="levels" role="img" aria-label="Effort: 5 minutes"><span class="on">5 minutes</span><span class="">About an hour</span><span class="">Needs a developer</span></div>
+    <ol class="steps"><li>Ask Claude Code: 'Install https://github.com/JuneYaooo/rea-video' - it sets up Python, ffmpeg (a video-processing tool), and the skill automatically</li><li>Say 'Break down this video: /path/to/your-video.mp4' - it splits the video into shots and classifies each one</li><li>Read the VIDEO.md file it creates - each shot is listed with its type, timing, and confidence score</li></ol>
+  </div>
+  <div class="try-side">
+    <div class="footprint"><h3>What it takes on your computer</h3><dl>
+    <div><dt>Space on disk</dt><dd>The tool itself is small (Python scripts). Two sound-separation models download on first use (sizes not published). Requires ffmpeg (a video-processing tool) and Python 3.10+.</dd></div>
+    <div><dt>Memory while it runs</dt><dd>no data found</dd></div>
+    <div><dt>Runs on</dt><dd>Any machine with Python 3.10+ and ffmpeg - macOS, Windows, or Linux. Runs as a command-line tool through Claude Code or another coding agent. Optional: a vision-capable model (Gemini or Doubao) for reviewing uncertain shots.</dd></div>
+  </dl><a class="src" href="https://github.com/JuneYaooo/rea-video" rel="noopener">Source: rea-video GitHub</a></div>
+    <div class="paste">
+      <p>Paste this into Claude Code. It runs your safety scan first, then a 10-minute test.</p>
+      <pre id="paste-rea-video">/skillspector https://github.com/JuneYaooo/rea-video
+Then: Install https://github.com/JuneYaooo/rea-video, then break down a short video file on your computer. 10 minutes.</pre>
+      <button class="copy" type="button" data-copy="paste-rea-video">Copy the prompt</button>
+    </div>
+  </div>
+</div></section>
+<section class="q" id="should" aria-labelledby="should-h"><header><span class="q-num">4</span><h2 id="should-h">Should I?</h2></header><div class="should">
+  <div class="yes"><h3>Great if you...</h3><ul><li>Content creators who want to understand how a viral video was made - which shots are real and which are AI</li><li>Anyone checking whether a video contains AI-generated content</li><li>Video producers who want a shot-by-shot blueprint for recreating a style</li></ul></div>
+  <div class="no"><h3>Skip it if...</h3><ul><li>You need legally certified AI detection - this is not a forensic or legal tool</li><li>You only work with long-form video (the tool is designed for short clips)</li><li>You want a point-and-click app - this runs through a coding agent like Claude Code</li></ul></div>
+</div>
+<div class="alts"><h3>Instead, you could look at</h3><ul><li><a href="https://hivemoderation.com" rel="noopener"><b>Hive Moderation</b></a><span>A commercial AI-detection service with an API - detects AI-generated images and video but doesn't do shot-by-shot breakdown</span></li><li><a href="https://contentcredentials.org/verify" rel="noopener"><b>C2PA Verify</b></a><span>A free tool that reads content credentials (digital stamps) in images and video - checks provenance but doesn't classify shots</span></li></ul></div></section>
+<section class="q" id="safe" aria-labelledby="safe-h"><header><span class="q-num">5</span><h2 id="safe-h">Is it safe?</h2></header><div class="safety">
+  <div>
+    <span class="stamp pass">PASSED</span>
+    <ul class="checks">
+      <li><div><b>Security advisories: 0</b><span><a href="https://github.com/JuneYaooo/rea-video/security/advisories" rel="noopener">GitHub's advisory list</a>, checked Nov 20</span></div></li>
+      <li><div><b>Searches for CVEs, vulnerabilities, malware and scams</b><span>0 results read, including the national CVE database: nothing found</span></div></li>
+      <li class=""><div><b>Are the stars earned?</b><span>11.3K stars, 19 contributors, 170 commits. findarepo: looks organic</span></div></li>
+    </ul>
+    
+  </div>
+  <div><h3 style="font-size:1.125rem;margin-bottom:var(--s-3)">Watch out for</h3><ul class="watch"><li><b>Accuracy claims are unverified.</b> The project and press say 98-99.6% accuracy, but no independent benchmark has confirmed these numbers. One hands-on test found it got 2 of 4 shots right on a phone clip.</li><li><b>Very early.</b> Version 0.1.0 launched November 11, 2026. Expect rough edges and limited documentation (much of it is in Chinese for now).</li><li><b>Not a legal tool.</b> The project itself says it is not a certified or legally recognized detector. Don't rely on it for legal or compliance decisions.</li><li><b>Re-encoded video drops accuracy.</b> The project's own numbers say accuracy falls from 98%+ to 88.6% on re-encoded uploads (like videos downloaded from social media) without a vision model.</li></ul></div>
+</div></section>
+<section class="q" id="who" aria-labelledby="who-h"><header><span class="q-num">6</span><h2 id="who-h">Who's using it, and for what?</h2></header><p class="lede">rea-video is 22 days old. Real-world testing beyond the developer's own demos is very early.</p><p class="thin">We couldn't find anyone describing real use of it yet. That's normal for a brand-new repo, and it's worth knowing.</p>
+<div class="talk"><h3>Who's talking about it</h3>
+  <ul class="wall"><li class=""><span class="plat">AlphaSignal</span><a href="https://alphasignal.ai/news/rea-video-tears-apart-any-video-shot-by-shot-with-99-6-accuracy" rel="noopener">rea-video Tears Apart Any Video Shot by Shot With 99.6% Accuracy</a><span class="meta">Nov 5, 2026 - 2,950 upvotes</span></li><li class="tone-critical"><span class="plat">Medium / Level Up Coding</span><a href="https://levelup.gitconnected.com/i-tried-the-viral-rea-video-0-1-it-called-my-real-video-ai-edf9905d59f1" rel="noopener">I Tried the Viral rea-video 0.1. It Called My Real Video AI.</a><span class="meta">Nov 2026</span></li><li class=""><span class="plat">Trendshift</span><a href="https://trendshift.io" rel="noopener">Monthly trending #21</a><span class="meta">Nov 2026</span></li><li class=""><span class="plat">findarepo</span><a href="https://findarepo.com" rel="noopener">Listed in digest</a><span class="meta">Nov 20, 2026</span></li><li class=""><span class="plat">Zoomit</span><a href="https://www.zoomit.ir/ai-articles/470548-rea-video-reverse-engineering-tool/" rel="noopener">rea-video reverse engineering tool coverage</a><span class="meta">Nov 2026</span></li></ul>
+  <div class="trending"><span class="chip">trendshift: monthly #21</span><span class="chip">findarepo: listed in digest</span></div>
+</div></section>
+<section class="sources" aria-labelledby="src-h"><h2 id="src-h">Sources</h2><ol><li><a href="https://github.com/JuneYaooo/rea-video" rel="noopener">rea-video GitHub</a>, Nov 20</li><li><a href="https://www.reavideo.ai" rel="noopener">rea-video website</a>, Nov 20</li><li><a href="https://alphasignal.ai/news/rea-video-tears-apart-any-video-shot-by-shot-with-99-6-accuracy" rel="noopener">AlphaSignal coverage</a>, Nov 5</li><li><a href="https://levelup.gitconnected.com/i-tried-the-viral-rea-video-0-1-it-called-my-real-video-ai-edf9905d59f1" rel="noopener">Medium hands-on test</a>, Nov 20</li></ol></section>
+<footer class="site-foot"><span>Repo Radar &middot; Edition 016 &middot; November 20, 2026</span><a href="./">&larr; Back to this week's 10</a></footer>
+</main>
+</body>
+</html>

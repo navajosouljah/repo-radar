@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>rust-anything: A tool that rewrites your app in Rust, one piece at a time, proving each piece still works. | Repo Radar</title>
+<meta name="description" content="Records how your existing app behaves, then has a coding agent rewrite each piece in Rust and check it matches - like turning Prettier from JavaScript to Rust for 19x the speed.">
+<meta property="og:title" content="rust-anything: A tool that rewrites your app in Rust, one piece at a time, proving each piece still works. | Repo Radar">
+<meta property="og:description" content="Records how your existing app behaves, then has a coding agent rewrite each piece in Rust and check it matches - like turning Prettier from JavaScript to Rust for 19x the speed.">
+<meta property="og:image" content="https://repo-radar-weekly.vercel.app/assets/shots/rust-anything.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='6' y='10' width='40' height='40' rx='3' fill='%23f7e38a' transform='rotate(-6 26 30)'/%3E%3Crect x='20' y='16' width='38' height='38' rx='3' fill='%23bfe8c9' transform='rotate(5 39 35)'/%3E%3Cpath d='M18 36c8-2 16-2 26 0' stroke='%232f3350' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;1,400&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Shantell+Sans:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="../../assets/radar.css">
+<script src="../../assets/radar.js" defer></script>
+</head>
+<body>
+<div class="wrap"><header class="topbar">
+  <a class="brand" href="../../index.html">Repo <span>Radar</span></a>
+  <nav aria-label="Site"><a href="../../index.html">This week's 10</a><a href="../../index.html#categories">Categories</a><a href="../../archive.html">Archive</a><a href="../../lookup.html">Look up a repo</a></nav>
+</header><p class="crumb">Edition 016 &middot; Week of November 20, 2026</p></div>
+<main class="wrap">
+<section class="answer" aria-labelledby="name">
+  <div>
+    <div class="kicker"><span class="rank-tag">#8 this week</span><span class="repo-id">erkamyaman/rust-anything</span></div>
+    <h1 id="name">rust-anything</h1>
+    <p class="tagline">A tool that rewrites your app in Rust, one piece at a time, proving each piece still works.</p>
+    <p class="sentence">Records how your existing app behaves, then has a coding agent rewrite each piece in Rust and check it matches - like turning Prettier from JavaScript to Rust for 19x the speed.</p>
+    <div class="chips">
+      <span class="chip fit-dev"><span class="dot" aria-hidden="true"></span>For developers</span>
+      
+      
+    </div>
+    <div class="actions"><a class="btn quiet" href="https://github.com/erkamyaman/rust-anything" rel="noopener">GitHub</a><span class="no-site">No website yet: the GitHub page is its home.</span></div>
+  </div>
+  <figure class="pinned">
+    <img src="../../assets/shots/rust-anything.png" alt="rust-anything 2.0 banner with a metal crab mascot and benchmark results: Prettier rewritten in Rust runs 19x faster with 17,224 runs checked and zero mismatches, json-server memory drops from 74 MB to 3.5 MB." width="1280" height="640" loading="eager">
+    <figcaption>The project's benchmarks: Prettier 19x faster in Rust, json-server memory from 74 MB to 3.5 MB.</figcaption>
+  </figure>
+</section>
+<div class="vitals" aria-label="At a glance">
+  <div class="vital"><span class="v-label">Popularity</span><span class="v-big">6K</span><span class="v-note">GitHub stars, <b>5.9K stars in 4 days since launch</b></span></div>
+  <div class="vital"><span class="v-label">Buzz</span><span class="v-big">3</span><span class="v-note">independent write-ups and threads we found. <a href="#who">See them</a></span></div>
+  <div class="vital"><span class="v-label">Effort to try</span><span class="v-big" style="font-size:1.25rem">Needs a developer</span><div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i></div></div>
+  <div class="vital safe"><span class="v-label">Safety check</span><span class="v-big">Passed</span><span class="v-note">Checked Nov 20: no open security issues</span></div>
+</div>
+<section class="q" id="how" aria-labelledby="how-h"><header><span class="q-num">1</span><h2 id="how-h">How does it work?</h2></header><div class="board"><div class="headline"><div class="note problem"><span class="role">Your problem</span><p class="say">Your app works but it's slow or uses too much memory, and rewriting it all at once is too risky.</p></div></div>
+<div class="flow"><div class="note trigger"><span class="role">When it kicks in</span><p class="say">A developer runs a command that records how the app behaves today - every request and response.</p></div><div class="note input"><span class="role">You give it</span><p class="say">The piece of your app to rewrite (a file, a route, a function) and its recorded behavior.</p></div><div class="note does"><span class="role">It does</span><p class="say">A coding agent rewrites the piece in Rust, then the tool checks it against the recording.</p><ol class="steps-in"><li>Records every input and output of the original code - the 'behavior tape'</li><li>A coding agent (like Claude Code) writes the Rust replacement</li><li>Replays the tape against the new Rust code and flags any mismatch</li><li>If it passes, swaps the Rust version in; if not, the agent fixes and retries</li></ol></div><div class="note result"><span class="role">You get</span><p class="say">A faster, leaner version of your app - proven to behave the same.</p><ul class="outputs"><li><b>A Rust replacement for the piece you chose</b><span>Prettier's formatter rewritten in Rust: 19x faster, 17,224 runs checked with zero mismatches</span></li><li><b>A parity report showing what changed</b><span>json-server ported to Rust: memory dropped from 74 MB to 3.5 MB, all routes match</span></li></ul></div></div>
+</div>
+<p class="legend" aria-hidden="true"><span class="l-problem">the problem</span><span class="l-how">how it works</span><span class="l-result">what you get</span><span class="l-watch">watch out</span></p></section>
+<section class="q" id="changes" aria-labelledby="changes-h"><header><span class="q-num">2</span><h2 id="changes-h">What changes for me?</h2></header><div class="ba">
+  <div class="before"><h3>Without it</h3><ul><li>Rewriting a slow app means months of work and the risk that the new version doesn't do the same thing</li><li>Performance tuning in the original language hits a ceiling on speed and memory</li></ul></div>
+  <div class="after"><h3>With it</h3><ul><li>Pick the slowest piece, record it, let a coding agent rewrite it in Rust, and prove it matches before it ships</li><li>Early benchmarks show 19x speed gains and memory dropping from 74 MB to 3.5 MB on real tools</li></ul></div>
+</div></section>
+<section class="q" id="try" aria-labelledby="try-h"><header><span class="q-num">3</span><h2 id="try-h">How hard is it to try?</h2></header><div class="try">
+  <div class="effort">
+    <h3 style="font-size:1.125rem">Effort</h3>
+    <div class="levels" role="img" aria-label="Effort: Needs a developer"><span class="">5 minutes</span><span class="">About an hour</span><span class="on">Needs a developer</span></div>
+    <ol class="steps"><li>Install with <code>cargo install rust-anything</code> or download a prebuilt binary from <a href="https://github.com/erkamyaman/rust-anything/releases" rel="noopener">GitHub Releases</a></li><li>Run <code>rust-anything setup</code> in a TypeScript, Python, Go, Ruby, Java or C project to configure the agent and recording</li><li>Run <code>rust-anything record</code> on a module, then <code>rust-anything port</code> to have the agent rewrite it in Rust and check parity</li></ol>
+  </div>
+  <div class="try-side">
+    <div class="footprint"><h3>What it takes on your computer</h3><dl>
+    <div><dt>Space on disk</dt><dd>no data found (prebuilt binaries on GitHub Releases; cargo install compiles from source)</dd></div>
+    <div><dt>Memory while it runs</dt><dd>no data found</dd></div>
+    <div><dt>Runs on</dt><dd>macOS, Windows, Linux. Needs the Rust toolchain for source install, or use prebuilt binaries. Works with Claude Code, Codex, Cursor and Gemini as the coding agent. Supports TypeScript, JavaScript, Python, Go, Ruby, Java, C (PHP and C# in preview).</dd></div>
+  </dl><a class="src" href="https://github.com/erkamyaman/rust-anything" rel="noopener">Source: rust-anything GitHub</a></div>
+    <div class="paste">
+      <p>Paste this into Claude Code. It runs your safety scan first, then a 10-minute test.</p>
+      <pre id="paste-rust-anything">/skillspector https://github.com/erkamyaman/rust-anything
+Then: Install with `cargo install rust-anything`, run `rust-anything setup` in a small Node.js project, then `rust-anything record` and `rust-anything port` on one module. 10 minutes.</pre>
+      <button class="copy" type="button" data-copy="paste-rust-anything">Copy the prompt</button>
+    </div>
+  </div>
+</div></section>
+<section class="q" id="should" aria-labelledby="should-h"><header><span class="q-num">4</span><h2 id="should-h">Should I?</h2></header><div class="should">
+  <div class="yes"><h3>Great if you...</h3><ul><li>Teams with slow Node.js or Python services that want Rust performance without a full rewrite</li><li>Developers who want proven parity before swapping any code</li><li>Anyone already using a coding agent who wants it to handle the rewrite</li></ul></div>
+  <div class="no"><h3>Skip it if...</h3><ul><li>You don't write code - this is a developer tool that needs Rust and a coding agent installed</li><li>Your app relies on timestamps or random values - recordings need extra setup for those</li><li>You need PHP or C# support - those bridges are still in preview</li></ul></div>
+</div>
+<div class="alts"><h3>Instead, you could look at</h3><ul><li><a href="https://zeli.app/en/story/49315372" rel="noopener"><b>Manual Rust rewrites</b></a><span>Write Rust by hand and test manually - proven for the Linux kernel but slower and riskier for app code</span></li><li><a href="https://github.com/storytold/craft-anything" rel="noopener"><b>Craft Anything</b></a><span>Rebuilds any app from screenshots and visible behavior - broader scope, but doesn't target Rust performance</span></li></ul></div></section>
+<section class="q" id="safe" aria-labelledby="safe-h"><header><span class="q-num">5</span><h2 id="safe-h">Is it safe?</h2></header><div class="safety">
+  <div>
+    <span class="stamp pass">PASSED</span>
+    <ul class="checks">
+      <li><div><b>Security advisories: 0</b><span><a href="https://github.com/erkamyaman/rust-anything/security/advisories" rel="noopener">GitHub's advisory list</a>, checked Nov 20</span></div></li>
+      <li><div><b>Searches for CVEs, vulnerabilities, malware and scams</b><span>1 results read, including the national CVE database: nothing found</span></div></li>
+      <li class=""><div><b>Are the stars earned?</b><span>6K stars, 15 contributors, 287 commits. findarepo: looks organic (88/100), single-day jump of +1.7K stars flagged but pattern consistent with genuine launch</span></div></li>
+    </ul>
+    
+  </div>
+  <div><h3 style="font-size:1.125rem;margin-bottom:var(--s-3)">Watch out for</h3><ul class="watch"><li><b>4 days old, single contributor.</b> The entire project is by one developer (erkamyaman). Early and unproven at scale.</li><li><b>Author benchmarks only.</b> The 19x Prettier and 3.5 MB json-server numbers are from the maker's own demos, not independent tests.</li><li><b>Recordings only cover what you test.</b> Concurrency bugs, security issues, and edge cases the tape never saw won't be caught.</li><li><b>PHP and C# are partial.</b> Those language bridges are in preview and not yet full parity.</li></ul></div>
+</div></section>
+<section class="q" id="who" aria-labelledby="who-h"><header><span class="q-num">6</span><h2 id="who-h">Who's using it, and for what?</h2></header><p class="lede">rust-anything is 4 days old. No independent user reports have been published yet.</p><p class="thin">We couldn't find anyone describing real use of it yet. That's normal for a brand-new repo, and it's worth knowing.</p>
+<div class="talk"><h3>Who's talking about it</h3>
+  <ul class="wall"><li class=""><span class="plat">explainx.ai</span><a href="https://explainx.ai/blog/rust-anything-incremental-rewrite-recorded-parity-mcp-2026" rel="noopener">rust-anything: Incremental Rewrite with Recorded Parity</a><span class="meta">Nov 18, 2026 - by Yash Thakker</span></li><li class=""><span class="plat">Trendshift</span><a href="https://trendshift.io/repositories/363468" rel="noopener">#1 Rust trending</a><span class="meta">Nov 17, 2026</span></li><li class=""><span class="plat">findarepo</span><a href="https://findarepo.com/repo/erkamyaman/rust-anything/" rel="noopener">Listed in digest</a><span class="meta">Nov 2026 - star credibility 88/100, looks organic</span></li></ul>
+  <div class="trending"><span class="chip">trendshift: #1 Rust trending (Nov 17)</span><span class="chip">findarepo: looks organic (88/100)</span></div>
+</div></section>
+<section class="sources" aria-labelledby="src-h"><h2 id="src-h">Sources</h2><ol><li><a href="https://github.com/erkamyaman/rust-anything" rel="noopener">rust-anything GitHub</a>, Nov 20</li><li><a href="https://explainx.ai/blog/rust-anything-incremental-rewrite-recorded-parity-mcp-2026" rel="noopener">explainx.ai coverage</a>, Nov 18</li><li><a href="https://trendshift.io/repositories/363468" rel="noopener">Trendshift listing</a>, Nov 20</li><li><a href="https://findarepo.com/repo/erkamyaman/rust-anything/" rel="noopener">findarepo listing</a>, Nov 20</li></ol></section>
+<footer class="site-foot"><span>Repo Radar &middot; Edition 016 &middot; November 20, 2026</span><a href="./">&larr; Back to this week's 10</a></footer>
+</main>
+</body>
+</html>
