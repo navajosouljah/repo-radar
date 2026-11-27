@@ -1,0 +1,72 @@
+{
+  "number": "017",
+  "date": "2026-11-27",
+  "theme_short": "Skills, speed and scraping at scale",
+  "theme": "**This week's tools turn Claude Code into a marketing department, a video studio and a performance lab.** Two of the three you-fit picks are skills that make AI agents do work JJ already does, and the developer tools bring raw speed and reach.",
+  "method": "**How this week was picked:** 5 of 6 discovery sources scanned (GitHub Trending, Trendshift (recovered via WebFetch), skills.sh, findarepo, Hacker News). YouTube not scanned (no prescan file). 272 candidates scored, 9 cleared all floors. Only 3 you-fit repos among the 9, so 6 picks this week (3 you + 3 developers, max). The 7th-10th slots are unfilled rather than lowering the you-fit minimum or the floors. xnulinux appears as Also This Week (news). Re-check pulled esengine/DeepSeek-Reasonix (FAIL, 17 advisories) and NVIDIA/OpenShell (FAIL, new advisory). elementalsouls/Claude-BugHunter held (REVIEW, new advisory, cannot settle). No tips to evaluate.",
+  "picks": [
+    {
+      "rank": 1,
+      "slug": "mattpocock-skills",
+      "repo": "mattpocock/skills",
+      "name": "Matt Pocock Skills",
+      "fit": "developers",
+      "slot": "climbing",
+      "stars": 333979,
+      "oneliner": "56 engineering skills for coding agents - plans, reviews, debugging loops and architecture checks."
+    },
+    {
+      "rank": 2,
+      "slug": "hyperframes",
+      "repo": "heygen-com/hyperframes",
+      "name": "HyperFrames",
+      "fit": "you",
+      "slot": "score",
+      "stars": 91199,
+      "thumb": "assets/shots/hyperframes.png",
+      "oneliner": "An AI video editor that turns a web page into a finished video, with a free desktop app."
+    },
+    {
+      "rank": 3,
+      "slug": "fast-anything",
+      "repo": "EL4CTEO/fast-anything",
+      "name": "fast-anything",
+      "fit": "developers",
+      "slot": "new",
+      "stars": 4371,
+      "thumb": "assets/shots/fast-anything-demo.png",
+      "oneliner": "Finds the slowest parts of your app and rewrites just those in a faster language, automatically."
+    },
+    {
+      "rank": 4,
+      "slug": "ffmpeg-skill",
+      "repo": "kajisho5/ffmpeg-skill",
+      "name": "FFmpeg Skill",
+      "fit": "you",
+      "slot": "score",
+      "stars": 11728,
+      "oneliner": "42 video-editing tools for Claude Code - cut, caption, resize and export, all on your own computer."
+    },
+    {
+      "rank": 5,
+      "slug": "marketingskills",
+      "repo": "coreyhaines31/marketingskills",
+      "name": "Marketing Skills",
+      "fit": "you",
+      "slot": "score",
+      "stars": 62952,
+      "oneliner": "49 marketing skills that turn Claude Code into a conversion, SEO (search ranking) and analytics team."
+    },
+    {
+      "rank": 6,
+      "slug": "scrapling",
+      "repo": "D4Vinci/Scrapling",
+      "name": "Scrapling",
+      "fit": "developers",
+      "slot": "score",
+      "stars": 106174,
+      "oneliner": "A web-scraping toolkit that handles protected sites, runs thousands of pages, and talks to AI agents."
+    }
+  ],
+  "also_this_week": "**Also this week:** [xnulinux](https://github.com/AFK-surf/xnulinux) loads the macOS kernel as a module inside arm64 Linux - Safari and Finder running on Ubuntu, no emulator. Experimental and deeply technical, but a first."
+}

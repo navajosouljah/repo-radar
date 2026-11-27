@@ -1,0 +1,205 @@
+{
+  "repo": "coreyhaines31/marketingskills",
+  "name": "Marketing Skills",
+  "tagline": "A free library of 53 marketing playbooks that turns Claude Code into a junior marketer who follows a specialist's checklist.",
+  "sentence": "Ask Claude Code for marketing work in plain English - \"Help me optimize this landing page for conversions\" - and it pulls the matching playbook and works through it like a specialist would.",
+  "fit": "you",
+  "links": {
+    "website": "https://marketing-skills.com",
+    "docs": "https://github.com/coreyhaines31/marketingskills"
+  },
+  "visual": {
+    "src": "assets/shots/marketingskills.png",
+    "width": 1200,
+    "height": 630,
+    "alt": "The project's own preview image: a terminal running \"npx skills add coreyhaines31/marketingskills\" with a checklist of skills (copywriting, cro, seo-audit, ai-seo, emails, cold-email, ads, analytics, pricing, launch, onboarding, customer-research, competitors, lead-magnets, referrals, social) and the line \"53 skills installed\".",
+    "caption": "What you see after one install command: 53 playbooks added at once. The project publishes no screenshots of the output itself."
+  },
+  "board": [
+    {
+      "role": "problem",
+      "say": "You need a landing page reviewed, homepage copy written or a welcome email series drafted, and a plain AI chat gives generic advice that skips the steps a specialist would follow."
+    },
+    {
+      "role": "trigger",
+      "say": "You ask Claude Code for marketing help in plain English, or type a playbook's name directly.",
+      "eg": "\"Help me optimize this landing page for conversions\" or /seo-audit"
+    },
+    {
+      "role": "input",
+      "say": "A short brief about your product and customers (written once, reused by every playbook), plus the page, offer or campaign you want help with.",
+      "eg": "The SEO audit playbook first asks: \"What type of site? (SaaS, e-commerce, blog, etc.)\" and \"What's the primary business goal for SEO?\""
+    },
+    {
+      "role": "does",
+      "say": "Claude picks the matching playbook and follows its checklist instead of improvising.",
+      "steps": [
+        "Reads your product brief first, so every answer fits your audience and positioning",
+        "Loads the playbook for the job: conversion review, copywriting, search audit, email series and 49 more",
+        "Asks the specialist's questions (which pages matter most, who your competitors are, what your current traffic looks like)",
+        "Writes the deliverable in the playbook's fixed format, linking to related playbooks where useful"
+      ]
+    },
+    {
+      "role": "result",
+      "say": "A finished marketing deliverable in a consistent, checkable format.",
+      "outputs": [
+        {
+          "what": "A prioritized search-visibility audit (SEO: getting found on Google)",
+          "eg": "Executive summary with the top 3-5 issues and quick wins, then each issue with its impact (High/Medium/Low), evidence and a specific fix"
+        },
+        {
+          "what": "Page copy and conversion fixes (CRO: getting more visitors to sign up or buy)",
+          "eg": "\"Write homepage copy for my SaaS\" uses the copywriting playbook; \"Help me optimize this landing page for conversions\" uses the cro playbook"
+        },
+        {
+          "what": "Ready-to-edit campaigns",
+          "eg": "\"Create a 5-email welcome sequence\" uses the emails playbook"
+        }
+      ]
+    }
+  ],
+  "before": [
+    "A plain AI chat gives generic marketing tips and forgets your product between conversations",
+    "A proper landing-page review or search audit means hiring a specialist or learning their checklist yourself",
+    "Every request starts from zero: you re-explain your audience, offer and competitors each time"
+  ],
+  "after": [
+    "One install adds 53 playbooks covering copy, conversion, search, ads, email, pricing, launches and sales",
+    "A single product brief is written once and every playbook reads it first, so the work stays on-message",
+    "Audits come back in a fixed format - issue, impact, evidence, fix, priority - that you can hand to a team"
+  ],
+  "uses_note": "6.9M total installs on skills.sh say people are using it, but no data found on a named person or team publishing what it did for them. The reviews below describe the library from its docs; their authors say they did not test the output themselves.",
+  "uses": [],
+  "pulse": {
+    "gain": "+1.4K stars this week, +6.3K this month, 63K total",
+    "history": [
+      ["2026-11-27", 62952]
+    ]
+  },
+  "coverage": [
+    {
+      "plat": "skills.sh",
+      "title": "6.9M total installs; copywriting (269.6K) and seo-audit (268.3K) are the most installed",
+      "url": "https://skills.sh/coreyhaines31/marketingskills",
+      "meta": "Nov 27, 2026"
+    },
+    {
+      "plat": "Orshot blog",
+      "title": "9 Best Marketing Skills for Claude and Claude Code",
+      "url": "https://orshot.com/blog/claude-marketing-skills",
+      "meta": "Nov 18, 2026 - Rishi Mohan; recommends starting with the product brief, then copywriting and cro"
+    },
+    {
+      "plat": "Swapnil Biswas blog",
+      "title": "Claude Marketing Skills: 14 Vetted Picks by Marketing Job",
+      "url": "https://swapbiswas.com/blog/claude-marketing-skills/",
+      "meta": "Sep 26, 2026 - pick 1 of 14; vetted from docs, not installs; warns about the 2.0 renames"
+    },
+    {
+      "plat": "Soy Marketing Ultra",
+      "title": "Marketing Skills by Corey Haines: package review",
+      "url": "https://soymarketingultra.com/en/marketing-skills-ai-agents/",
+      "meta": "Sep 19, 2026 - Daniel Espinosa Ramos; 73/100; \"installing the package\" does not mean \"you know how to do marketing\"",
+      "tone": "critical"
+    }
+  ],
+  "trending": [
+    "GitHub Trending: weekly and monthly lists",
+    "skills.sh: on the hot list"
+  ],
+  "try": {
+    "effort": "minutes",
+    "steps": [
+      "In Claude Code, type `/plugin marketplace add coreyhaines31/marketingskills`, then `/plugin install marketing-skills` (other install routes are in the [project's guide](https://github.com/coreyhaines31/marketingskills#installation))",
+      "Ask Claude to write your product brief first: \"Use the product-marketing skill to create my product marketing context\" and answer its questions about your product and customers",
+      "Start small with one real page (a [reviewer's advice](https://soymarketingultra.com/en/marketing-skills-ai-agents/)): \"Help me optimize this landing page for conversions\" plus your page's address"
+    ],
+    "paste": "/skillspector https://github.com/coreyhaines31/marketingskills\nThen: /plugin marketplace add coreyhaines31/marketingskills, then /plugin install marketing-skills. Run the product-marketing skill to write a short brief for one of my businesses, then run /cro on that business's main landing page and show me the report. 10 minutes max."
+  },
+  "footprint": {
+    "disk": "Text files only (53 playbook folders of written instructions). No app, no model download.",
+    "memory": "Nothing beyond what Claude Code already uses.",
+    "runs_on": "Anything that runs Claude Code (Mac, Windows, Linux). Also works in Codex, Cursor, Windsurf, Claude on the web (uploaded as a zip from the Releases page) and Perplexity Computer. Some optional partner tools need their own accounts.",
+    "source": {
+      "title": "marketingskills README",
+      "url": "https://github.com/coreyhaines31/marketingskills"
+    }
+  },
+  "verdict": {
+    "best_for": [
+      "Founders and small marketing teams who want specialist-style checklists for copy, landing pages, search and email without hiring for each",
+      "Anyone already using Claude Code who wants marketing requests to come back in a consistent, reviewable format",
+      "Running quick first-pass audits of a site before deciding where to spend agency or freelancer money"
+    ],
+    "skip_if": [
+      "You want proven results: no data found on published before-and-after numbers from real users",
+      "You need work in a language other than English - the playbooks are written in English only",
+      "You expect it to replace marketing judgment - reviewers stress you still decide what fits your business"
+    ],
+    "alternatives": [
+      {
+        "name": "Jasper",
+        "url": "https://www.jasper.ai",
+        "line": "A paid AI marketing writer with brand voice and team features, used in a browser rather than through Claude Code"
+      },
+      {
+        "name": "Copy.ai",
+        "url": "https://www.copy.ai",
+        "line": "A paid AI platform for marketing and sales copy and workflows, no install needed"
+      },
+      {
+        "name": "Conversion Factory",
+        "url": "https://www.conversionfactory.co",
+        "line": "The author's own agency, which does the same kind of work done-for-you (a paid service)"
+      }
+    ]
+  },
+  "watch": [
+    "**Partner tools are built in.** The library is funded by disclosed \"Verified Partners\" (Converly, Ploy, AIsa, Omnia, Livestorm), and the author runs a conversion agency. The README says partners never influence the core advice, but notice when a playbook recommends a tool.",
+    "**Real results are unpublished.** It has 6.9M installs, but the reviews we found were written from the docs, and an open issue on the project asks for side-by-side tests with and without the skills. Judge it on your own first run.",
+    "**Install path trips people up.** The README warns that installing from inside an agent session can put files where Claude Code doesn't look; use the plugin commands, or add `-a claude-code` to the npx command.",
+    "**Version 2.0 renamed skills.** 19 skills were renamed and two conversion skills merged into one; if you installed an older copy, delete the old folders and reinstall."
+  ],
+  "sources": [
+    {
+      "title": "coreyhaines31/marketingskills on GitHub (README, install, partners, license)",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "date": "2026-11-27"
+    },
+    {
+      "title": "seo-audit skill (audit report structure and first questions)",
+      "url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/seo-audit/SKILL.md",
+      "date": "2026-11-27"
+    },
+    {
+      "title": "marketing-skills.com",
+      "url": "https://marketing-skills.com",
+      "date": "2026-11-27"
+    },
+    {
+      "title": "skills.sh: coreyhaines31/marketingskills (6.9M total installs)",
+      "url": "https://skills.sh/coreyhaines31/marketingskills",
+      "date": "2026-11-27"
+    },
+    {
+      "title": "Orshot: 9 Best Marketing Skills for Claude and Claude Code",
+      "url": "https://orshot.com/blog/claude-marketing-skills",
+      "date": "2026-11-18"
+    },
+    {
+      "title": "Swapnil Biswas: Claude Marketing Skills, 14 Vetted Picks by Marketing Job",
+      "url": "https://swapbiswas.com/blog/claude-marketing-skills/",
+      "date": "2026-09-26"
+    },
+    {
+      "title": "Soy Marketing Ultra: Marketing Skills by Corey Haines, package review",
+      "url": "https://soymarketingultra.com/en/marketing-skills-ai-agents/",
+      "date": "2026-09-19"
+    },
+    {
+      "title": "Issue #1064: Skill authoring audit (asks for baseline-without-skill results)",
+      "url": "https://github.com/coreyhaines31/marketingskills/issues/1064"
+    }
+  ]
+}

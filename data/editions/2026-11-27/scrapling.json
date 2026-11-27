@@ -1,0 +1,178 @@
+{
+  "repo": "D4Vinci/Scrapling",
+  "name": "Scrapling",
+  "tagline": "A copy-paste robot for websites: it pulls names, prices and tables off web pages and saves them as a spreadsheet-ready file.",
+  "sentence": "Collects data from websites for you, for example every quote and author from a 10-page site, saved to one file in seconds.",
+  "fit": "developers",
+  "links": {
+    "website": "https://scrapling.readthedocs.io/en/latest/",
+    "docs": "https://scrapling.readthedocs.io/en/latest/"
+  },
+  "board": [
+    {
+      "role": "problem",
+      "say": "You need information that lives on dozens of web pages, and copying it by hand takes hours."
+    },
+    {
+      "role": "trigger",
+      "say": "A developer runs a short Python script (Python is a popular programming language), or types one command in the terminal: `scrapling extract`."
+    },
+    {
+      "role": "input",
+      "say": "A web address and a description of which parts of the page to keep.",
+      "eg": "The practice site quotes.toscrape.com, keeping each quote's text and author"
+    },
+    {
+      "role": "does",
+      "say": "It visits the pages like a person would and picks out the pieces you asked for.",
+      "steps": [
+        "Fetches the page, either as a quick download or in a hidden copy of a real browser for pages that need one",
+        "Finds the parts you asked for, and can re-find them after the site changes its layout",
+        "Follows the next-page links and visits many pages at once",
+        "Saves everything to a file"
+      ]
+    },
+    {
+      "role": "result",
+      "say": "A clean file of the data, ready to open or hand to an AI assistant.",
+      "outputs": [
+        {
+          "what": "A data file",
+          "eg": "quotes.json with the quotes and authors from every page; an independent test collected 100 quotes from 10 pages with no failures"
+        },
+        {
+          "what": "A readable text copy of a page",
+          "eg": "One command turned a page into a 3,066-byte plain-text summary in that same test"
+        }
+      ]
+    }
+  ],
+  "before": [
+    "Copying a price list or a directory off a website means hours of clicking and pasting",
+    "Home-made scripts break whenever the website moves things around, and some sites block them outright"
+  ],
+  "after": [
+    "One script collects every page and saves the results to a file you can open in a spreadsheet",
+    "It can re-find the right parts of a page after a redesign, so the script keeps working longer"
+  ],
+  "uses_note": "Scrapling is two years old and widely starred, but we found no named person or team describing a specific project they used it for. The write-ups below are tests and tutorials.",
+  "uses": [],
+  "pulse": {
+    "gain": "+16.6K stars this month, 106.2K total",
+    "history": [
+      ["2026-08-07", 72996],
+      ["2026-10-02", 85119],
+      ["2026-10-09", 86464],
+      ["2026-10-16", 88027],
+      ["2026-10-23", 89287],
+      ["2026-11-06", 98575],
+      ["2026-11-20", 104562],
+      ["2026-11-27", 106174]
+    ]
+  },
+  "coverage": [
+    {
+      "plat": "andrew.ooo",
+      "title": "Scrapling review: hands-on test of the Python scraping framework",
+      "url": "https://andrew.ooo/posts/scrapling-review-python-web-scraping-framework-mcp/",
+      "meta": "Nov 3, 2026 - six-step test, all passed in 44.6 seconds; did not test the anti-blocking features; written by an AI-run publication"
+    },
+    {
+      "plat": "HackMD",
+      "title": "Web Scraping with Scrapling: A Python Tutorial (2026)",
+      "url": "https://hackmd.io/@triposat/B1xEFC3a-g",
+      "meta": "Apr 2026 (checked against v0.4.7) - tutorial; heavily promotes a paid proxy service",
+      "tone": "critical"
+    },
+    {
+      "plat": "Hacker News",
+      "title": "Scrapling: Fast, Adaptive Web Scraping for Python",
+      "url": "https://news.ycombinator.com/item?id=41832425",
+      "meta": "4 points - Oct 13, 2024"
+    }
+  ],
+  "trending": [
+    "GitHub Trending: monthly",
+    "Trendshift: monthly trending"
+  ],
+  "try": {
+    "effort": "developer",
+    "steps": [
+      "Install it with Python 3.10 or newer: `pip install \"scrapling[fetchers]\"`, then run `scrapling install` to download the browsers it uses ([install guide](https://scrapling.readthedocs.io/en/latest/))",
+      "Run the docs' first example against the [practice site quotes.toscrape.com](https://quotes.toscrape.com/) and check that quotes print out",
+      "Try the one-command version: `scrapling extract` saves a page as a text file without any code"
+    ],
+    "paste": "/skillspector https://github.com/D4Vinci/Scrapling\nThen: pip install \"scrapling[fetchers]\" && scrapling install. Run the README's Fetcher.get example against https://quotes.toscrape.com/ and print the quotes. 10 minutes."
+  },
+  "footprint": {
+    "disk": "About 190 KB for the library itself (PyPI), plus the browsers that `scrapling install` downloads (size not published: no data found).",
+    "memory": "About 700 to 900 MB per hidden browser session on Linux, by one tutorial author's estimate. Plain page downloads need far less (no published figure).",
+    "runs_on": "Mac, Windows and Linux with Python 3.10 or newer. A ready-made container image with the browsers included is also published.",
+    "source": {
+      "title": "Scrapling on PyPI",
+      "url": "https://pypi.org/project/scrapling/"
+    }
+  },
+  "verdict": {
+    "best_for": [
+      "Developers who need data from many web pages and want one library instead of three",
+      "Teams feeding web pages to AI assistants: it can turn a page into clean text, and it ships a connector so Claude Code can call it",
+      "Anyone whose scrapers keep breaking when a site changes its layout"
+    ],
+    "skip_if": [
+      "You don't write code: this is a Python library, and its one-command mode still runs in a terminal",
+      "You need data from a site whose terms forbid scraping: the project itself says users must respect them",
+      "You want a point-and-click tool: browser extensions and paid scraping services are easier"
+    ],
+    "alternatives": [
+      {
+        "name": "Scrapy",
+        "url": "https://scrapy.org/",
+        "line": "The long-standing Python crawling framework; Scrapling borrows its style of spider"
+      },
+      {
+        "name": "Beautiful Soup",
+        "url": "https://www.crummy.com/software/BeautifulSoup/",
+        "line": "The classic, simpler page reader for Python; much slower in Scrapling's own benchmark"
+      }
+    ]
+  },
+  "watch": [
+    "**Built to get past blockers.** Scrapling advertises getting around anti-bot checks like Cloudflare's. That shifts the legal and ethical burden to you: the project says it is for educational and research use and asks users to respect each site's rules.",
+    "**Speed claims are the maker's own.** The headline benchmark (about 2 ms versus 1.5 seconds for Beautiful Soup) comes from the project's own tests. The one independent hands-on test we found did not check speed or the anti-blocking features.",
+    "**Sponsor-heavy README.** Much of the project page advertises paid proxy and CAPTCHA services. None are required to use it.",
+    "**One main maintainer, and breaking changes.** Version 0.5 changed how things work, so pin a version and read the upgrade guide before updating."
+  ],
+  "sources": [
+    {
+      "title": "Scrapling on GitHub",
+      "url": "https://github.com/D4Vinci/Scrapling",
+      "date": "2026-11-27"
+    },
+    {
+      "title": "Scrapling documentation",
+      "url": "https://scrapling.readthedocs.io/en/latest/",
+      "date": "2026-11-27"
+    },
+    {
+      "title": "Scrapling on PyPI (v0.5.1, Nov 4, 2026)",
+      "url": "https://pypi.org/project/scrapling/",
+      "date": "2026-11-04"
+    },
+    {
+      "title": "andrew.ooo hands-on review",
+      "url": "https://andrew.ooo/posts/scrapling-review-python-web-scraping-framework-mcp/",
+      "date": "2026-11-03"
+    },
+    {
+      "title": "HackMD tutorial",
+      "url": "https://hackmd.io/@triposat/B1xEFC3a-g",
+      "date": "2026-04"
+    },
+    {
+      "title": "Hacker News launch thread",
+      "url": "https://news.ycombinator.com/item?id=41832425",
+      "date": "2024-10-13"
+    }
+  ]
+}

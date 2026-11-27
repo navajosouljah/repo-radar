@@ -1,0 +1,173 @@
+{
+  "repo": "mattpocock/skills",
+  "name": "Matt Pocock's Skills",
+  "tagline": "A pack of 27 coding-assistant skills that make your AI code like a disciplined engineer.",
+  "sentence": "Install the skill pack, and your coding assistant (Claude Code, Codex, Cursor, Gemini) starts grilling you on design decisions, writing tests before code, and reviewing its own pull requests - like pairing with a senior engineer who never gets tired.",
+  "fit": "developers",
+  "links": {
+    "website": "https://aihero.dev/skills",
+    "docs": "https://github.com/mattpocock/skills"
+  },
+  "board": [
+    {
+      "role": "problem",
+      "say": "Your coding assistant writes code that works in isolation but doesn't fit the codebase - wrong patterns, missing tests, vague plans that drift."
+    },
+    {
+      "role": "trigger",
+      "say": "You type /grill-me, /tdd, /improve-codebase-architecture, or one of 24 other commands in your coding assistant.",
+      "eg": "/grill-me"
+    },
+    {
+      "role": "input",
+      "say": "A plan, a bug, a feature idea, or a codebase you want reviewed.",
+      "eg": "A plan to add user authentication to a web app"
+    },
+    {
+      "role": "does",
+      "say": "The skill takes over your assistant's approach for that task.",
+      "steps": [
+        "Interviews you about the plan until every design branch is resolved (/grill-me)",
+        "Writes a failing test first, then makes it pass, then cleans up - one feature slice at a time (/tdd)",
+        "Scans the codebase for modules that concentrate complexity and presents an architecture report (/improve-codebase-architecture)"
+      ]
+    },
+    {
+      "role": "result",
+      "say": "Code that follows engineering discipline - tested, reviewed, and fitted to your project's patterns.",
+      "outputs": [
+        {
+          "what": "A resolved design before coding starts",
+          "eg": "The /grill-me session turns 'add user authentication to a web app' into 'There's a problem with the materialization cascade' - a one-line summary using your project's own glossary"
+        },
+        {
+          "what": "Tests written before the code",
+          "eg": "/tdd writes a failing test for each feature slice, implements just enough to pass, then refactors"
+        },
+        {
+          "what": "An architecture review as a shareable report",
+          "eg": "/improve-codebase-architecture finds modules where complexity is deepening and presents them as an HTML report"
+        }
+      ]
+    }
+  ],
+  "before": [
+    "Your coding assistant writes code that compiles but doesn't match the team's patterns, and you spend time fixing it",
+    "Plans go straight to code - no one asks 'have you thought about...' before the first line is written",
+    "Tests get written after the code (or not at all), so bugs slip through"
+  ],
+  "after": [
+    "The assistant grills you on the plan first, then writes tests before code, then reviews its own work - the same loop a disciplined team runs",
+    "A shared glossary keeps the assistant using your project's language, not generic terms",
+    "Architecture reviews catch complexity before it spreads, presented as reports you can share with the team"
+  ],
+  "uses_note": "34.7M total installs across 56 skills on skills.sh. The grill-me skill alone has 1.6M installs. Published case studies of specific outcomes are thin - most adopters are individual developers.",
+  "uses": [
+    {
+      "who": "Pragmatic Engineer (Gergely Orosz)",
+      "what": "Interviewed Matt Pocock about how developers use the skills in real coding workflows",
+      "result": "Pocock described using 'leading words' like 'tracer bullets' to get better code from agents, and moving coding sessions to cloud agents that keep running when the laptop closes",
+      "stat": "60K newsletter subscribers",
+      "source": {
+        "title": "AI Skills with Matt Pocock",
+        "url": "https://newsletter.pragmaticengineer.com/p/ai-skills-with-matt-pocock",
+        "date": "2026-09-17"
+      }
+    }
+  ],
+  "pulse": {
+    "gain": "+27K stars this month, 334K total",
+    "history": [
+      ["2026-11-27", 333979]
+    ]
+  },
+  "coverage": [
+    {
+      "plat": "Pragmatic Engineer",
+      "title": "AI Skills with Matt Pocock",
+      "url": "https://newsletter.pragmaticengineer.com/p/ai-skills-with-matt-pocock",
+      "meta": "Sep 17, 2026"
+    },
+    {
+      "plat": "AI Engineer World's Fair",
+      "title": "Building Great Agent Skills: The Missing Manual",
+      "url": "https://ai.engineer/talks/building-great-agent-skills",
+      "meta": "Talk by Matt Pocock, 20 minutes"
+    },
+    {
+      "plat": "DEV Community",
+      "title": "mattpocock/skills Review: A Real Engineer's Claude",
+      "url": "https://dev.to/yimtheppariyapol/mattpocockskills-review-a-real-engineers-claude-160k-stars-4d3f",
+      "meta": "Jul 16, 2026 - qualitative review comparing three skill collections"
+    },
+    {
+      "plat": "YouTube",
+      "title": "mattpocock/skills: A complete AI Coding workflow, end-to-end",
+      "url": "https://youtube.com/@mattpocockuk",
+      "meta": "Jul 16, 2026 - 826K views"
+    },
+    {
+      "plat": "Digg",
+      "title": "Matt Pocock's six-month-old skills repo reportedly has more stars than React's",
+      "url": "https://digg.com/ai/abhyj57e",
+      "meta": "2026"
+    }
+  ],
+  "trending": [
+    "Trendshift: monthly trending",
+    "skills.sh: 34.7M total installs"
+  ],
+  "try": {
+    "effort": "minutes",
+    "steps": [
+      "In Claude Code, run `claude plugins install mattpocock-skills` to install the full set as a managed plugin (auto-updates), or run `npx skills@latest add mattpocock/skills` to pick individual skills",
+      "Run `/setup-matt-pocock-skills` once in your project to configure issue tracking and documentation paths",
+      "Try `/grill-me` with a plan you're working on - the assistant will interview you until the design is resolved"
+    ],
+    "paste": "/skillspector https://github.com/mattpocock/skills\nclaude plugins install mattpocock-skills\n/setup-matt-pocock-skills\n/grill-me I want to add a new feature"
+  },
+  "footprint": {
+    "disk": "Text-only skill files - under 1 MB total",
+    "memory": "No standalone process - runs inside your coding assistant's context",
+    "runs_on": "Any machine that runs Claude Code, Codex, Cursor, or Gemini CLI (a command-line interface for running coding assistants). Mac, Windows, Linux.",
+    "source": {
+      "title": "mattpocock/skills README - Install",
+      "url": "https://github.com/mattpocock/skills"
+    }
+  },
+  "verdict": {
+    "best_for": [
+      "Developers who want their coding assistant to follow engineering discipline - test-first, design-first, reviewed",
+      "Teams that want a shared standard for how AI assistants work in their codebase"
+    ],
+    "skip_if": [
+      "You don't write code - these skills are for developers, not end users",
+      "You prefer to give your assistant free rein and clean up afterward"
+    ],
+    "alternatives": [
+      {
+        "name": "obra/superpowers",
+        "repo": "obra/superpowers",
+        "line": "A broader pack with more non-coding skills - productivity, writing, research"
+      },
+      {
+        "name": "anthropics/skills",
+        "repo": "anthropics/skills",
+        "line": "The official Anthropic skill collection - more conservative, vendor-maintained"
+      }
+    ]
+  },
+  "watch": [
+    "**Developer-only content.** Every skill assumes you write code. The /tdd, /code-review, and /codebase-design skills make no sense outside a codebase.",
+    "**Setup required per project.** Run /setup-matt-pocock-skills in each project to configure issue tracking and docs paths. Without it, some skills fail silently.",
+    "**TypeScript roots.** Matt Pocock is a TypeScript educator. Some skills and examples lean toward TypeScript patterns, though most work with any language."
+  ],
+  "sources": [
+    {"title": "GitHub: mattpocock/skills", "url": "https://github.com/mattpocock/skills", "date": "2026-11-27"},
+    {"title": "aihero.dev/skills", "url": "https://aihero.dev/skills", "date": "2026-11-27"},
+    {"title": "skills.sh: mattpocock/skills", "url": "https://skills.sh/mattpocock/skills", "date": "2026-11-27"},
+    {"title": "Pragmatic Engineer: AI Skills with Matt Pocock", "url": "https://newsletter.pragmaticengineer.com/p/ai-skills-with-matt-pocock", "date": "2026-09-17"},
+    {"title": "AI Engineer World's Fair talk", "url": "https://ai.engineer/talks/building-great-agent-skills"},
+    {"title": "DEV Community review", "url": "https://dev.to/yimtheppariyapol/mattpocockskills-review-a-real-engineers-claude-160k-stars-4d3f", "date": "2026-07-16"}
+  ]
+}

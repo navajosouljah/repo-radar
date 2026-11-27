@@ -1,0 +1,192 @@
+{
+  "repo": "kajisho5/ffmpeg-skill",
+  "name": "ffmpeg-skill",
+  "tagline": "A video-editing assistant for Claude Code - cut, caption and reformat clips by asking, all on your computer.",
+  "sentence": "Turns your coding assistant into a local video editor with 42 tools - ask it to trim an interview to 60 seconds for Instagram Reels and it cuts, reframes to vertical, adds captions, checks the result, and delivers a ready-to-post file.",
+  "fit": "you",
+  "replaces": "Hiring an editor or learning video software for simple cuts, captions and reformats",
+  "links": {
+    "website": "https://kajisho5.github.io/ffmpeg-skill/",
+    "demo": "https://kajisho5.github.io/ffmpeg-skill/#showcase",
+    "docs": "https://github.com/kajisho5/ffmpeg-skill/blob/main/docs/contract.md"
+  },
+  "visual": {
+    "src": "assets/shots/ffmpeg-skill.png",
+    "width": 1440,
+    "height": 900,
+    "alt": "The ffmpeg-skill review page showing a 7-second Reels edit: a timeline with two clips (S1 and S2), two caption tracks (T1 and T2), audio waveform, work steps (cut, join, fit, captions, loudness, export, check - all marked PASS), a phone-frame preview with safe-area overlay, and an instruction panel for requesting changes.",
+    "caption": "The local review page: timeline, verification steps and phone-frame preview."
+  },
+  "board": [
+    {
+      "role": "problem",
+      "say": "You have raw footage and need a polished clip for social media, but you don't know video-editing software."
+    },
+    {
+      "role": "trigger",
+      "say": "You ask Claude Code something like 'cut 0:45 to 1:20 from this interview and make it 60 seconds for Reels'.",
+      "eg": "\"Keep 0:45-1:20 and 5:00-5:35 from talk.mp4, make it exactly 60 seconds for Reels.\""
+    },
+    {
+      "role": "input",
+      "say": "A video file on your computer and a plain-English request.",
+      "eg": "talk.mp4 (a conference recording)"
+    },
+    {
+      "role": "does",
+      "say": "Claude reads the video's properties, runs the edit, then checks its own output before reporting.",
+      "steps": [
+        "Probes the file (duration, resolution, codec) so it knows what it's working with",
+        "Runs the edit using FFmpeg (a free video engine that works on Mac, Windows and Linux) locally - nothing is uploaded",
+        "Checks the result against the request (is it really 60 s? Is it 1080x1920? Is the audio loud enough?) and builds a contact sheet so you can spot-check"
+      ]
+    },
+    {
+      "role": "result",
+      "say": "A finished clip, a local review page, and a machine-readable report.",
+      "outputs": [
+        {
+          "what": "A ready-to-post video file",
+          "eg": "short.mp4: 59.98 s, 1080x1920, 30 fps, loudness -14.0 LUFS, marked VERIFIED"
+        },
+        {
+          "what": "A visual review page you open in your browser",
+          "eg": "Shows the timeline, a phone-frame preview with safe-area overlay, and each step's pass/fail status"
+        },
+        {
+          "what": "Animated captions from speech",
+          "eg": "Pop-style karaoke captions generated from the audio (optional, needs a free speech engine installed)"
+        }
+      ]
+    }
+  ],
+  "before": [
+    "Editing a video means learning Premiere, Final Cut or DaVinci - software built for professionals, not quick social posts",
+    "Reformatting a widescreen recording for vertical platforms like Reels or TikTok means manually cropping, resizing and re-exporting",
+    "You can't tell if the final file actually meets the platform's requirements (length, size, loudness) until you upload and find out"
+  ],
+  "after": [
+    "You describe the edit in plain English and Claude does the cutting, reformatting and exporting - no timeline to learn",
+    "The tool verifies the output against measurable targets (duration, resolution, loudness) and flags anything that doesn't match before you post",
+    "Everything runs on your computer - no cloud upload, no API key, no subscription"
+  ],
+  "uses_note": "ffmpeg-skill is 85 days old. It has 3.4K installs on skills.sh and 11.7K GitHub stars, but independent user reports are still early.",
+  "uses": [],
+  "pulse": {
+    "gain": "+3.2K stars this week, +8.4K in the last 30 days",
+    "history": [
+      ["2026-10-22", 2000],
+      ["2026-11-20", 8499],
+      ["2026-11-27", 11728]
+    ],
+    "history_note": "History from findarepo daily observations and our weekly snapshot"
+  },
+  "coverage": [
+    {
+      "plat": "GitHub Trending",
+      "title": "Weekly and monthly trending",
+      "url": "https://github.com/trending",
+      "meta": "Nov 2026"
+    },
+    {
+      "plat": "findarepo",
+      "title": "kajisho5/ffmpeg-skill listing",
+      "url": "https://findarepo.com/repo/kajisho5/ffmpeg-skill/",
+      "meta": "Star credibility 100/100 'looks organic' - Nov 25"
+    },
+    {
+      "plat": "explainx.ai",
+      "title": "ffmpeg-skill: Local Video MCP for Coding Agents",
+      "url": "https://explainx.ai/blog/ffmpeg-skill-local-video-mcp-coding-agents-github-trending-2026",
+      "meta": "Nov 16, 2026 - walkthrough post"
+    },
+    {
+      "plat": "skills.sh",
+      "title": "ffmpeg-skill listing",
+      "url": "https://skills.sh/kajisho5/ffmpeg-skill",
+      "meta": "3.4K total installs - Nov 2026"
+    }
+  ],
+  "trending": [
+    "github-trending: weekly and monthly",
+    "findarepo: star growth looks organic (100/100)"
+  ],
+  "star_check": "findarepo: 100/100, looks organic",
+  "try": {
+    "effort": "minutes",
+    "steps": [
+      "Install FFmpeg if you don't have it: `brew install ffmpeg-full` on Mac, or [download it](https://www.ffmpeg.org/download.html) on Windows/Linux",
+      "Install the skill: run `npx ffmpeg-skill setup` in your terminal - it sets up the skill for Claude Code (and Cursor or Codex if detected)",
+      "Ask Claude Code to edit a video: 'Trim the first 30 seconds from my-video.mp4 and add captions' - it does the rest"
+    ],
+    "paste": "/skillspector https://github.com/kajisho5/ffmpeg-skill\nThen: npx ffmpeg-skill setup\nThen: ask Claude Code to trim and caption a sample video. 10 minutes."
+  },
+  "footprint": {
+    "disk": "The skill itself is a lightweight set of Python scripts (no data found on exact package size; npm blocked). FFmpeg is about 80-150 MB depending on your OS and build.",
+    "memory": "Depends on the video being processed. FFmpeg typically uses a few hundred MB for a 1080p edit. Speech-to-text for captions (optional) needs more.",
+    "runs_on": "Mac, Windows, Linux. Requires FFmpeg 6.1+ and Python 3.10+. Apple Silicon gets optional hardware acceleration. No graphics card needed for basic edits.",
+    "source": {
+      "title": "ffmpeg-skill GitHub README",
+      "url": "https://github.com/kajisho5/ffmpeg-skill"
+    }
+  },
+  "verdict": {
+    "best_for": [
+      "Non-coders who need quick social-media clips (Reels, TikTok, Shorts) from raw footage without learning video software",
+      "Anyone who wants to add captions, trim silence, or reformat videos by just asking Claude Code",
+      "Teams that handle sensitive footage and need edits to stay on their own machine"
+    ],
+    "skip_if": [
+      "You need advanced motion graphics, color grading or multi-track compositing - this handles cuts, captions and reformats, not full post-production",
+      "You don't use Claude Code, Cursor or another coding assistant that reads skill files",
+      "You already have a video editor you're comfortable with - this skill solves the 'I don't know Premiere' problem"
+    ],
+    "alternatives": [
+      {
+        "name": "HyperFrames",
+        "repo": "heygen-com/hyperframes",
+        "url": "https://github.com/heygen-com/hyperframes",
+        "line": "AI video editor by HeyGen with a free desktop Studio app - generates new footage as well as editing existing clips"
+      },
+      {
+        "name": "OpenCut",
+        "repo": "OpenCut-app/OpenCut",
+        "url": "https://github.com/OpenCut-app/OpenCut",
+        "line": "Open-source video editor with a visual timeline - more hands-on than a skill, but familiar if you've used iMovie"
+      }
+    ]
+  },
+  "watch": [
+    "**85 days old.** The tool is actively developed (1,014 commits) but still new. Expect rough edges, especially with unusual file formats.",
+    "**Verification has limits.** It checks measurable properties (duration, resolution, loudness) but cannot judge whether the edit looks right. Always review the contact sheet or the review page before posting.",
+    "**Speech captions need an extra install.** Adding captions from speech requires installing faster-whisper or another speech engine separately. The audio stays local - nothing is uploaded.",
+    "**Long videos can time out.** A one-hour 1080p re-encode can exceed the default 30-minute timeout on a 4-core machine. You may need to raise the timeout for large files."
+  ],
+  "sources": [
+    {
+      "title": "ffmpeg-skill GitHub",
+      "url": "https://github.com/kajisho5/ffmpeg-skill",
+      "date": "2026-11-27"
+    },
+    {
+      "title": "ffmpeg-skill website",
+      "url": "https://kajisho5.github.io/ffmpeg-skill/",
+      "date": "2026-11-27"
+    },
+    {
+      "title": "skills.sh listing",
+      "url": "https://skills.sh/kajisho5/ffmpeg-skill",
+      "date": "2026-11-27"
+    },
+    {
+      "title": "findarepo listing",
+      "url": "https://findarepo.com/repo/kajisho5/ffmpeg-skill/",
+      "date": "2026-11-25"
+    },
+    {
+      "title": "explainx.ai walkthrough",
+      "url": "https://explainx.ai/blog/ffmpeg-skill-local-video-mcp-coding-agents-github-trending-2026",
+      "date": "2026-11-16"
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "repo": "EL4CTEO/fast-anything",
+  "name": "fast-anything",
+  "tagline": "A speed mechanic for slow apps: it finds the one slow part and rebuilds only that, in a faster language.",
+  "sentence": "Times every part of your app, has a coding assistant rebuild only the slowest piece in Rust (a fast programming language), and swaps it in only if it gives the same answers - in its own demo a Python app went from 5.05 seconds to 49 milliseconds.",
+  "fit": "developers",
+  "links": {
+    "docs": "https://github.com/EL4CTEO/fast-anything#readme"
+  },
+  "visual": {
+    "src": "assets/shots/fast-anything-demo.png",
+    "width": 920,
+    "height": 606,
+    "alt": "fast-anything terminal demo: it times python app.py, finds fuzzy.find_duplicates takes 99.9% of the time, has Claude write a Rust version, checks that 26 of 26 calls give the same result, then shows Python at 5.05s versus Rust at 49ms and says python app.py is 103x faster end to end.",
+    "caption": "The project's own demo: one slow function rebuilt in Rust, checked against 26 calls, and the whole app runs 103x faster."
+  },
+  "board": [
+    {
+      "role": "problem",
+      "say": "Your app is slow, but rewriting all of it in a faster language would take months and could break things."
+    },
+    {
+      "role": "trigger",
+      "say": "A developer types one command that starts the app under a stopwatch, or asks Claude Code to do it through the add-on.",
+      "eg": "fast-anything go --agent claude -- python app.py"
+    },
+    {
+      "role": "input",
+      "say": "The app as it is today, written in Python, JavaScript, Ruby, Java, Go, PHP, C, C++, C# or R.",
+      "eg": "A Python script that finds near-duplicate names in a list of 700"
+    },
+    {
+      "role": "does",
+      "say": "It finds the slowest piece, has a coding assistant rebuild just that piece, and proves the new one gives the same answers.",
+      "steps": [
+        "Times every function and ranks them, so you see which one eats the clock (in the demo, one function took 99.9% of the time)",
+        "Records up to 500 real calls to that function, with their inputs and answers",
+        "A coding assistant such as Claude writes a Rust (fast programming language) version of only that function",
+        "Replays every recorded call plus tricky extra cases, and swaps the new version in only if every answer matches and it is faster"
+      ]
+    },
+    {
+      "role": "result",
+      "say": "The same app, giving the same answers, with its slowest part running much faster.",
+      "outputs": [
+        {
+          "what": "A faster app, with a before-and-after timing",
+          "eg": "Python duplicate finder: 4.91 seconds before, 42 milliseconds after (116x), from the README's benchmark table"
+        },
+        {
+          "what": "A check that the new piece behaves the same",
+          "eg": "500 of 500 recorded calls give the same result; the levenshtein function went from 18.9 microseconds a call to 450 nanoseconds (42x)"
+        },
+        {
+          "what": "A one-step undo",
+          "eg": "The swap is one marked block that can be switched off, and setting FAST_ANYTHING_DISABLE=1 runs the original code"
+        }
+      ]
+    }
+  ],
+  "before": [
+    "Making a slow app fast usually means rewriting it in another language, which takes months and risks new bugs",
+    "Guessing which part is slow often leads to tuning the wrong thing"
+  ],
+  "after": [
+    "Only the measured slowest piece gets rebuilt, and it is swapped in only after every recorded answer matches",
+    "The project's own tests show 3x to 116x speed-ups across 9 languages, with the original one switch away"
+  ],
+  "uses_note": "fast-anything is 6 days old. No independent report of someone using it on their own project was found yet; the Hacker News thread is mostly debate about the approach.",
+  "uses": [],
+  "pulse": {
+    "gain": "4.4K stars in 6 days since launch",
+    "history": [
+      ["2026-11-27", 4371]
+    ]
+  },
+  "coverage": [
+    {
+      "plat": "Hacker News",
+      "title": "Fast-Anything: Don't rewrite it in Rust. Rewrite the 5% that's slow",
+      "url": "https://news.ycombinator.com/item?id=50596155",
+      "meta": "215 points · 175 comments · Nov 22, 2026"
+    },
+    {
+      "plat": "Hacker News",
+      "title": "Critical replies in the same thread: one commenter calls the results section \"a bit of a joke\", another says it \"looks very AI-generated\"",
+      "url": "https://news.ycombinator.com/item?id=50596155",
+      "meta": "Nov 2026",
+      "tone": "critical"
+    },
+    {
+      "plat": "findarepo",
+      "title": "Repo page with measured star pace",
+      "url": "https://findarepo.com/repo/EL4CTEO/fast-anything/",
+      "meta": "366 stars a day · star check 100/100, looks organic"
+    }
+  ],
+  "trending": [
+    "Hacker News: 215 points (Nov 22)",
+    "findarepo: looks organic (100/100)"
+  ],
+  "star_check": "findarepo: looks organic (100/100), nothing unusual across its checks",
+  "try": {
+    "effort": "developer",
+    "steps": [
+      "Install the Rust toolchain from [rustup.rs](https://rustup.rs), then install fast-anything with `npm i -g @el4cteo/fast-anything` (instructions in the [README](https://github.com/EL4CTEO/fast-anything#readme))",
+      "In a project you can run, type `fast-anything go --agent claude -- python app.py` (swap in your own start command)",
+      "Read the timing table it prints, and use `fast-anything report` for a summary card; the latest version is on the [Releases page](https://github.com/EL4CTEO/fast-anything/releases)"
+    ],
+    "paste": "/skillspector https://github.com/EL4CTEO/fast-anything\nThen: install it with `npm i -g @el4cteo/fast-anything`, run `fast-anything doctor` to check Rust and the agent are ready, and run it on the Python example in its examples folder with `fast-anything go --agent claude -- python app.py`. Show me the timing table. 10 minutes max."
+  },
+  "footprint": {
+    "disk": "The npm package itself is about 12 KB unpacked (version 0.8.6 on the npm registry). It also needs the Rust toolchain from rustup; no data found for that size",
+    "memory": "no data found",
+    "runs_on": "Mac, Windows and Linux (the README's benchmarks ran on Windows 11 and Linux). Needs Node 18 or newer for the npm install, the Rust toolchain, the language your app is written in (for example Python 3.10+, Node 22+, Java 22+, Go 1.22+, .NET 8+), and a coding agent such as Claude Code or Codex. No graphics card needed",
+    "source": {
+      "title": "fast-anything README and npm registry entry",
+      "url": "https://github.com/EL4CTEO/fast-anything#readme"
+    }
+  },
+  "verdict": {
+    "best_for": [
+      "Teams with a working Python, Node or Ruby app where one function clearly eats most of the time",
+      "Developers who already use Claude Code or Codex and want proof before any rewritten code goes live",
+      "Anyone who wants a speed-up without committing to a full rewrite"
+    ],
+    "skip_if": [
+      "You don't write code - this needs a developer, the Rust toolchain and a coding agent",
+      "Your app's slowness is spread across many places or is waiting on a network or database, which rebuilding one function won't fix",
+      "Your team can't maintain Rust code once it is added"
+    ],
+    "alternatives": [
+      {
+        "name": "rust-anything",
+        "repo": "erkamyaman/rust-anything",
+        "url": "https://github.com/erkamyaman/rust-anything",
+        "line": "Featured last week: rewrites whole pieces of an app in Rust and checks them against recordings - broader scope, more work"
+      },
+      {
+        "name": "Rewrite by hand with a coding assistant",
+        "url": "https://news.ycombinator.com/item?id=50596155",
+        "line": "Commenters in the Hacker News thread describe asking Claude to port a whole service themselves - more control, no automatic checking"
+      }
+    ]
+  },
+  "watch": [
+    "**6 days old.** Version 0.8.9 came out Nov 26; 16 contributors and about 225 commits so far. Expect rough edges.",
+    "**The speed numbers are the maker's own.** Every benchmark in the README was run by the project, not by an independent tester, and on Hacker News one reply points out the C# comparison was single-threaded against a multi-threaded Rust version.",
+    "**Gains vary a lot by language.** The README shows 116x for Python but 3x for Java (where most of the time is start-up) and 2.7x for C++.",
+    "**It adds Rust code to your project.** Several Hacker News commenters warn that a second language in the busiest part of an app is harder to maintain, and that slowness spread across a whole system won't be fixed by one function."
+  ],
+  "sources": [
+    {
+      "title": "fast-anything GitHub README",
+      "url": "https://github.com/EL4CTEO/fast-anything",
+      "date": "2026-11-27"
+    },
+    {
+      "title": "fast-anything Releases (v0.8.9)",
+      "url": "https://github.com/EL4CTEO/fast-anything/releases",
+      "date": "2026-11-26"
+    },
+    {
+      "title": "Hacker News: Fast-Anything: Don't rewrite it in Rust. Rewrite the 5% that's slow",
+      "url": "https://news.ycombinator.com/item?id=50596155",
+      "date": "2026-11-22"
+    },
+    {
+      "title": "findarepo: EL4CTEO/fast-anything",
+      "url": "https://findarepo.com/repo/EL4CTEO/fast-anything/",
+      "date": "2026-11-27"
+    }
+  ]
+}
