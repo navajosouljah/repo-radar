@@ -1,0 +1,182 @@
+{
+  "repo": "stablyai/orca",
+  "name": "Orca",
+  "tagline": "A free desktop app that runs your AI coding assistants side by side, each working on its own task.",
+  "sentence": "Open Orca, connect your Claude Code or Codex subscription, and run five agents at once - each in its own workspace, with a phone app that pings you when one needs a decision.",
+  "fit": "you",
+  "links": {
+    "website": "https://orca.dev",
+    "docs": "https://orca.dev/docs",
+    "demo": "https://orca.dev/bots"
+  },
+  "board": [
+    {
+      "role": "problem",
+      "say": "You can only run one AI coding assistant at a time, so bigger projects crawl - each task waits in line."
+    },
+    {
+      "role": "trigger",
+      "say": "You type a task in Orca, or a bot picks up a Slack message, a GitHub issue, or a scheduled job.",
+      "eg": "Tell a bot in Slack: 'Fix the checkout bug in issue #412'"
+    },
+    {
+      "role": "input",
+      "say": "A task description, a GitHub issue, a Slack message, or a schedule (like 'every night at 2 AM, update packages').",
+      "eg": "'Fix the checkout bug in issue #412' or a nightly dependency-bump schedule"
+    },
+    {
+      "role": "does",
+      "say": "Orca gives each agent its own copy of the code and lets them all work at the same time.",
+      "steps": [
+        "Creates a separate workspace (called a worktree - a private copy of your code) for each agent so their changes don't collide",
+        "Each agent runs your chosen tool (Claude Code, Codex, or others) against its own workspace",
+        "You review the changes each agent made, leave line-by-line notes, and send feedback back to the agent",
+        "When you approve, Orca drafts a commit message and a pull request from the changes"
+      ]
+    },
+    {
+      "role": "result",
+      "say": "Multiple tasks done in parallel, each with a reviewed pull request.",
+      "outputs": [
+        {
+          "what": "Tested pull requests from each agent",
+          "eg": "Five agents working on five bugs produce five separate pull requests, each in its own workspace"
+        },
+        {
+          "what": "Phone notifications when an agent needs you",
+          "eg": "The mobile app pings: 'Bot finished issue #412 - review the diff?' You reply from your phone."
+        },
+        {
+          "what": "Scheduled automation results",
+          "eg": "A nightly bot bumps dependencies, runs tests, and opens a PR if everything passes"
+        }
+      ]
+    }
+  ],
+  "before": [
+    "Running one coding assistant at a time means a 10-task backlog takes all day",
+    "Switching between terminal windows to check on different agents is easy to lose track of",
+    "You can't step away from your desk - if the agent needs a decision, it just waits"
+  ],
+  "after": [
+    "Five agents run at once, each in its own workspace, so the 10-task backlog finishes in parallel",
+    "One screen shows all your agents, their diffs, and their status - you review line by line and send notes back",
+    "The phone app pings you when an agent needs a decision, so you can keep work moving between meetings"
+  ],
+  "uses_note": "Orca is 9 months old. Reviews exist but hands-on case studies from named teams are still thin.",
+  "uses": [
+    {
+      "who": "aicoolies (AI tool review site)",
+      "what": "Reviewed Orca for parallel agent coordination",
+      "result": "Rated it 86 out of 100 and called it suited for teams running parallel agents. Warned about disk use from duplicated workspaces.",
+      "stat": "86/100",
+      "source": {
+        "title": "Orca Review",
+        "url": "https://aicoolies.com/reviews/orca-review"
+      }
+    },
+    {
+      "who": "Botmonster Tech",
+      "what": "Analyzed Orca's parallel-agent model and compared it to plain git worktrees with tmux",
+      "result": "Called it 'the best-assembled ADE available today' but noted it 'speeds up a workflow you should already have, and it won't hand you that workflow.' Said four of five parallel diffs are typically discarded by design.",
+      "stat": "4 of 5 discarded",
+      "source": {
+        "title": "Orca runs five AI coders at once and four of them lose",
+        "url": "https://botmonster.com/coding/orca-runs-five-ai-coders-at-once-four-lose/",
+        "date": "2026-08-04"
+      }
+    }
+  ],
+  "pulse": {
+    "gain": "+51.8K stars this month, 175K total. Still climbing after 9 months.",
+    "history": [
+      ["2026-12-11", 174856]
+    ]
+  },
+  "coverage": [
+    {
+      "plat": "Botmonster Tech",
+      "title": "Orca runs five AI coders at once and four of them lose",
+      "url": "https://botmonster.com/coding/orca-runs-five-ai-coders-at-once-four-lose/",
+      "meta": "Aug 4, 2026 - critical take on the parallel-agent model"
+    },
+    {
+      "plat": "andrew.ooo",
+      "title": "Orca: Parallel Coding Agents IDE Review",
+      "url": "https://andrew.ooo/posts/orca-stablyai-parallel-coding-agents-ide-review/",
+      "meta": "Jun 26, 2026 - positive, recommends trying for a week if you coordinate multiple agents"
+    },
+    {
+      "plat": "aicoolies",
+      "title": "Orca Review",
+      "url": "https://aicoolies.com/reviews/orca-review",
+      "meta": "2026 - rated 86/100"
+    },
+    {
+      "plat": "Y Combinator",
+      "title": "Stably AI (Orca)",
+      "url": "https://www.ycombinator.com/companies/stably-ai-orca",
+      "meta": "YC-backed company"
+    }
+  ],
+  "trending": [
+    "GitHub Trending: weekly and monthly",
+    "Trendshift: monthly",
+    "findarepo: organic star growth"
+  ],
+  "try": {
+    "effort": "minutes",
+    "steps": [
+      "[Download Orca](https://orca.dev/download) for Mac, Windows, or Linux (or install with `brew install --cask stablyai/orca/orca` on Mac)",
+      "Launch Orca, connect your Claude Code or Codex subscription, and start a workspace on any project",
+      "Try running two agents on separate tasks - each gets its own worktree, and you review both diffs in one screen"
+    ],
+    "paste": "/skillspector https://github.com/stablyai/orca\nbrew install --cask stablyai/orca/orca\norca"
+  },
+  "footprint": {
+    "disk": "About 258 MB download (Mac ARM). Each agent workspace duplicates your project's dependencies, so a large project can add several GB per agent.",
+    "memory": "400 to 800 MB idle with a few agents running (from a third-party review). Each additional agent adds its own process.",
+    "runs_on": "Mac (Apple Silicon and Intel), Windows, Linux. Mobile app on iOS (App Store) and Android (Google Play). Agents need their own subscriptions (Claude Code, Codex, etc.).",
+    "source": {
+      "title": "stablyai/orca README and Releases",
+      "url": "https://github.com/stablyai/orca/releases"
+    }
+  },
+  "verdict": {
+    "best_for": [
+      "Anyone already juggling multiple AI coding sessions who wants one app to manage them all",
+      "Teams that want agents to pick up tasks from Slack, GitHub, or a schedule and deliver pull requests",
+      "People who step away from their desk but want agents to keep working - the phone app keeps you in the loop"
+    ],
+    "skip_if": [
+      "You only use one AI assistant at a time - Orca adds value when you run several in parallel",
+      "You're on a metered AI plan - running 5 agents means 5 times the token cost"
+    ],
+    "alternatives": [
+      {
+        "name": "Claude Squad",
+        "url": "https://github.com/smtg-ai/claude-squad",
+        "line": "A lighter terminal tool for running multiple Claude Code sessions - no GUI, no mobile app, but simpler"
+      },
+      {
+        "name": "Cursor",
+        "url": "https://cursor.sh",
+        "line": "An AI code editor with its own agent - runs one at a time, but tightly integrated with the editor"
+      }
+    ]
+  },
+  "watch": [
+    "**Token costs multiply.** Running 5 agents in parallel means 5 times the API usage on your subscription. Metered plans can get expensive fast.",
+    "**Disk use adds up.** Each agent workspace duplicates your project's files and dependencies. Five workspaces on a large JavaScript project can mean several GB before the first prompt.",
+    "**Most parallel diffs get discarded.** Botmonster Tech notes that running the same task on 5 agents typically produces 1 keeper and 4 discards - that's the design, not a bug, but it means you're paying for the extras.",
+    "**Ships daily.** Orca pushes updates almost every day (v1.4.305 as of Dec 11). That means fast fixes but occasional rough edges."
+  ],
+  "sources": [
+    {"title": "GitHub: stablyai/orca", "url": "https://github.com/stablyai/orca", "date": "2026-12-11"},
+    {"title": "orca.dev", "url": "https://orca.dev", "date": "2026-12-11"},
+    {"title": "GitHub Releases: v1.4.305", "url": "https://github.com/stablyai/orca/releases", "date": "2026-12-11"},
+    {"title": "Botmonster Tech review", "url": "https://botmonster.com/coding/orca-runs-five-ai-coders-at-once-four-lose/", "date": "2026-08-04"},
+    {"title": "andrew.ooo review", "url": "https://andrew.ooo/posts/orca-stablyai-parallel-coding-agents-ide-review/", "date": "2026-06-26"},
+    {"title": "Y Combinator: Stably AI", "url": "https://www.ycombinator.com/companies/stably-ai-orca"}
+  ]
+}

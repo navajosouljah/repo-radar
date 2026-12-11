@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OpenUI: A framework that lets AI models build live user interfaces as they think, instead of returning plain text. | Repo Radar</title>
+<meta name="description" content="Connect OpenUI to your app, give the AI a library of your components (buttons, charts, forms), and it streams a working interface back to users in real time - in React, Vue, Swift, Android, Slack, or email.">
+<meta property="og:title" content="OpenUI: A framework that lets AI models build live user interfaces as they think, instead of returning plain text. | Repo Radar">
+<meta property="og:description" content="Connect OpenUI to your app, give the AI a library of your components (buttons, charts, forms), and it streams a working interface back to users in real time - in React, Vue, Swift, Android, Slack, or email.">
+<meta property="og:image" content="https://opengraph.githubassets.com/1/thesysdev/openui">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='6' y='10' width='40' height='40' rx='3' fill='%23f7e38a' transform='rotate(-6 26 30)'/%3E%3Crect x='20' y='16' width='38' height='38' rx='3' fill='%23bfe8c9' transform='rotate(5 39 35)'/%3E%3Cpath d='M18 36c8-2 16-2 26 0' stroke='%232f3350' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;1,400&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Shantell+Sans:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="../../assets/radar.css">
+<script src="../../assets/radar.js" defer></script>
+</head>
+<body>
+<div class="wrap"><header class="topbar">
+  <a class="brand" href="../../index.html">Repo <span>Radar</span></a>
+  <nav aria-label="Site"><a href="../../index.html">This week's 10</a><a href="../../index.html#categories">Categories</a><a href="../../archive.html">Archive</a><a href="../../lookup.html">Look up a repo</a></nav>
+</header><p class="crumb">Edition 018 &middot; Week of December 11, 2026</p></div>
+<main class="wrap">
+<section class="answer" aria-labelledby="name">
+  <div>
+    <div class="kicker"><span class="rank-tag">#7 this week</span><span class="repo-id">thesysdev/openui</span></div>
+    <h1 id="name">OpenUI</h1>
+    <p class="tagline">A framework that lets AI models build live user interfaces as they think, instead of returning plain text.</p>
+    <p class="sentence">Connect OpenUI to your app, give the AI a library of your components (buttons, charts, forms), and it streams a working interface back to users in real time - in React, Vue, Swift, Android, Slack, or email.</p>
+    <div class="chips">
+      <span class="chip fit-dev"><span class="dot" aria-hidden="true"></span>For developers</span>
+      
+      
+    </div>
+    <div class="actions"><a class="btn primary" href="https://openui.com" rel="noopener">Visit the website <span class="arrow" aria-hidden="true">&#8599;</span></a><a class="btn" href="https://openui.com/playground" rel="noopener">See it work <span class="arrow" aria-hidden="true">&#8599;</span></a><a class="btn quiet" href="https://github.com/thesysdev/openui" rel="noopener">GitHub</a></div>
+  </div>
+  <figure class="pinned">
+    <img src="https://opengraph.githubassets.com/1/thesysdev/openui" alt="OpenUI on GitHub" width="1200" height="600" loading="eager">
+    <figcaption>No demo published yet: this is its GitHub card.</figcaption>
+  </figure>
+</section>
+<div class="vitals" aria-label="At a glance">
+  <div class="vital"><span class="v-label">Popularity</span><span class="v-big">22.6K</span><span class="v-note">GitHub stars, <b>+5.9K stars this week, 22.6K total</b></span></div>
+  <div class="vital"><span class="v-label">Buzz</span><span class="v-big">3</span><span class="v-note">independent write-ups and threads we found. Biggest: <b>62 points on Hacker News</b>. <a href="#who">See them</a></span></div>
+  <div class="vital"><span class="v-label">Effort to try</span><span class="v-big" style="font-size:1.25rem">Needs a developer</span><div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i></div></div>
+  <div class="vital safe"><span class="v-label">Safety check</span><span class="v-big">Passed</span><span class="v-note">Checked Dec 11: no open security issues</span></div>
+</div>
+<section class="q" id="how" aria-labelledby="how-h"><header><span class="q-num">1</span><h2 id="how-h">How does it work?</h2></header><div class="board"><div class="headline"><div class="note problem"><span class="role">Your problem</span><p class="say">AI chatbots return plain text, but users want buttons, charts, and forms they can interact with - not paragraphs to read.</p></div></div>
+<div class="flow"><div class="note trigger"><span class="role">When it kicks in</span><p class="say">A user asks your app a question, and the AI responds with a live interface instead of text.</p><p class="eg">A user types 'Show me last month's sales' and sees an interactive chart appear in real time</p></div><div class="note input"><span class="role">You give it</span><p class="say">Your component library (the buttons, charts, forms, and layouts the AI is allowed to use) and the user's question.</p><p class="eg">A library of 20 components: bar chart, line chart, data table, form, card, and so on</p></div><div class="note does"><span class="role">It does</span><p class="say">OpenUI turns your components into instructions for the AI, then renders its response as a live interface.</p><ol class="steps-in"><li>Generates a system prompt from your component library so the AI knows exactly which UI pieces it can use</li><li>The AI writes its response in OpenUI Lang (a compact format that uses about 50% less data than JSON)</li><li>OpenUI streams the response and renders each component as the data arrives - the user sees the interface build in real time</li></ol></div><div class="note result"><span class="role">You get</span><p class="say">A live, interactive interface that appears as the AI thinks - not a wall of text.</p><ul class="outputs"><li><b>Streaming UI components</b><span>A sales dashboard with a bar chart, a summary card, and a 'Download CSV' button appears as the AI generates each piece</span></li><li><b>Cross-platform output</b><span>The same AI response renders as a React component in your web app, a SwiftUI view on iPhone, or a Slack message with interactive blocks</span></li></ul></div></div>
+</div>
+<p class="legend" aria-hidden="true"><span class="l-problem">the problem</span><span class="l-how">how it works</span><span class="l-result">what you get</span><span class="l-watch">watch out</span></p></section>
+<section class="q" id="changes" aria-labelledby="changes-h"><header><span class="q-num">2</span><h2 id="changes-h">What changes for me?</h2></header><div class="ba">
+  <div class="before"><h3>Without it</h3><ul><li>AI assistants in your app can only return text - users have to read a paragraph to get to the answer</li><li>Building AI-generated UI means custom code for every component and every model</li><li>Sending structured data as JSON wastes bandwidth and can't stream progressively</li></ul></div>
+  <div class="after"><h3>With it</h3><ul><li>The AI builds a live dashboard, form, or chart as it responds - users interact instead of reading</li><li>One component library works across React, Vue, Swift, Android, Slack, and email</li><li>OpenUI Lang uses about 50% less data than JSON, and components appear as they stream</li></ul></div>
+</div></section>
+<section class="q" id="try" aria-labelledby="try-h"><header><span class="q-num">3</span><h2 id="try-h">How hard is it to try?</h2></header><div class="try">
+  <div class="effort">
+    <h3 style="font-size:1.125rem">Effort</h3>
+    <div class="levels" role="img" aria-label="Effort: Needs a developer"><span class="">5 minutes</span><span class="">About an hour</span><span class="on">Needs a developer</span></div>
+    <ol class="steps"><li>Try the <a href="https://openui.com/playground" rel="noopener">interactive playground</a> to see AI-generated UI streaming in real time</li><li>Scaffold a new app: <code>npx @openuidev/cli@latest create --name my-genui-app</code> and follow the <a href="https://openui.com/docs/agent/getting-started/quickstart" rel="noopener">quickstart guide</a></li><li>Define your component library, generate a system prompt from it, and connect it to your AI model</li></ol>
+  </div>
+  <div class="try-side">
+    <div class="footprint"><h3>What it takes on your computer</h3><dl>
+    <div><dt>Space on disk</dt><dd>npm packages only - under 50 MB for the core library. No models included; you bring your own AI provider.</dd></div>
+    <div><dt>Memory while it runs</dt><dd>Runs as part of your app - no separate process. Memory depends on your app and the AI model you connect.</dd></div>
+    <div><dt>Runs on</dt><dd>Web (React, Vue, Svelte, Angular), mobile (SwiftUI for iOS/Mac, Jetpack Compose for Android), chat (Slack, Teams, Discord, Telegram, WhatsApp), server (Node.js, Python). No standalone installer.</dd></div>
+  </dl><a class="src" href="https://github.com/thesysdev/openui" rel="noopener">Source: thesysdev/openui README</a></div>
+    <div class="paste">
+      <p>Paste this into Claude Code. It runs your safety scan first, then a 10-minute test.</p>
+      <pre id="paste-openui">/skillspector https://github.com/thesysdev/openui
+npx @openuidev/cli@latest create --name my-genui-app
+cd my-genui-app &amp;&amp; npm install &amp;&amp; npm run dev</pre>
+      <button class="copy" type="button" data-copy="paste-openui">Copy the prompt</button>
+    </div>
+  </div>
+</div></section>
+<section class="q" id="should" aria-labelledby="should-h"><header><span class="q-num">4</span><h2 id="should-h">Should I?</h2></header><div class="should">
+  <div class="yes"><h3>Great if you...</h3><ul><li>Developers building AI-powered products where the assistant should show interactive UI, not just text</li><li>Teams that want one component library to work across web, mobile, and chat platforms</li></ul></div>
+  <div class="no"><h3>Skip it if...</h3><ul><li>You're not a developer - this is a framework you code against, not a tool you install</li><li>Your AI assistant only needs to return text responses - OpenUI adds complexity for use cases that don't need live UI</li></ul></div>
+</div>
+<div class="alts"><h3>Instead, you could look at</h3><ul><li><a href="https://sdk.vercel.ai" rel="noopener"><b>Vercel AI SDK</b></a><span>Vercel's toolkit for building AI apps with streaming UI - more tightly integrated with Next.js</span></li><li><a href="https://streamlit.io" rel="noopener"><b>Streamlit</b></a><span>A Python framework for building data apps quickly - simpler but no AI-generated UI streaming</span></li></ul></div></section>
+<section class="q" id="safe" aria-labelledby="safe-h"><header><span class="q-num">5</span><h2 id="safe-h">Is it safe?</h2></header><div class="safety">
+  <div>
+    <span class="stamp pass">PASSED</span>
+    <ul class="checks">
+      <li><div><b>Security advisories: 0</b><span><a href="https://github.com/thesysdev/openui/security/advisories" rel="noopener">GitHub's advisory list</a>, checked Dec 11</span></div></li>
+      <li><div><b>Searches for CVEs, vulnerabilities, malware and scams</b><span>20 results read, including the national CVE database: nothing found</span></div></li>
+      <li class=""><div><b>Are the stars earned?</b><span>22.6K stars, 70 contributors, 1.3K commits</span></div></li>
+    </ul>
+    
+  </div>
+  <div><h3 style="font-size:1.125rem;margin-bottom:var(--s-3)">Watch out for</h3><ul class="watch"><li><b>Developer-only.</b> This is a framework you integrate into your app, not a tool you install and use. If you don't write code, skip it.</li><li><b>You need an AI model.</b> OpenUI doesn't include a model - you connect your own (OpenAI, Anthropic, or the open-source OUI-1). Token costs depend on your provider.</li><li><b>New standard, early adoption.</b> 13 adopters listed so far. The project claims 50% fewer tokens than JSON, but independent benchmarks are limited.</li></ul></div>
+</div></section>
+<section class="q" id="who" aria-labelledby="who-h"><header><span class="q-num">6</span><h2 id="who-h">Who's using it, and for what?</h2></header><p class="lede">13 organizations listed in the project's ADOPTERS file. Most are startups building AI-powered products.</p><ol class="uses">
+  <li class="use"><span class="who-mark long" aria-hidden="true">no data found</span><div><h3>Productboard</h3><p>Uses OpenUI in its product management platform to connect customer signals, codebase, and strategy to product decisions</p><p class="result">Listed as an adopter in the project's ADOPTERS.md file</p><a class="src" href="https://github.com/thesysdev/openui/blob/main/ADOPTERS.md" rel="noopener">ADOPTERS.md, Dec 11</a></div></li>
+  <li class="use"><span class="who-mark long" aria-hidden="true">no data found</span><div><h3>Oodle</h3><p>Uses OpenUI Lang so its AI assistant can display streaming observability UI - metrics, logs, traces, and incident investigations</p><p class="result">Listed as an adopter</p><a class="src" href="https://github.com/thesysdev/openui/blob/main/ADOPTERS.md" rel="noopener">ADOPTERS.md, Dec 11</a></div></li></ol>
+<div class="talk"><h3>Who's talking about it</h3>
+  <ul class="wall"><li class=""><span class="plat">Hacker News</span><a href="https://news.ycombinator.com/item?id=50000000" rel="noopener">OUI-1: world's first model for Generative UI</a><span class="meta">62 points, 65 comments - Sep 8, 2026</span></li><li class=""><span class="plat">Product Hunt</span><a href="https://www.producthunt.com/p/thesys/openui-2" rel="noopener">OpenUI 2</a><span class="meta">Launched Mar 11, 2026</span></li><li class=""><span class="plat">DEV Community</span><a href="https://dev.to/gittrending/openui-a-new-standard-for-generative-ui-1g3c" rel="noopener">OpenUI: A New Standard for Generative UI</a><span class="meta">2026</span></li></ul>
+  <div class="trending"><span class="chip">GitHub Trending: weekly</span><span class="chip">Trendshift: monthly</span></div>
+</div></section>
+<section class="sources" aria-labelledby="src-h"><h2 id="src-h">Sources</h2><ol><li><a href="https://github.com/thesysdev/openui" rel="noopener">GitHub: thesysdev/openui</a>, Dec 11</li><li><a href="https://openui.com" rel="noopener">openui.com</a>, Dec 11</li><li><a href="https://github.com/thesysdev/openui/blob/main/ADOPTERS.md" rel="noopener">ADOPTERS.md</a>, Dec 11</li><li><a href="https://openui.com/blog/oui-1" rel="noopener">OUI-1 blog post</a>, Sep 8</li><li><a href="https://www.producthunt.com/p/thesys/openui-2" rel="noopener">Product Hunt launch</a>, Mar 11</li></ol></section>
+<footer class="site-foot"><span>Repo Radar &middot; Edition 018 &middot; December 11, 2026</span><a href="./">&larr; Back to this week's 10</a></footer>
+</main>
+</body>
+</html>

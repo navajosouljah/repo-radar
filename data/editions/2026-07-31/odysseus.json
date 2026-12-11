@@ -1,0 +1,20 @@
+{
+  "repo": "odysseus-dev/odysseus",
+  "name": "Odysseus",
+  "status": "fail",
+  "tagline": "A free, self-hosted AI workspace and control room on your own hardware.",
+  "sentence": "Pulled from Edition 001 after a security advisory was filed. Waiting for a published fix.",
+  "what_happened": [
+    "A security advisory (GHSA-66rw-66cr-p65w, moderate severity) was filed against the project. As of December 11, 2026, the fix has not been published."
+  ],
+  "why_fail": [
+    "**One open advisory, unpatched.** The advisory reports a moderate-severity vulnerability with no published fix."
+  ],
+  "if_used": [
+    "Check the project's security advisories page for updates.",
+    "Once a fixed version is published, update to it."
+  ],
+  "sources": [
+    {"title": "GitHub: odysseus-dev/odysseus", "url": "https://github.com/odysseus-dev/odysseus", "date": "2026-07-31"}
+  ]
+}

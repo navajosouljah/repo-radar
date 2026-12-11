@@ -1,5 +1,5 @@
 {
-  "categories_note": "The top 3 in each lane, checked for safety on Nov 27. Design counts AI design skills, the tools people actually install: impeccable, taste-skill and hallmark. Ranked by measured growth, adoption and total stars.",
+  "categories_note": "The top 3 in each lane, checked for safety on Dec 11. Design counts AI design skills, the tools people actually install: impeccable, taste-skill and hallmark. Ranked by measured growth, adoption and total stars.",
   "categories": [
     {
       "name": "Development & Coding Agents",
@@ -11,21 +11,21 @@
           "oneliner": "The open-source coding agent, terminal-native."
         },
         {
+          "repo": "anthropics/claude-code",
+          "name": "claude-code",
+          "stars": 158967,
+          "url": "https://code.claude.com/docs/en/overview",
+          "oneliner": "Anthropic's coding agent that lives in your terminal: the tool you run these skills in."
+        },
+        {
           "repo": "google-gemini/gemini-cli",
           "name": "gemini-cli",
           "stars": 109223,
           "oneliner": "Google's Gemini-powered coding agent for the terminal."
-        },
-        {
-          "repo": "anthropics/claude-code",
-          "name": "claude-code",
-          "stars": 148304,
-          "url": "https://code.claude.com/docs/en/overview",
-          "oneliner": "Anthropic's coding agent that lives in your terminal: the tool you run these skills in."
         }
       ],
       "id": "development-coding-agents",
-      "checked": "2026-11-27"
+      "checked": "2026-12-11"
     },
     {
       "name": "AI Updates",
@@ -50,7 +50,7 @@
         }
       ],
       "id": "ai-updates",
-      "checked": "2026-11-27"
+      "checked": "2026-12-11"
     },
     {
       "name": "Automation & Agent Orchestration",
@@ -69,7 +69,7 @@
         }
       ],
       "id": "automation-agent-orchestration",
-      "checked": "2026-11-27"
+      "checked": "2026-12-11"
     },
     {
       "name": "Research & Knowledge",
@@ -96,7 +96,7 @@
         }
       ],
       "id": "research-knowledge",
-      "checked": "2026-11-27"
+      "checked": "2026-12-11"
     },
     {
       "name": "Web Scraping & Data Extraction",
@@ -104,7 +104,7 @@
         {
           "repo": "D4Vinci/Scrapling",
           "name": "Scrapling",
-          "stars": 106174,
+          "stars": 109007,
           "oneliner": "Adaptive scraping framework - from a single request to a full-scale crawl."
         },
         {
@@ -115,7 +115,7 @@
         }
       ],
       "id": "web-scraping-data-extraction",
-      "checked": "2026-11-27"
+      "checked": "2026-12-11"
     },
     {
       "name": "Website Builders",
@@ -134,11 +134,19 @@
         }
       ],
       "id": "website-builders",
-      "checked": "2026-11-27"
+      "checked": "2026-12-11"
     },
     {
       "name": "Design & Branding",
       "picks": [
+        {
+          "repo": "Leonxlnx/taste-skill",
+          "name": "taste-skill",
+          "stars": 128179,
+          "perday": 518,
+          "url": "https://tasteskill.dev",
+          "oneliner": "Gives your AI good taste: stops it from producing boring, generic designs."
+        },
         {
           "repo": "pbakaus/impeccable",
           "name": "impeccable",
@@ -148,23 +156,15 @@
           "oneliner": "Teaches your AI coding tool real design sense, so what it builds doesn't look AI-made."
         },
         {
-          "repo": "Leonxlnx/taste-skill",
-          "name": "taste-skill",
-          "stars": 122158,
-          "perday": 305,
-          "url": "https://tasteskill.dev",
-          "oneliner": "Gives your AI good taste: stops it from producing boring, generic designs."
-        },
-        {
           "repo": "Nutlope/hallmark",
           "name": "hallmark",
-          "stars": 61872,
+          "stars": 69401,
           "url": "https://www.usehallmark.com",
           "oneliner": "Anti-AI-slop design skill - 50 themes and a lint pass that catches generic AI patterns."
         }
       ],
       "id": "design-branding",
-      "checked": "2026-11-27"
+      "checked": "2026-12-11"
     },
     {
       "name": "Build & DevOps",
@@ -177,13 +177,13 @@
         }
       ],
       "id": "build-devops",
-      "checked": "2026-11-27"
+      "checked": "2026-12-11"
     },
     {
       "name": "Sales & CRM",
       "picks": [],
       "id": "sales-crm",
-      "checked": "2026-11-27"
+      "checked": "2026-12-11"
     },
     {
       "name": "Finance",
@@ -208,11 +208,19 @@
         }
       ],
       "id": "finance",
-      "checked": "2026-11-27"
+      "checked": "2026-12-11"
     },
     {
       "name": "Security & Privacy",
       "picks": [
+        {
+          "repo": "morluto/rea",
+          "name": "REA",
+          "stars": 496287,
+          "perday": 4986,
+          "url": "https://rea.tools",
+          "oneliner": "AI reverse-engineering assistant - disassembles binaries, APKs, Electron apps and firmware, and explains what it finds."
+        },
         {
           "repo": "usestrix/strix",
           "name": "strix",
@@ -224,49 +232,41 @@
           "name": "shannon",
           "stars": 48400,
           "oneliner": "AI pentester for web applications - analyzes source, identifies vectors, executes real exploits."
-        },
-        {
-          "repo": "morluto/rea",
-          "name": "REA",
-          "stars": 480504,
-          "perday": 4986,
-          "url": "https://rea.tools",
-          "oneliner": "AI reverse-engineering assistant - disassembles binaries, APKs, Electron apps and firmware, and explains what it finds."
         }
       ],
       "id": "security-privacy",
-      "checked": "2026-11-27"
+      "checked": "2026-12-11"
     }
   ],
-  "claude_board_note": "The most-installed Claude skills and plugins, counted on skills.sh (Nov 27), each checked for safety. Vendor-only packs (such as Microsoft's Azure skills) are left out, and a repo needs at least 1K GitHub stars so install counts can't be gamed.",
+  "claude_board_note": "The most-installed Claude skills and plugins, counted on skills.sh (Dec 11), each checked for safety. Vendor-only packs (such as Microsoft's Azure skills) are left out, and a repo needs at least 1K GitHub stars so install counts can't be gamed.",
   "claude_board": [
     {
       "repo": "mattpocock/skills",
       "name": "mattpocock/skills",
-      "installs_label": "34.7M installs · 56 skills",
+      "installs_label": "36.5M installs · 57 skills",
       "url": "https://skills.sh/mattpocock/skills",
       "oneliner": "Matt Pocock's everyday engineering skills for AI agents: planning, reviews, debugging and more."
     },
     {
       "repo": "heygen-com/hyperframes",
       "name": "HyperFrames",
-      "installs_label": "18.6M installs · 54 skills",
+      "installs_label": "19.8M installs · 54 skills",
       "url": "https://skills.sh/heygen-com/hyperframes",
       "oneliner": "Your AI writes a web page, and HyperFrames turns it into a video."
     },
     {
-      "repo": "coreyhaines31/marketingskills",
-      "name": "Marketing Skills",
-      "installs_label": "6.9M installs · 53 skills",
-      "url": "https://skills.sh/coreyhaines31/marketingskills",
-      "oneliner": "53 marketing playbooks that turn Claude Code into a conversion, SEO and analytics team."
-    },
-    {
       "repo": "remotion-dev/skills",
       "name": "remotion skills",
-      "installs_label": "5.8M installs · 16 skills",
+      "installs_label": "7.5M installs · 17 skills",
       "url": "https://skills.sh/remotion-dev/skills",
       "oneliner": "Official skills for making videos with code, using Remotion."
+    },
+    {
+      "repo": "coreyhaines31/marketingskills",
+      "name": "Marketing Skills",
+      "installs_label": "7.4M installs · 73 skills",
+      "url": "https://skills.sh/coreyhaines31/marketingskills",
+      "oneliner": "73 marketing playbooks that turn Claude Code into a conversion, SEO and analytics team."
     },
     {
       "repo": "Leonxlnx/taste-skill",
@@ -278,35 +278,35 @@
     {
       "repo": "JuliusBrussee/caveman",
       "name": "caveman",
-      "installs_label": "5.2M installs · 25 skills",
+      "installs_label": "5.5M installs · 25 skills",
       "url": "https://skills.sh/JuliusBrussee/caveman",
       "oneliner": "Makes your AI answer in short, blunt sentences to save money on tokens."
     },
     {
-      "repo": "vercel-labs/skills",
-      "name": "skills (find-skills)",
-      "installs_label": "4.6M installs · 3 skills",
-      "url": "https://skills.sh/vercel-labs/skills",
-      "oneliner": "The npx skills tool: finds and installs skills for your AI agent."
-    },
-    {
       "repo": "emilkowalski/skills",
       "name": "emilkowalski/skills",
-      "installs_label": "4.1M installs · 20 skills",
+      "installs_label": "4.8M installs · 22 skills",
       "url": "https://skills.sh/emilkowalski/skills",
       "oneliner": "Design engineering and animation skills: review, improve and choreograph UI animations."
     },
     {
+      "repo": "vercel-labs/skills",
+      "name": "skills (find-skills)",
+      "installs_label": "4.8M installs · 3 skills",
+      "url": "https://skills.sh/vercel-labs/skills",
+      "oneliner": "The npx skills tool: finds and installs skills for your AI agent."
+    },
+    {
       "repo": "obra/superpowers",
       "name": "superpowers",
-      "installs_label": "4.1M installs · 15 skills",
+      "installs_label": "4.4M installs · 15 skills",
       "url": "https://skills.sh/obra/superpowers",
       "oneliner": "Teaches coding agents to plan, test and debug like a careful senior engineer."
     },
     {
       "repo": "anthropics/skills",
       "name": "anthropics/skills",
-      "installs_label": "4.0M installs · 21 skills",
+      "installs_label": "4.2M installs · 21 skills",
       "url": "https://skills.sh/anthropics/skills",
       "oneliner": "Anthropic's official skills for Claude: documents, slides, design and more."
     }

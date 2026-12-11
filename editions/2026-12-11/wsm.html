@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WSM: Run Mac apps in their own windows on a Windows PC - no Mac required. | Repo Radar</title>
+<meta name="description" content="Opens macOS apps like Safari, Xcode and GarageBand right on your Windows desktop, each in its own resizable window with shared clipboard and drag-and-drop.">
+<meta property="og:title" content="WSM: Run Mac apps in their own windows on a Windows PC - no Mac required. | Repo Radar">
+<meta property="og:description" content="Opens macOS apps like Safari, Xcode and GarageBand right on your Windows desktop, each in its own resizable window with shared clipboard and drag-and-drop.">
+<meta property="og:image" content="https://repo-radar-weekly.vercel.app/assets/shots/wsm-safari.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='6' y='10' width='40' height='40' rx='3' fill='%23f7e38a' transform='rotate(-6 26 30)'/%3E%3Crect x='20' y='16' width='38' height='38' rx='3' fill='%23bfe8c9' transform='rotate(5 39 35)'/%3E%3Cpath d='M18 36c8-2 16-2 26 0' stroke='%232f3350' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;1,400&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Shantell+Sans:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="../../assets/radar.css">
+<script src="../../assets/radar.js" defer></script>
+</head>
+<body>
+<div class="wrap"><header class="topbar">
+  <a class="brand" href="../../index.html">Repo <span>Radar</span></a>
+  <nav aria-label="Site"><a href="../../index.html">This week's 10</a><a href="../../index.html#categories">Categories</a><a href="../../archive.html">Archive</a><a href="../../lookup.html">Look up a repo</a></nav>
+</header><p class="crumb">Edition 018 &middot; Week of December 11, 2026</p></div>
+<main class="wrap">
+<section class="answer" aria-labelledby="name">
+  <div>
+    <div class="kicker"><span class="rank-tag">#3 this week</span><span class="repo-id">mxhm11cr/WSM</span></div>
+    <h1 id="name">WSM</h1>
+    <p class="tagline">Run Mac apps in their own windows on a Windows PC - no Mac required.</p>
+    <p class="sentence">Opens macOS apps like Safari, Xcode and GarageBand right on your Windows desktop, each in its own resizable window with shared clipboard and drag-and-drop.</p>
+    <div class="chips">
+      <span class="chip fit-you"><span class="dot" aria-hidden="true"></span>Use it yourself</span>
+      <span class="chip replaces">Replaces: Buying a second computer just to run one Mac app</span>
+      
+    </div>
+    <div class="actions"><a class="btn" href="https://github.com/mxhm11cr/WSM#demo-videos" rel="noopener">See it work <span class="arrow" aria-hidden="true">&#8599;</span></a><a class="btn quiet" href="https://github.com/mxhm11cr/WSM" rel="noopener">GitHub</a><span class="no-site">No website yet: the GitHub page is its home.</span></div>
+  </div>
+  <figure class="pinned">
+    <img src="../../assets/shots/wsm-safari.png" alt="Safari showing apple.com running inside a WSM window on a Windows desktop, with macOS traffic-light buttons visible and the Windows taskbar at the bottom" width="1919" height="1079" loading="eager">
+    <figcaption>Safari on Windows - the macOS window sits right alongside Windows apps</figcaption>
+  </figure>
+</section>
+<div class="vitals" aria-label="At a glance">
+  <div class="vital"><span class="v-label">Popularity</span><span class="v-big">7K</span><span class="v-note">GitHub stars, <b>7K stars in 9 days</b></span><svg viewBox="0 0 100 32" preserveAspectRatio="none" aria-hidden="true"><path d="M0.0 30.0 L100.0 4.0" fill="none" stroke="var(--green-ink)" stroke-width="2.5" vector-effect="non-scaling-stroke" stroke-linecap="round"/></svg></div>
+  <div class="vital"><span class="v-label">Buzz</span><span class="v-big">5</span><span class="v-note">independent write-ups and threads we found. Biggest: <b>153 points on Hacker News</b>. <a href="#who">See them</a></span></div>
+  <div class="vital"><span class="v-label">Effort to try</span><span class="v-big" style="font-size:1.25rem">About an hour</span><div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class=""></i></div></div>
+  <div class="vital safe"><span class="v-label">Safety check</span><span class="v-big">Passed</span><span class="v-note">Checked Dec 11: no open security issues</span></div>
+</div>
+<section class="q" id="how" aria-labelledby="how-h"><header><span class="q-num">1</span><h2 id="how-h">How does it work?</h2></header><div class="board"><div class="headline"><div class="note problem"><span class="role">Your problem</span><p class="say">You need one Mac app but you don't have a Mac</p></div></div>
+<div class="flow"><div class="note trigger"><span class="role">When it kicks in</span><p class="say">Open WSM on your Windows PC and pick an app from the library</p><p class="eg">Click the WSM icon, choose Safari from the 38 built-in macOS apps</p></div><div class="note input"><span class="role">You give it</span><p class="say">The Mac app you want to run, or a .dmg/.pkg file you downloaded</p><p class="eg">Pick Xcode from the library, or drag in a .dmg installer</p></div><div class="note does"><span class="role">It does</span><p class="say">WSM manages a hidden macOS system and streams each app to its own window</p><ol class="steps-in"><li>On first run, downloads macOS directly from Apple and sets it up (about 40-60 minutes)</li><li>Launches the macOS system in the background with hardware acceleration (a virtual graphics card that translates Mac graphics calls to your PC's GPU)</li><li>Streams each Mac app at about 60 frames per second into its own Windows window, with shared clipboard and file access</li></ol></div><div class="note result"><span class="role">You get</span><p class="say">Mac apps appear on your Windows desktop like native apps</p><ul class="outputs"><li><b>A Mac app in its own resizable window</b><span>Safari browsing apple.com on a Windows desktop, with the Windows taskbar visible underneath</span></li><li><b>Desktop integration</b><span>Taskbar icons, Start Menu shortcuts, clipboard sharing and file drag-and-drop between Mac and Windows apps</span></li><li><b>Developer tools on Windows</b><span>Xcode and iOS Simulator running on a Windows PC with 16 GB RAM</span></li></ul></div></div>
+</div>
+<p class="legend" aria-hidden="true"><span class="l-problem">the problem</span><span class="l-how">how it works</span><span class="l-result">what you get</span><span class="l-watch">watch out</span></p></section>
+<section class="q" id="changes" aria-labelledby="changes-h"><header><span class="q-num">2</span><h2 id="changes-h">What changes for me?</h2></header><div class="ba">
+  <div class="before"><h3>Without it</h3><ul><li>To run a Mac-only app, you need to buy a Mac or borrow one</li><li>iOS developers on Windows have to maintain a separate Mac for Xcode and Simulator</li><li>No way to try macOS apps before committing to Apple hardware</li></ul></div>
+  <div class="after"><h3>With it</h3><ul><li>Mac apps open in their own windows on your existing Windows PC</li><li>Xcode and iOS Simulator run on Windows - no second machine needed</li><li>38 built-in macOS apps available immediately, with support for installing more from .dmg files</li></ul></div>
+</div></section>
+<section class="q" id="try" aria-labelledby="try-h"><header><span class="q-num">3</span><h2 id="try-h">How hard is it to try?</h2></header><div class="try">
+  <div class="effort">
+    <h3 style="font-size:1.125rem">Effort</h3>
+    <div class="levels" role="img" aria-label="Effort: About an hour"><span class="">5 minutes</span><span class="on">About an hour</span><span class="">Needs a developer</span></div>
+    <ol class="steps"><li>Download <a href="https://github.com/mxhm11cr/WSM/releases/latest" rel="noopener">WSM-Setup-0.2.7.exe from the Releases page</a> and run the installer</li><li>Launch WSM and follow the <a href="https://github.com/mxhm11cr/WSM#setup" rel="noopener">setup wizard</a> - it fetches macOS from Apple (about 40-60 minutes on an SSD with virtualization enabled)</li><li>Pick a Mac app from the built-in library of 38 apps (Safari, GarageBand, Pages and more) and run it in its own window</li></ol>
+  </div>
+  <div class="try-side">
+    <div class="footprint"><h3>What it takes on your computer</h3><dl>
+    <div><dt>Space on disk</dt><dd>Installer is a small .exe download; the macOS runtime it fetches takes about 20 GB on disk</dd></div>
+    <div><dt>Memory while it runs</dt><dd>6 GB RAM minimum, 16 GB recommended for Xcode and iOS Simulator. The macOS VM uses about 4-8 GB while running and returns memory when idle.</dd></div>
+    <div><dt>Runs on</dt><dd>Windows 10 (21H2 or newer) or Windows 11 on Intel/AMD x64. ARM64 PCs work through emulation but are slower. Needs a Vulkan-capable GPU and virtualization enabled in BIOS. SSD recommended.</dd></div>
+  </dl><a class="src" href="https://github.com/mxhm11cr/WSM#requirements" rel="noopener">Source: WSM README - Requirements</a></div>
+    <div class="paste">
+      <p>Paste this into Claude Code. It runs your safety scan first, then a 10-minute test.</p>
+      <pre id="paste-wsm">/skillspector https://github.com/mxhm11cr/WSM
+Note: WSM is a Windows desktop app. Download WSM-Setup-0.2.7.exe from the Releases page, install it, run the setup wizard, then try Safari or GarageBand from the app library.</pre>
+      <button class="copy" type="button" data-copy="paste-wsm">Copy the prompt</button>
+    </div>
+  </div>
+</div></section>
+<section class="q" id="should" aria-labelledby="should-h"><header><span class="q-num">4</span><h2 id="should-h">Should I?</h2></header><div class="should">
+  <div class="yes"><h3>Great if you...</h3><ul><li>Windows users who need one or two Mac-only apps without buying a Mac</li><li>iOS developers on Windows who want Xcode and Simulator on their existing PC</li><li>Anyone curious about macOS who wants to try it without new hardware</li></ul></div>
+  <div class="no"><h3>Skip it if...</h3><ul><li>You already have a Mac - this solves a problem you don't have</li><li>You need Apple silicon-only apps - WSM runs an Intel macOS, so arm64-only software won't open</li><li>Your PC has less than 8 GB RAM or no SSD - setup will be very slow and the experience cramped</li></ul></div>
+</div>
+<div class="alts"><h3>Instead, you could look at</h3><ul><li><a href="https://www.parallels.com/" rel="noopener"><b>Parallels Desktop</b></a><span>Runs Windows on Mac (the other direction) with polished integration, but costs $100+/year</span></li><li><a href="https://mac.getutm.app/" rel="noopener"><b>UTM</b></a><span>Free Mac app for running other operating systems in a VM, including Windows on Apple silicon</span></li><li><a href="https://www.virtualbox.org/" rel="noopener"><b>VirtualBox</b></a><span>Free, well-known VM software that can run macOS on Windows, but without WSM's per-app windowing</span></li></ul></div></section>
+<section class="q" id="safe" aria-labelledby="safe-h"><header><span class="q-num">5</span><h2 id="safe-h">Is it safe?</h2></header><div class="safety">
+  <div>
+    <span class="stamp pass">PASSED</span>
+    <ul class="checks">
+      <li><div><b>Security advisories: 0</b><span><a href="https://github.com/mxhm11cr/WSM/security/advisories" rel="noopener">GitHub's advisory list</a>, checked Dec 11</span></div></li>
+      <li><div><b>Searches for CVEs, vulnerabilities, malware and scams</b><span>20 results read, including the national CVE database: nothing found</span></div></li>
+      <li class="flag"><div><b>Are the stars earned?</b><span>7K stars, 4 contributors, 26 commits. Flag: 7044 stars on only 26 commit(s)</span></div></li>
+    </ul>
+    <p class="lede" style="margin:var(--s-4) 0 0">Activity flag only: 7044 stars on 26 commits. Repo is 9 days old, still in initial development. No advisories, no CVEs, no security concerns. High star-to-commit ratio is expected for a new viral project.</p>
+  </div>
+  <div><h3 style="font-size:1.125rem;margin-bottom:var(--s-3)">Watch out for</h3><ul class="watch"><li><b>Still in development.</b> The developer says WSM is 'not yet fully stable or a finished product.' Expect bugs and missing features.</li><li><b>Unsigned installer.</b> Windows SmartScreen and some antivirus tools may flag the .exe because it is not code-signed. The developer acknowledges this in the README.</li><li><b>Apple licensing.</b> Apple only licenses macOS for Apple-branded hardware. WSM downloads macOS from Apple's servers, but running it on non-Apple hardware may violate Apple's terms of service.</li><li><b>No Apple silicon apps.</b> The macOS VM runs on emulated Intel hardware, so apps that require Apple's M-series chips will not work.</li></ul></div>
+</div></section>
+<section class="q" id="who" aria-labelledby="who-h"><header><span class="q-num">6</span><h2 id="who-h">Who's using it, and for what?</h2></header><p class="lede">WSM is 9 days old, so real-world use reports are still early.</p><ol class="uses">
+  <li class="use"><span class="who-mark long" aria-hidden="true">181.7 FPS</span><div><h3>Fabio Akita (AkitaOnRails)</h3><p>Forked WSM into a Linux version (WSML) and tested Safari, Mac App Store, and the Affinity design suite running in Wayland windows on Linux</p><p class="result">Affinity ran with GPU acceleration via Metal-to-Vulkan translation; Xcode blocked on Apple's hardware-identity checks for code signing</p><a class="src" href="https://akitaonrails.com/en/2026/12/03/running-macos-apps-on-windows-and-linux/" rel="noopener">Running macOS Apps on Windows and Linux, Dec 3</a></div></li></ol>
+<div class="talk"><h3>Who's talking about it</h3>
+  <ul class="wall"><li class=""><span class="plat">Hacker News</span><a href="https://news.ycombinator.com/item?id=50778583" rel="noopener">Windows Subsystem for macOS</a><span class="meta">153 points - Dec 2026</span></li><li class=""><span class="plat">iThinkDifferent</span><a href="https://www.ithinkdiff.com/wsm-run-mac-apps-on-windows/" rel="noopener">WSM Lets You Run Mac Apps Like Xcode and Safari on Windows</a><span class="meta">Usman Hussain - Dec 7, 2026</span></li><li class=""><span class="plat">AkitaOnRails</span><a href="https://akitaonrails.com/en/2026/12/03/running-macos-apps-on-windows-and-linux/" rel="noopener">Running macOS Apps on Windows and Linux</a><span class="meta">Fabio Akita - Dec 3, 2026</span></li><li class=""><span class="plat">Tecnoblog</span><a href="https://tecnoblog.net/noticias/ferramenta-roda-apps-do-mac-em-janelas-do-windows/" rel="noopener">Ferramenta roda apps do Mac em janelas do Windows</a><span class="meta">Dec 2026</span></li><li class=""><span class="plat">BornCity</span><a href="https://borncity.com/news/wsm-0-2-6-leminos-bringt-38-mac-apps-als-fenster-auf-den-windows-desktop/" rel="noopener">WSM 0.2.6: Leminos bringt 38 Mac-Apps als Fenster auf den Windows-Desktop</a><span class="meta">Dec 2026</span></li></ul>
+  
+</div></section>
+<section class="sources" aria-labelledby="src-h"><h2 id="src-h">Sources</h2><ol><li><a href="https://github.com/mxhm11cr/WSM" rel="noopener">WSM GitHub repository</a>, Dec 11</li><li><a href="https://github.com/mxhm11cr/WSM/releases" rel="noopener">WSM Releases page</a>, Dec 10</li><li><a href="https://news.ycombinator.com/item?id=50778583" rel="noopener">Hacker News discussion</a></li><li><a href="https://www.ithinkdiff.com/wsm-run-mac-apps-on-windows/" rel="noopener">iThinkDifferent - WSM Lets You Run Mac Apps Like Xcode and Safari on Windows</a>, Dec 7</li><li><a href="https://akitaonrails.com/en/2026/12/03/running-macos-apps-on-windows-and-linux/" rel="noopener">AkitaOnRails - Running macOS Apps on Windows and Linux</a>, Dec 3</li></ol></section>
+<footer class="site-foot"><span>Repo Radar &middot; Edition 018 &middot; December 11, 2026</span><a href="./">&larr; Back to this week's 10</a></footer>
+</main>
+</body>
+</html>

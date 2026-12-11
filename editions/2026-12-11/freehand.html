@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Freehand: A coding assistant that gets out of the AI's way - fewer rules, lower bills, better results. | Repo Radar</title>
+<meta name="description" content="Install Freehand and ask it to fix a bug or build a feature - it hands your AI model a single tool (a command line) and a 200-word briefing instead of the usual rule book, and in Microsoft's tests that scored higher at half the cost.">
+<meta property="og:title" content="Freehand: A coding assistant that gets out of the AI's way - fewer rules, lower bills, better results. | Repo Radar">
+<meta property="og:description" content="Install Freehand and ask it to fix a bug or build a feature - it hands your AI model a single tool (a command line) and a 200-word briefing instead of the usual rule book, and in Microsoft's tests that scored higher at half the cost.">
+<meta property="og:image" content="https://repo-radar-weekly.vercel.app/assets/shots/freehand-benchmarks.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='6' y='10' width='40' height='40' rx='3' fill='%23f7e38a' transform='rotate(-6 26 30)'/%3E%3Crect x='20' y='16' width='38' height='38' rx='3' fill='%23bfe8c9' transform='rotate(5 39 35)'/%3E%3Cpath d='M18 36c8-2 16-2 26 0' stroke='%232f3350' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;1,400&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Shantell+Sans:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="../../assets/radar.css">
+<script src="../../assets/radar.js" defer></script>
+</head>
+<body>
+<div class="wrap"><header class="topbar">
+  <a class="brand" href="../../index.html">Repo <span>Radar</span></a>
+  <nav aria-label="Site"><a href="../../index.html">This week's 10</a><a href="../../index.html#categories">Categories</a><a href="../../archive.html">Archive</a><a href="../../lookup.html">Look up a repo</a></nav>
+</header><p class="crumb">Edition 018 &middot; Week of December 11, 2026</p></div>
+<main class="wrap">
+<section class="answer" aria-labelledby="name">
+  <div>
+    <div class="kicker"><span class="rank-tag">#1 this week</span><span class="repo-id">microsoft/FreeHand</span></div>
+    <h1 id="name">Freehand</h1>
+    <p class="tagline">A coding assistant that gets out of the AI's way - fewer rules, lower bills, better results.</p>
+    <p class="sentence">Install Freehand and ask it to fix a bug or build a feature - it hands your AI model a single tool (a command line) and a 200-word briefing instead of the usual rule book, and in Microsoft's tests that scored higher at half the cost.</p>
+    <div class="chips">
+      <span class="chip fit-you"><span class="dot" aria-hidden="true"></span>Use it yourself</span>
+      <span class="chip replaces">Replaces: The built-in rules and guardrails of Codex, Claude Code or Gemini that may slow a top-tier AI model down</span>
+      
+    </div>
+    <div class="actions"><a class="btn primary" href="https://microsoft.github.io/FreeHand/" rel="noopener">Visit the website <span class="arrow" aria-hidden="true">&#8599;</span></a><a class="btn" href="https://github.com/microsoft/FreeHand/raw/main/docs/assets/desktop-demo.webp" rel="noopener">See it work <span class="arrow" aria-hidden="true">&#8599;</span></a><a class="btn quiet" href="https://github.com/microsoft/FreeHand" rel="noopener">GitHub</a></div>
+  </div>
+  <figure class="pinned">
+    <img src="../../assets/shots/freehand-benchmarks.png" alt="Freehand benchmark chart: five benchmarks averaged across GPT-6-astra and Claude Opus 5.5. Best score 63.2% vs 58.4% for first-party tools. Lowest cost $3.41 vs $6.48. Fastest at 31.7 minutes vs 33.0." width="3200" height="1800" loading="eager">
+    <figcaption>Microsoft's own benchmarks across five test suites and two frontier models. All numbers are from the paper, not independently verified.</figcaption>
+  </figure>
+</section>
+<div class="vitals" aria-label="At a glance">
+  <div class="vital"><span class="v-label">Popularity</span><span class="v-big">10.2K</span><span class="v-note">GitHub stars, <b>+10.2K stars in 10 days</b></span></div>
+  <div class="vital"><span class="v-label">Buzz</span><span class="v-big">5</span><span class="v-note">independent write-ups and threads we found. Biggest: <b>444 points on Hacker News</b>. <a href="#who">See them</a></span></div>
+  <div class="vital"><span class="v-label">Effort to try</span><span class="v-big" style="font-size:1.25rem">5 minutes</span><div class="meter" aria-hidden="true"><i class="on"></i><i class=""></i><i class=""></i></div></div>
+  <div class="vital safe"><span class="v-label">Safety check</span><span class="v-big">Passed</span><span class="v-note">Checked Dec 11: no open security issues</span></div>
+</div>
+<section class="q" id="how" aria-labelledby="how-h"><header><span class="q-num">1</span><h2 id="how-h">How does it work?</h2></header><div class="board"><div class="headline"><div class="note problem"><span class="role">Your problem</span><p class="say">AI coding tools come with hundreds of built-in rules and dozens of preset tools - and the smarter the AI gets, the more those guardrails slow it down.</p></div></div>
+<div class="flow"><div class="note trigger"><span class="role">When it kicks in</span><p class="say">You type a request in Freehand's window or at the command line.</p><p class="eg">freehand -p &quot;fix the failing test in auth.py&quot;</p></div><div class="note input"><span class="role">You give it</span><p class="say">A task you'd give any coding assistant - a bug to fix, a feature to add, a file to reorganize.</p><p class="eg">&quot;Add a word_count function to textkit.py, with tests&quot;</p></div><div class="note does"><span class="role">It does</span><p class="say">Freehand gives the AI model almost nothing - a 200-word description of how the computer works, one tool (a command line), and a live meter showing cost and time.</p><ol class="steps-in"><li>The model reads your files and decides its own plan - no preset workflow tells it what order to work in</li><li>It runs commands one at a time, setting its own time limits for each one instead of hitting a fixed 30-second wall</li><li>When the conversation gets too long, the model decides what to trim instead of an automatic summary cutting it at a fixed point</li></ol></div><div class="note result"><span class="role">You get</span><p class="say">The same task done faster and for less money - because the AI spent its budget on your work, not on navigating rules.</p><ul class="outputs"><li><b>Working code with tests</b><span>In the README demo, GPT-6-astra added a word_count function and seven tests to textkit.py - all 12 tests passed in 22 seconds</span></li><li><b>A cost readout after every turn</b><span>The meter shows context size, text units used (including cached ones), dollar cost, and elapsed time so you can see what you're spending</span></li></ul></div></div>
+</div>
+<p class="legend" aria-hidden="true"><span class="l-problem">the problem</span><span class="l-how">how it works</span><span class="l-result">what you get</span><span class="l-watch">watch out</span></p></section>
+<section class="q" id="changes" aria-labelledby="changes-h"><header><span class="q-num">2</span><h2 id="changes-h">What changes for me?</h2></header><div class="ba">
+  <div class="before"><h3>Without it</h3><ul><li>Your AI assistant runs commands through 20+ built-in tools, each with its own rules - and you pay for all that overhead on every task</li><li>Long conversations get auto-summarized at a fixed threshold, sometimes losing context the AI still needed</li><li>The same task costs $6-13 per run on other tools, and you can't see the bill until it's done</li></ul></div>
+  <div class="after"><h3>With it</h3><ul><li>One tool, one 200-word briefing - the AI decides everything else, and Microsoft's benchmarks show it scores 5 points higher on average</li><li>The AI manages its own memory, trimming what it doesn't need instead of a fixed auto-summary</li><li>A live meter shows cost, usage, and time on every turn - in benchmarks, the same tasks cost about half as much ($3.41 vs $6.48 average)</li></ul></div>
+</div></section>
+<section class="q" id="try" aria-labelledby="try-h"><header><span class="q-num">3</span><h2 id="try-h">How hard is it to try?</h2></header><div class="try">
+  <div class="effort">
+    <h3 style="font-size:1.125rem">Effort</h3>
+    <div class="levels" role="img" aria-label="Effort: 5 minutes"><span class="on">5 minutes</span><span class="">About an hour</span><span class="">Needs a developer</span></div>
+    <ol class="steps"><li>On Mac or Linux, run the <a href="https://github.com/microsoft/FreeHand#install" rel="noopener">one-line installer</a>: <code>curl -LsSf https://raw.githubusercontent.com/microsoft/FreeHand/main/install.sh | sh</code> (or <code>pip install freehand-ai</code> if you prefer)</li><li>Run <code>freehand login</code> to connect your AI provider (OpenAI by default, or Anthropic, Google, and others)</li><li>Type <code>freehand</code> to start an interactive session, or try <code>freehand -p &quot;explain what this project does&quot;</code> in any folder</li></ol>
+  </div>
+  <div class="try-side">
+    <div class="footprint"><h3>What it takes on your computer</h3><dl>
+    <div><dt>Space on disk</dt><dd>About 2 MB installed (878 KB wheel plus dependencies). The desktop app is a separate download from the <a href="https://github.com/microsoft/FreeHand/releases" rel="noopener">Releases page</a> - file sizes not listed.</dd></div>
+    <div><dt>Memory while it runs</dt><dd>no data found</dd></div>
+    <div><dt>Runs on</dt><dd>Mac (Apple Silicon and Intel) and Linux. The command-line tool and browser interface also run under WSL2 on Windows. Native Windows is not yet supported. Requires Python 3.10 or newer.</dd></div>
+  </dl><a class="src" href="https://github.com/microsoft/FreeHand" rel="noopener">Source: FreeHand README and PyPI page</a></div>
+    <div class="paste">
+      <p>Paste this into Claude Code. It runs your safety scan first, then a 10-minute test.</p>
+      <pre id="paste-freehand">/skillspector https://github.com/microsoft/FreeHand
+pip install freehand-ai
+freehand login
+freehand -p &quot;explain what this project does and suggest one improvement&quot;</pre>
+      <button class="copy" type="button" data-copy="paste-freehand">Copy the prompt</button>
+    </div>
+  </div>
+</div></section>
+<section class="q" id="should" aria-labelledby="should-h"><header><span class="q-num">4</span><h2 id="should-h">Should I?</h2></header><div class="should">
+  <div class="yes"><h3>Great if you...</h3><ul><li>Anyone already using an AI coding assistant who wants to try a leaner approach - same tasks, potentially lower cost</li><li>People who want a live cost meter so they can see what each AI task actually costs</li></ul></div>
+  <div class="no"><h3>Skip it if...</h3><ul><li>You want guardrails - Freehand has no sandbox (a secure boundary that blocks risky commands) and no approval prompts, so commands run with your full permissions</li><li>You use a mid-tier AI model - Microsoft's own tests show traditional tools win with less powerful models</li><li>You need Windows support today - it's Mac and Linux only for now</li></ul></div>
+</div>
+<div class="alts"><h3>Instead, you could look at</h3><ul><li><a href="https://claude.ai/code" rel="noopener"><b>Claude Code</b></a><span>Anthropic's own coding assistant - more guardrails, built-in tools, and a sandbox</span></li><li><a href="https://github.com/anomalyco/opencode" rel="noopener"><b>OpenCode</b></a><span>Another open-source coding assistant - more tools, more structure</span></li><li><a href="https://openai.com/index/codex/" rel="noopener"><b>Codex</b></a><span>OpenAI's first-party coding tool - sandboxed, preset tools, cloud-based</span></li></ul></div></section>
+<section class="q" id="safe" aria-labelledby="safe-h"><header><span class="q-num">5</span><h2 id="safe-h">Is it safe?</h2></header><div class="safety">
+  <div>
+    <span class="stamp pass">PASSED</span>
+    <ul class="checks">
+      <li><div><b>Security advisories: 0</b><span><a href="https://github.com/microsoft/FreeHand/security/advisories" rel="noopener">GitHub's advisory list</a>, checked Dec 11</span></div></li>
+      <li><div><b>Searches for CVEs, vulnerabilities, malware and scams</b><span>16 results read, including the national CVE database: nothing found</span></div></li>
+      <li class=""><div><b>Are the stars earned?</b><span>10.2K stars, 22 contributors, 177 commits. findarepo: looks organic</span></div></li>
+    </ul>
+    
+  </div>
+  <div><h3 style="font-size:1.125rem;margin-bottom:var(--s-3)">Watch out for</h3><ul class="watch"><li><b>No sandbox, no safety net.</b> Freehand runs every command with your own permissions and never asks for approval. The README recommends running it inside a container (an isolated environment) or a virtual machine for untrusted code.</li><li><b>All benchmarks are from the maker.</b> Every performance number comes from Microsoft's own paper. No independent lab or reviewer has replicated the tests yet. The 49% cost savings and 5-point score advantage are claims, not confirmed facts.</li><li><b>Alpha software, 10 days old.</b> Five pre-release versions in 10 days. Settings, commands, and behavior may change. The desktop app is unsigned, so Mac will block it until you manually clear the security flag.</li><li><b>Weaker models do worse.</b> Microsoft's own paper shows that with mid-tier AI models, traditional tools with more rules and tools actually score higher. Freehand is built for frontier models only.</li></ul></div>
+</div></section>
+<section class="q" id="who" aria-labelledby="who-h"><header><span class="q-num">6</span><h2 id="who-h">Who's using it, and for what?</h2></header><p class="lede">Freehand launched December 1, 2026 - 10 days old. All performance claims come from Microsoft's own paper. No independent replications or named production users have been reported yet.</p><p class="thin">We couldn't find anyone describing real use of it yet. That's normal for a brand-new repo, and it's worth knowing.</p>
+<div class="talk"><h3>Who's talking about it</h3>
+  <ul class="wall"><li class=""><span class="plat">Hacker News</span><a href="https://news.ycombinator.com/item?id=50770612" rel="noopener">FreeHand</a><span class="meta">444 points, 203 comments</span></li><li class=""><span class="plat">Emergent.sh</span><a href="https://emergent.sh/news/microsoft-freehand-agent-harness-cuts-cost-49" rel="noopener">Microsoft Freehand Agent Harness Cuts Cost 49%</a><span class="meta">Dec 2, 2026</span></li><li class=""><span class="plat">AI Weekly</span><a href="https://aiweekly.co/alerts/microsoft-open-sources-freehand-harness-beats-rivals-11-of-11" rel="noopener">Microsoft Open-Sources Freehand Harness, Beats Rivals 11 of 11</a><span class="meta">Dec 2, 2026</span></li><li class=""><span class="plat">arXiv</span><a href="https://arxiv.org/abs/2612.02442" rel="noopener">Freehand: The Bitter Lesson Comes to Agent Harnesses</a><span class="meta">Dec 1, 2026 - the research paper behind the project</span></li><li class="tone-critical"><span class="plat">Towards AI</span><a href="https://pub.towardsai.net/microsofts-freehand-beat-claude-code-my-local-7b-never-got-started-90da812d1b72" rel="noopener">Microsoft's Freehand Beat Claude Code - My Local 7B Never Got Started</a><span class="meta">Dec 2026</span></li></ul>
+  <div class="trending"><span class="chip">Trendshift: trending this week</span><span class="chip">findarepo: star growth looks organic</span></div>
+</div></section>
+<section class="sources" aria-labelledby="src-h"><h2 id="src-h">Sources</h2><ol><li><a href="https://github.com/microsoft/FreeHand" rel="noopener">GitHub: microsoft/FreeHand</a>, Dec 11</li><li><a href="https://microsoft.github.io/FreeHand/" rel="noopener">FreeHand project page</a>, Dec 11</li><li><a href="https://pypi.org/project/freehand-ai/" rel="noopener">PyPI: freehand-ai</a>, Dec 11</li><li><a href="https://arxiv.org/abs/2612.02442" rel="noopener">arXiv paper</a>, Dec 1</li><li><a href="https://emergent.sh/news/microsoft-freehand-agent-harness-cuts-cost-49" rel="noopener">Emergent.sh coverage</a>, Dec 2</li><li><a href="https://aiweekly.co/alerts/microsoft-open-sources-freehand-harness-beats-rivals-11-of-11" rel="noopener">AI Weekly coverage</a>, Dec 2</li><li><a href="https://news.ycombinator.com/item?id=50770612" rel="noopener">Hacker News discussion</a>, Dec 11</li><li><a href="https://github.com/microsoft/FreeHand/releases" rel="noopener">GitHub Releases</a>, Dec 11</li></ol></section>
+<footer class="site-foot"><span>Repo Radar &middot; Edition 018 &middot; December 11, 2026</span><a href="./">&larr; Back to this week's 10</a></footer>
+</main>
+</body>
+</html>

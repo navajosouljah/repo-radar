@@ -1,0 +1,147 @@
+{
+  "repo": "baidu/Unlimited-SVG",
+  "name": "Unlimited-SVG",
+  "tagline": "An AI model that redraws any image as an editable, layered SVG file you can open in a design tool.",
+  "sentence": "Hand it a photo, a diagram, or a chart, and it traces the whole thing into clean SVG (a scalable format, like a blueprint that can be resized without getting blurry) - so you can edit every shape, line, and label in Figma, Illustrator, or any design app.",
+  "fit": "developers",
+  "links": {
+    "website": "https://Unlimited-SVG.github.io",
+    "demo": "https://huggingface.co/spaces/akhaliq/Unlimited-SVG-ZeroGPU",
+    "docs": "https://github.com/baidu/Unlimited-SVG"
+  },
+  "board": [
+    {
+      "role": "problem",
+      "say": "You have a photo, chart, or diagram you need as editable scalable art (resizable graphics where every shape is a separate piece), but tracing it by hand takes hours."
+    },
+    {
+      "role": "trigger",
+      "say": "You run a Python script with the path to your image.",
+      "eg": "python infer_hf.py --image product-photo.png"
+    },
+    {
+      "role": "input",
+      "say": "Any image up to 2048 by 2048 pixels - a photo, a CAD drawing, a chart, a screenshot.",
+      "eg": "A product photo of a chair, or a flowchart from a whiteboard snapshot"
+    },
+    {
+      "role": "does",
+      "say": "The model compresses the image into a compact code, then a decoder writes SVG stroke by stroke.",
+      "steps": [
+        "A vision encoder (called DeepEncoder) shrinks the image into 1,024 compact pieces that capture fine details like small text and thin lines",
+        "A decoder with 64 specialist sub-models picks the best one for each piece and writes the SVG output",
+        "The output is validated as proper SVG and saved as a file you can open in any design tool"
+      ]
+    },
+    {
+      "role": "result",
+      "say": "A structured SVG file where every shape is a separate, editable layer.",
+      "outputs": [
+        {
+          "what": "An editable SVG of the original image",
+          "eg": "A product photo becomes clean editable paths - each object is its own group, resizable to any size without blur"
+        },
+        {
+          "what": "Preserved fine details",
+          "eg": "Small text on a chart label or thin lines in a CAD drawing come through as editable paths"
+        }
+      ]
+    }
+  ],
+  "before": [
+    "Turning a photo or screenshot into editable, scalable art means hours of manual tracing in Illustrator",
+    "Existing auto-trace tools lose fine text, thin lines, and structural layers",
+    "Resizing a raster image for a large print or a banner means visible blur"
+  ],
+  "after": [
+    "Drop an image in, get a layered SVG in seconds - each shape is its own group, ready to edit",
+    "Fine text and thin lines come through, so diagrams and charts keep their labels",
+    "The SVG scales to any size with no quality loss"
+  ],
+  "uses_note": "Released December 1, 2026 - only 10 days old at this writing, so real-world use cases are still early.",
+  "uses": [],
+  "pulse": {
+    "gain": "+4,795 stars in 10 days since launch",
+    "history": [
+      ["2026-12-11", 4795]
+    ]
+  },
+  "coverage": [
+    {
+      "plat": "Hacker News",
+      "title": "Unlimited SVG Works: Projection of Visual Worlds into SVG-Anything",
+      "url": "https://news.ycombinator.com/item?id=50717499",
+      "meta": "159 points, 15 comments - Dec 1, 2026"
+    },
+    {
+      "plat": "Hacker News",
+      "title": "Baidu's Unlimited SVG generates SVGs from images stroke by stroke",
+      "url": "https://news.ycombinator.com/item?id=50717500",
+      "meta": "54 points, 5 comments - Dec 2, 2026"
+    },
+    {
+      "plat": "Alpha Signal",
+      "title": "Baidu Open-Sources Unlimited-SVG to Turn Any Photo Into Editable Vector Code",
+      "url": "https://alphasignal.ai/repo/baidu-open-sources-unlimited-svg-to-turn-any-photo-into-editable-vector-code",
+      "meta": "Dec 2026"
+    },
+    {
+      "plat": "Digg",
+      "title": "Baidu's Unlimited SVG wants to be more than digital tracing paper",
+      "url": "https://digg.com/ai/cwwhbk8n",
+      "meta": "Dec 2026"
+    }
+  ],
+  "try": {
+    "effort": "developer",
+    "steps": [
+      "Try the [hosted demo on Hugging Face Spaces](https://huggingface.co/spaces/akhaliq/Unlimited-SVG-ZeroGPU) - upload any image and download the SVG",
+      "To run locally: install Python 3.12 and uv, then follow the [setup instructions](https://github.com/baidu/Unlimited-SVG) to create a virtual environment and install dependencies",
+      "Run `python infer_hf.py --image your-image.png` - the [model weights](https://huggingface.co/baidu/Unlimited-SVG) arrive on first run (about 6 GB)"
+    ],
+    "paste": "/skillspector https://github.com/baidu/Unlimited-SVG\nuv venv && source .venv/bin/activate\nuv pip install -r requirements.txt\npython infer_hf.py --image test.png"
+  },
+  "footprint": {
+    "disk": "About 6 GB for model weights (3B parameters in BF16 safetensors format), plus Python dependencies",
+    "memory": "Requires a BF16-capable NVIDIA GPU (graphics card) - no data found on exact RAM requirements",
+    "runs_on": "x86-64 Linux with an NVIDIA GPU and a compatible driver. No Mac or Windows support listed.",
+    "source": {
+      "title": "baidu/Unlimited-SVG README - Requirements",
+      "url": "https://github.com/baidu/Unlimited-SVG"
+    }
+  },
+  "verdict": {
+    "best_for": [
+      "Designers who need to convert photos, charts, or diagrams into editable vector art",
+      "Teams that produce print materials and need images that scale to any size",
+      "Data teams that want to edit and restyle exported charts"
+    ],
+    "skip_if": [
+      "You don't have a Linux machine with an NVIDIA GPU - there's no Mac or Windows version yet",
+      "You need real-time conversion in a production pipeline - the model runs locally and needs GPU memory"
+    ],
+    "alternatives": [
+      {
+        "name": "Adobe Illustrator Image Trace",
+        "url": "https://www.adobe.com/products/illustrator.html",
+        "line": "Built into Illustrator, works on Mac and Windows, but costs a subscription and doesn't preserve structure as well on complex images"
+      },
+      {
+        "name": "Vectorizer.ai",
+        "url": "https://vectorizer.ai",
+        "line": "A hosted service that converts bitmaps to vectors - no GPU needed, but it's not open source"
+      }
+    ]
+  },
+  "watch": [
+    "**Linux and NVIDIA GPU only.** No Mac, Windows, or AMD GPU support is listed. The hosted demo on Hugging Face works in any browser.",
+    "**10 days old.** The model launched December 1, 2026. No benchmarks have been published yet, and the technical report is listed as coming soon.",
+    "**Large download.** The model weights are about 6 GB, and the Python dependencies add more."
+  ],
+  "sources": [
+    {"title": "GitHub: baidu/Unlimited-SVG", "url": "https://github.com/baidu/Unlimited-SVG", "date": "2026-12-11"},
+    {"title": "Hugging Face: baidu/Unlimited-SVG", "url": "https://huggingface.co/baidu/Unlimited-SVG", "date": "2026-12-11"},
+    {"title": "Unlimited-SVG.github.io", "url": "https://Unlimited-SVG.github.io", "date": "2026-12-11"},
+    {"title": "Hacker News discussion", "url": "https://news.ycombinator.com/item?id=50717499", "date": "2026-12-01"}
+  ]
+}

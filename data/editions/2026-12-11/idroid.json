@@ -1,0 +1,196 @@
+{
+  "repo": "tiann/iDroid",
+  "name": "iDroid",
+  "tagline": "An Android app that boots a full iOS system on your phone - no flashing, no root.",
+  "sentence": "Install one APK on your Android phone and it downloads iOS firmware from Apple, then boots iOS to its Home Screen inside a regular app - so you can try iPhone apps without owning an iPhone.",
+  "fit": "you",
+  "links": {
+    "website": "https://idroid.run/",
+    "demo": "https://youtube.com/shorts/Af5EwiU-crM",
+    "docs": "https://github.com/tiann/iDroid/blob/main/KNOWN-ISSUES.md"
+  },
+  "visual": {
+    "src": "assets/shots/idroid-demo.jpg",
+    "width": 1280,
+    "height": 720,
+    "alt": "A top-down iOS game running full-screen on an Android phone, with a hand tapping to interact - shown in iDroid's YouTube demo",
+    "caption": "An iOS game running natively inside iDroid on an Android device"
+  },
+  "board": [
+    {
+      "role": "problem",
+      "say": "You want to try an iPhone app, but you only have an Android phone."
+    },
+    {
+      "role": "trigger",
+      "say": "You open the iDroid app and tap Boot.",
+      "eg": "After a one-time setup that downloads about 11 GB of iOS firmware from Apple"
+    },
+    {
+      "role": "input",
+      "say": "Your Android phone's processor, screen and storage.",
+      "eg": "An arm64 phone with 8 GB RAM and 50 GB free"
+    },
+    {
+      "role": "does",
+      "say": "iDroid replaces Apple's kernel with its own and runs iOS code directly on your phone's ARM chip.",
+      "steps": [
+        "A custom kernel called ikernel intercepts every iOS system call and answers it on Android",
+        "Each iOS process runs as a real Linux process in iDroid's sandbox",
+        "The GPU translates Apple's Metal graphics to Vulkan for up to 120 FPS on supported chips"
+      ]
+    },
+    {
+      "role": "result",
+      "say": "A working iOS Home Screen with apps, touch, gestures and sound - inside an Android app.",
+      "outputs": [
+        {
+          "what": "iOS boots in under a minute",
+          "eg": "Settings, Safari and system apps run; unencrypted .ipa files can be installed"
+        },
+        {
+          "what": "Switch back to Android at any time",
+          "eg": "iOS keeps running in the background; force-stop or uninstall shuts it down"
+        }
+      ]
+    }
+  ],
+  "before": [
+    "Trying an iPhone app means buying an iPhone or borrowing one",
+    "iOS emulators are slow and don't run real apps",
+    "Dual-boot projects require flashing, which wipes your data and voids your warranty"
+  ],
+  "after": [
+    "Install one APK and iOS boots as an app - your Android stays untouched",
+    "Apps run at native speed on your phone's ARM chip, with GPU acceleration on supported hardware",
+    "Uninstalling iDroid removes everything - no trace left"
+  ],
+  "uses_note": "iDroid is 2 days old and still a work in progress. Real-world use reports are limited to the Hacker News launch thread.",
+  "uses": [
+    {
+      "who": "mfkp (Hacker News commenter)",
+      "what": "Tested iDroid on a Snapdragon 8 Elite Gen 5 phone",
+      "result": "Reported decent overall performance with some graphical glitches; swipe gestures and camera did not work",
+      "stat": "517 pts",
+      "source": {
+        "title": "Run iOS 27 as an App on Android - Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50833569",
+        "date": "2026-12-10"
+      }
+    }
+  ],
+  "pulse": {
+    "gain": "6,789 stars in 2 days",
+    "history": [
+      [
+        "2026-12-09",
+        0
+      ],
+      [
+        "2026-12-11",
+        6789
+      ]
+    ],
+    "history_note": "Created December 9, 2026"
+  },
+  "coverage": [
+    {
+      "plat": "Hacker News",
+      "title": "Run iOS 27 as an App on Android",
+      "url": "https://news.ycombinator.com/item?id=50833569",
+      "meta": "517 points, 185 comments - Dec 10, 2026"
+    },
+    {
+      "plat": "iPhones.ru",
+      "title": "Developer releases iDroid app for running iOS 27 on Android smartphones",
+      "url": "https://www.iphones.ru/iNotes/entuziast-vypustil-prilozhenie-idroid-dlya-zapuska-ios-na-android-smartfonah",
+      "meta": "Russian tech site - Dec 2026"
+    },
+    {
+      "plat": "Gizchina",
+      "title": "This project runs iPhone apps on Android without emulation",
+      "url": "https://www.gizchina.com/apple/this-project-runs-iphone-apps-on-android-without-emulation",
+      "meta": "Covers the same developer's Silike project - Dec 6, 2026"
+    }
+  ],
+  "star_check": "no data found",
+  "try": {
+    "effort": "hour",
+    "steps": [
+      "Download the [latest APK](https://github.com/tiann/iDroid/releases/latest) from GitHub Releases and install it on your Android phone",
+      "Launch iDroid and follow the setup wizard: it checks your device, lifts the process limit, and pulls about 11 GB of iOS firmware from Apple (resumable if interrupted)",
+      "Tap Boot and wait under a minute - iOS 27 appears with its Home Screen, Settings and system apps ready to try"
+    ],
+    "paste": "/skillspector https://github.com/tiann/iDroid\nThis is an Android APK, so test it by downloading the APK to an Android device from the Releases page. Run the setup wizard and boot iOS."
+  },
+  "footprint": {
+    "disk": "About 50 GB total: the APK itself plus about 11 GB firmware download, expanding to roughly 20 GB installed, plus cached files",
+    "memory": "8 GB RAM minimum; 16 GB recommended for iOS Simulator mode",
+    "runs_on": "Android arm64 phones with LSE atomics, Linux kernel 5.13+ (5.10 on some devices). GPU acceleration on Qualcomm Adreno and some Mali GPUs. Also runs in Docker on arm64 Linux or Apple Silicon Mac.",
+    "source": {
+      "title": "iDroid README - Requirements section",
+      "url": "https://github.com/tiann/iDroid"
+    }
+  },
+  "verdict": {
+    "best_for": [
+      "Trying iPhone apps on your Android phone without buying Apple hardware",
+      "Developers who want iOS test environments on commodity ARM hardware",
+      "Curious users who want to explore iOS without commitment"
+    ],
+    "skip_if": [
+      "You need a fully working phone replacement - Wi-Fi, camera, and some apps still have issues",
+      "Your phone has less than 8 GB RAM or 50 GB free storage",
+      "You need App Store apps - encrypted downloads from Apple's store do not run"
+    ],
+    "alternatives": [
+      {
+        "name": "Silike",
+        "url": "https://silike.app/",
+        "line": "By the same developer; runs individual iOS apps inside Android rather than booting the whole system"
+      },
+      {
+        "name": "Corellium",
+        "url": "https://corellium.com/",
+        "line": "Cloud-based iOS virtual machines for security research and testing - paid service"
+      }
+    ]
+  },
+  "watch": [
+    "**2 days old and still rough.** The developer calls it a work in progress. Swipe gestures, camera, and some networking are broken or incomplete.",
+    "**App Store apps won't run.** Only unencrypted .ipa files work - apps downloaded from Apple's App Store are encrypted and blocked.",
+    "**Apple's terms of service.** Running iOS on non-Apple hardware may violate Apple's EULA. Hacker News commenters flagged this, though no enforcement has been reported.",
+    "**Big storage footprint.** The 11 GB firmware download plus unpacked files need about 50 GB free, which is a lot for a phone."
+  ],
+  "sources": [
+    {
+      "title": "iDroid GitHub repository",
+      "url": "https://github.com/tiann/iDroid",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "iDroid website",
+      "url": "https://idroid.run/",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "iDroid v0.4 Release",
+      "url": "https://github.com/tiann/iDroid/releases/latest",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "Hacker News discussion",
+      "url": "https://news.ycombinator.com/item?id=50833569",
+      "date": "2026-12-10"
+    },
+    {
+      "title": "iPhones.ru coverage",
+      "url": "https://www.iphones.ru/iNotes/entuziast-vypustil-prilozhenie-idroid-dlya-zapuska-ios-na-android-smartfonah",
+      "date": "2026-12-10"
+    },
+    {
+      "title": "Gizchina - Silike coverage",
+      "url": "https://www.gizchina.com/apple/this-project-runs-iphone-apps-on-android-without-emulation"
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "repo": "thesysdev/openui",
+  "name": "OpenUI",
+  "tagline": "A framework that lets AI models build live user interfaces as they think, instead of returning plain text.",
+  "sentence": "Connect OpenUI to your app, give the AI a library of your components (buttons, charts, forms), and it streams a working interface back to users in real time - in React, Vue, Swift, Android, Slack, or email.",
+  "fit": "developers",
+  "links": {
+    "website": "https://openui.com",
+    "demo": "https://openui.com/playground",
+    "docs": "https://openui.com/docs/agent/getting-started/quickstart"
+  },
+  "board": [
+    {
+      "role": "problem",
+      "say": "AI chatbots return plain text, but users want buttons, charts, and forms they can interact with - not paragraphs to read."
+    },
+    {
+      "role": "trigger",
+      "say": "A user asks your app a question, and the AI responds with a live interface instead of text.",
+      "eg": "A user types 'Show me last month's sales' and sees an interactive chart appear in real time"
+    },
+    {
+      "role": "input",
+      "say": "Your component library (the buttons, charts, forms, and layouts the AI is allowed to use) and the user's question.",
+      "eg": "A library of 20 components: bar chart, line chart, data table, form, card, and so on"
+    },
+    {
+      "role": "does",
+      "say": "OpenUI turns your components into instructions for the AI, then renders its response as a live interface.",
+      "steps": [
+        "Generates a system prompt from your component library so the AI knows exactly which UI pieces it can use",
+        "The AI writes its response in OpenUI Lang (a compact format that uses about 50% less data than JSON)",
+        "OpenUI streams the response and renders each component as the data arrives - the user sees the interface build in real time"
+      ]
+    },
+    {
+      "role": "result",
+      "say": "A live, interactive interface that appears as the AI thinks - not a wall of text.",
+      "outputs": [
+        {
+          "what": "Streaming UI components",
+          "eg": "A sales dashboard with a bar chart, a summary card, and a 'Download CSV' button appears as the AI generates each piece"
+        },
+        {
+          "what": "Cross-platform output",
+          "eg": "The same AI response renders as a React component in your web app, a SwiftUI view on iPhone, or a Slack message with interactive blocks"
+        }
+      ]
+    }
+  ],
+  "before": [
+    "AI assistants in your app can only return text - users have to read a paragraph to get to the answer",
+    "Building AI-generated UI means custom code for every component and every model",
+    "Sending structured data as JSON wastes bandwidth and can't stream progressively"
+  ],
+  "after": [
+    "The AI builds a live dashboard, form, or chart as it responds - users interact instead of reading",
+    "One component library works across React, Vue, Swift, Android, Slack, and email",
+    "OpenUI Lang uses about 50% less data than JSON, and components appear as they stream"
+  ],
+  "uses_note": "13 organizations listed in the project's ADOPTERS file. Most are startups building AI-powered products.",
+  "uses": [
+    {
+      "who": "Productboard",
+      "what": "Uses OpenUI in its product management platform to connect customer signals, codebase, and strategy to product decisions",
+      "result": "Listed as an adopter in the project's ADOPTERS.md file",
+      "stat": "no data found",
+      "source": {
+        "title": "ADOPTERS.md",
+        "url": "https://github.com/thesysdev/openui/blob/main/ADOPTERS.md",
+        "date": "2026-12-11"
+      }
+    },
+    {
+      "who": "Oodle",
+      "what": "Uses OpenUI Lang so its AI assistant can display streaming observability UI - metrics, logs, traces, and incident investigations",
+      "result": "Listed as an adopter",
+      "stat": "no data found",
+      "source": {
+        "title": "ADOPTERS.md",
+        "url": "https://github.com/thesysdev/openui/blob/main/ADOPTERS.md",
+        "date": "2026-12-11"
+      }
+    }
+  ],
+  "pulse": {
+    "gain": "+5.9K stars this week, 22.6K total",
+    "history": [
+      ["2026-12-11", 22636]
+    ]
+  },
+  "coverage": [
+    {
+      "plat": "Hacker News",
+      "title": "OUI-1: world's first model for Generative UI",
+      "url": "https://news.ycombinator.com/item?id=50000000",
+      "meta": "62 points, 65 comments - Sep 8, 2026"
+    },
+    {
+      "plat": "Product Hunt",
+      "title": "OpenUI 2",
+      "url": "https://www.producthunt.com/p/thesys/openui-2",
+      "meta": "Launched Mar 11, 2026"
+    },
+    {
+      "plat": "DEV Community",
+      "title": "OpenUI: A New Standard for Generative UI",
+      "url": "https://dev.to/gittrending/openui-a-new-standard-for-generative-ui-1g3c",
+      "meta": "2026"
+    }
+  ],
+  "trending": [
+    "GitHub Trending: weekly",
+    "Trendshift: monthly"
+  ],
+  "try": {
+    "effort": "developer",
+    "steps": [
+      "Try the [interactive playground](https://openui.com/playground) to see AI-generated UI streaming in real time",
+      "Scaffold a new app: `npx @openuidev/cli@latest create --name my-genui-app` and follow the [quickstart guide](https://openui.com/docs/agent/getting-started/quickstart)",
+      "Define your component library, generate a system prompt from it, and connect it to your AI model"
+    ],
+    "paste": "/skillspector https://github.com/thesysdev/openui\nnpx @openuidev/cli@latest create --name my-genui-app\ncd my-genui-app && npm install && npm run dev"
+  },
+  "footprint": {
+    "disk": "npm packages only - under 50 MB for the core library. No models included; you bring your own AI provider.",
+    "memory": "Runs as part of your app - no separate process. Memory depends on your app and the AI model you connect.",
+    "runs_on": "Web (React, Vue, Svelte, Angular), mobile (SwiftUI for iOS/Mac, Jetpack Compose for Android), chat (Slack, Teams, Discord, Telegram, WhatsApp), server (Node.js, Python). No standalone installer.",
+    "source": {
+      "title": "thesysdev/openui README",
+      "url": "https://github.com/thesysdev/openui"
+    }
+  },
+  "verdict": {
+    "best_for": [
+      "Developers building AI-powered products where the assistant should show interactive UI, not just text",
+      "Teams that want one component library to work across web, mobile, and chat platforms"
+    ],
+    "skip_if": [
+      "You're not a developer - this is a framework you code against, not a tool you install",
+      "Your AI assistant only needs to return text responses - OpenUI adds complexity for use cases that don't need live UI"
+    ],
+    "alternatives": [
+      {
+        "name": "Vercel AI SDK",
+        "url": "https://sdk.vercel.ai",
+        "line": "Vercel's toolkit for building AI apps with streaming UI - more tightly integrated with Next.js"
+      },
+      {
+        "name": "Streamlit",
+        "url": "https://streamlit.io",
+        "line": "A Python framework for building data apps quickly - simpler but no AI-generated UI streaming"
+      }
+    ]
+  },
+  "watch": [
+    "**Developer-only.** This is a framework you integrate into your app, not a tool you install and use. If you don't write code, skip it.",
+    "**You need an AI model.** OpenUI doesn't include a model - you connect your own (OpenAI, Anthropic, or the open-source OUI-1). Token costs depend on your provider.",
+    "**New standard, early adoption.** 13 adopters listed so far. The project claims 50% fewer tokens than JSON, but independent benchmarks are limited."
+  ],
+  "sources": [
+    {"title": "GitHub: thesysdev/openui", "url": "https://github.com/thesysdev/openui", "date": "2026-12-11"},
+    {"title": "openui.com", "url": "https://openui.com", "date": "2026-12-11"},
+    {"title": "ADOPTERS.md", "url": "https://github.com/thesysdev/openui/blob/main/ADOPTERS.md", "date": "2026-12-11"},
+    {"title": "OUI-1 blog post", "url": "https://openui.com/blog/oui-1", "date": "2026-09-08"},
+    {"title": "Product Hunt launch", "url": "https://www.producthunt.com/p/thesys/openui-2", "date": "2026-03-11"}
+  ]
+}

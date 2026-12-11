@@ -1,0 +1,205 @@
+{
+  "repo": "magnitudedev/magnitude",
+  "name": "Magnitude",
+  "tagline": "A personal AI engine that uses your whole computer - graphics card, memory and storage - to run open models locally.",
+  "sentence": "Run large open-weight AI models on your own Mac or PC without paying per question - Magnitude tunes itself to your hardware and connects to your coding tools in one click.",
+  "fit": "you",
+  "replaces": "Paid AI subscriptions like ChatGPT Plus or Claude Pro for local tasks",
+  "links": {
+    "website": "https://magnitude.dev",
+    "docs": "https://docs.magnitude.dev"
+  },
+  "board": [
+    {
+      "role": "problem",
+      "say": "Running a big AI model on your computer usually means choosing between slow answers or buying an expensive graphics card."
+    },
+    {
+      "role": "trigger",
+      "say": "You open the Magnitude app or type a command in your terminal.",
+      "eg": "magnitude"
+    },
+    {
+      "role": "input",
+      "say": "You pick a model from the built-in list - Magnitude recommends ones that fit your machine.",
+      "eg": "Pick Qwen 3.8 Flash Next from the model browser"
+    },
+    {
+      "role": "does",
+      "say": "Magnitude profiles your computer and splits the model across your graphics card, memory and storage.",
+      "steps": [
+        "Scans your hardware and tunes its math routines to your specific chip",
+        "Splits the model into three tiers: hot experts on the graphics card, warm ones in memory, cold ones on the drive",
+        "Predicts which parts of the model it will need next and loads them before the graphics card asks"
+      ]
+    },
+    {
+      "role": "result",
+      "say": "You get fast local answers with no cloud bill, and your coding tools connect automatically.",
+      "outputs": [
+        {
+          "what": "Local AI answers",
+          "eg": "57 words per second on a Mac M4 Pro (vendor figure)"
+        },
+        {
+          "what": "One-click tool hookup",
+          "eg": "magnitude connections add hooks up Claude Code, Codex or OpenCode"
+        },
+        {
+          "what": "Multi-session sharing",
+          "eg": "Several coding agents share the same model at once, splitting memory between them"
+        }
+      ]
+    }
+  ],
+  "before": [
+    "Pay per question for cloud AI, or run a local model that uses only your graphics card and chokes on bigger ones.",
+    "Set up and tune a local AI server by hand - pick quantization, adjust memory limits, restart when it crashes.",
+    "Each coding tool needs its own model running, burning memory."
+  ],
+  "after": [
+    "Run large models for free on your own machine, spreading them across graphics card, memory and storage automatically.",
+    "Magnitude profiles your hardware and tunes itself - no flags, no config files.",
+    "One Magnitude instance serves all your coding tools at once, sharing memory."
+  ],
+  "uses_note": "Magnitude launched September 30, 2026. Real independent use reports are still early.",
+  "uses": [
+    {
+      "who": "An anonymous Hacker News commenter running 11 Macs",
+      "what": "Praised the on-device kernel tuning design for a fleet of local AI machines",
+      "result": "no data found",
+      "stat": "11 Macs",
+      "source": {
+        "title": "Launch HN: Magnitude (YC S25)",
+        "url": "https://news.ycombinator.com/item?id=49911995",
+        "date": "2026-09-30"
+      }
+    }
+  ],
+  "pulse": {
+    "gain": "+6,347 stars this week",
+    "history": [
+      [
+        "2026-06-12",
+        0
+      ],
+      [
+        "2026-09-30",
+        6000
+      ],
+      [
+        "2026-12-11",
+        17184
+      ]
+    ]
+  },
+  "coverage": [
+    {
+      "plat": "Hacker News",
+      "title": "Launch HN: Magnitude (YC S25) - self-optimizing inference engine",
+      "url": "https://news.ycombinator.com/item?id=49911995",
+      "meta": "194 points, 96 comments - Sep 30"
+    },
+    {
+      "plat": "DevelopersDgest",
+      "title": "Magnitude: A Self-Tuning Inference Engine Bids to Be Your Agent's Local Backend",
+      "url": "https://www.developersdigest.tech/blog/magnitude-self-tuning-local-inference-engine-2026",
+      "meta": "Oct 1 - mixed community benchmarks"
+    },
+    {
+      "plat": "Stork.ai",
+      "title": "Magnitude's 2x Speed Claim Has a Catch",
+      "url": "https://www.stork.ai/blog/magnitudes-2x-speed-claim-has-a-catch.md",
+      "meta": "Critical take on vendor benchmarks",
+      "tone": "critical"
+    },
+    {
+      "plat": "Explainx",
+      "title": "Magnitude 2x Faster Than Ollama Claim Checked",
+      "url": "https://explainx.ai/blog/magnitude-open-source-inference-engine-2x-faster-than-ollama-claim-checked-2026",
+      "meta": "Fact-check of speed claims",
+      "tone": "critical"
+    }
+  ],
+  "try": {
+    "effort": "minutes",
+    "steps": [
+      "[Download the installer](https://magnitude.dev/download) for your Mac, Windows or Linux machine and run it.",
+      "Launch Magnitude, pick a model from the recommendations, and wait for it to arrive.",
+      "Start chatting - or run `magnitude connections add` in a terminal to hook up Claude Code or another coding tool."
+    ],
+    "paste": "/skillspector https://github.com/magnitudedev/magnitude\nThen install Magnitude with `curl -fsSL https://magnitude.dev/install.sh | sh`, launch it, and try a prompt."
+  },
+  "footprint": {
+    "disk": "Installer: no data found. Models vary: about 11 to 28 GB each depending on size and quality.",
+    "memory": "Enough to hold the warm tier of the model. The app recommends models based on your available memory. 48 GB recommended for large models.",
+    "runs_on": "Mac (Apple Silicon or Intel), Windows, Linux. Any graphics card (NVIDIA, AMD, Intel) or CPU-only. Faster NVMe storage helps with large models.",
+    "source": {
+      "title": "Magnitude README",
+      "url": "https://github.com/magnitudedev/magnitude"
+    }
+  },
+  "verdict": {
+    "best_for": [
+      "Anyone who wants to run AI models locally without paying per question",
+      "People with a decent Mac or PC who want their coding tools to use a free local model",
+      "Privacy-minded users who want prompts to stay on their machine"
+    ],
+    "skip_if": [
+      "You need the highest-quality answers (cloud models like Claude still lead on hard tasks)",
+      "Your computer has less than 16 GB of memory",
+      "You prefer a simple chat app - Magnitude is built for agents and tools"
+    ],
+    "alternatives": [
+      {
+        "name": "Strata",
+        "repo": "Niko1221/Strata",
+        "url": "https://github.com/Niko1221/Strata",
+        "line": "Similar one-click local AI, focused on specific model families"
+      },
+      {
+        "name": "Ollama",
+        "url": "https://ollama.com",
+        "line": "The most popular local model runner - simpler but no auto-tuning"
+      },
+      {
+        "name": "LM Studio",
+        "url": "https://lmstudio.ai",
+        "line": "Desktop app for running local models with a chat interface"
+      }
+    ]
+  },
+  "watch": [
+    "**Speed claims are vendor-reported.** The '2x faster than llama.cpp' figure comes from Magnitude's own benchmarks. Community reports are mixed: some users matched or beat the claims, others found llama.cpp faster on their hardware.",
+    "**No sandbox.** Magnitude runs commands with your permissions. The README recommends a container for untrusted code.",
+    "**v0.2 is the first real release.** Earlier versions used llama.cpp under the hood. The current engine is new and still being tuned.",
+    "**YC-backed startup.** Free now, but the founders have discussed selling hybrid local-and-cloud inference billed per token in the future."
+  ],
+  "sources": [
+    {
+      "title": "Magnitude README",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "Magnitude website",
+      "url": "https://magnitude.dev",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "Launch HN thread",
+      "url": "https://news.ycombinator.com/item?id=49911995",
+      "date": "2026-09-30"
+    },
+    {
+      "title": "DevelopersDgest review",
+      "url": "https://www.developersdigest.tech/blog/magnitude-self-tuning-local-inference-engine-2026",
+      "date": "2026-10-01"
+    },
+    {
+      "title": "skills.sh page",
+      "url": "https://skills.sh/magnitudedev/magnitude",
+      "date": "2026-12-11"
+    }
+  ]
+}

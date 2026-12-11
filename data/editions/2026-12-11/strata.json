@@ -1,0 +1,218 @@
+{
+  "repo": "Niko1221/Strata",
+  "name": "Strata",
+  "tagline": "A free desktop app that runs big AI models on a regular computer by spreading them across your graphics card, memory and hard drive.",
+  "sentence": "Download Strata, pick a model, and chat or code with a 125-billion-piece AI on your own gaming PC - no cloud account, no monthly bill.",
+  "fit": "you",
+  "links": {
+    "docs": "https://github.com/Niko1221/Strata/blob/master/docs/HOW_IT_WORKS.md"
+  },
+  "board": [
+    {
+      "role": "problem",
+      "say": "Big AI models need expensive cloud servers or high-end hardware that most people don't have."
+    },
+    {
+      "role": "trigger",
+      "say": "You open the Strata desktop app or type a command in your terminal.",
+      "eg": "strata launch"
+    },
+    {
+      "role": "input",
+      "say": "You pick a model pack sized for your hardware - Strata lists what fits.",
+      "eg": "Pick Qwen4-35B Compact (11.5 GB, fits a 12 GB graphics card)"
+    },
+    {
+      "role": "does",
+      "say": "Strata loads the model in layers across your graphics card, memory and storage, then predicts which pieces to fetch next.",
+      "steps": [
+        "Puts the busiest pieces of the model on your graphics card for speed",
+        "Keeps a 29 GB lookup table in memory and streams cold pieces from your drive",
+        "Uses speculative decoding (guesses several words ahead) to keep the graphics card busy"
+      ]
+    },
+    {
+      "role": "result",
+      "say": "You get a private, free AI that answers fast enough for real work.",
+      "outputs": [
+        {
+          "what": "Fast local answers",
+          "eg": "About 100 words per second on an RTX 4090 (vendor figure)"
+        },
+        {
+          "what": "Coding-tool hookup",
+          "eg": "strata connect shows setup steps for Claude Code, Codex and others"
+        },
+        {
+          "what": "Private by default",
+          "eg": "No telemetry, no cloud, prompts stay on your machine"
+        }
+      ]
+    }
+  ],
+  "before": [
+    "Pay monthly for a cloud AI service, or run a small local model that gives worse answers.",
+    "Need a $3,000 graphics card to run a large model at a usable speed.",
+    "Worry about sending private questions and code to someone else's servers."
+  ],
+  "after": [
+    "Run a 125-billion-piece AI on a gaming PC with a $400 graphics card.",
+    "One-click install, model download, and hookup to your coding tools.",
+    "Everything stays on your machine - no account, no telemetry, no cloud."
+  ],
+  "uses_note": "Strata is about 11 weeks old. Independent use reports are thin - most coverage is benchmark tests, not long-term use.",
+  "uses": [
+    {
+      "who": "Fabio Akita (AkitaOnRails)",
+      "what": "Benchmarked Strata on an RTX 5090 with Qwen3.8 Flash-Next for a code-review test suite (sabotage-review, 14 planted defects)",
+      "result": "Scored 91.0 (Tier A) at 159 words per second, 1.5 points behind a data-center GPU running the same model",
+      "stat": "91.0 / 100",
+      "source": {
+        "title": "LLM Benchmark V4: Consumer Open-Source RTX 5090 Strix Halo Strata",
+        "url": "https://akitaonrails.com/en/2026/10/22/llm-benchmark-v4-consumer-open-source-rtx5090-strix-halo-strata/",
+        "date": "2026-10-22"
+      }
+    },
+    {
+      "who": "Al Williams (Hackaday)",
+      "what": "Tested Strata on a consumer PC for factual accuracy, code review and compiler porting tasks",
+      "result": "Got accurate code analysis but mixed factual results - it confused Hackaday founding details",
+      "stat": "35 tok/s on RTX 3060",
+      "source": {
+        "title": "AI On Your Gaming PC",
+        "url": "https://hackaday.com/2026/10/04/ai-on-your-gaming-pc/",
+        "date": "2026-10-04"
+      }
+    }
+  ],
+  "pulse": {
+    "gain": "+9,398 stars this week",
+    "history": [
+      [
+        "2026-09-24",
+        0
+      ],
+      [
+        "2026-10-02",
+        42000
+      ],
+      [
+        "2026-12-11",
+        60290
+      ]
+    ]
+  },
+  "coverage": [
+    {
+      "plat": "Hacker News",
+      "title": "Run Qwen 3.8 Flash Next (125B) on consumer hardware at 100T/s",
+      "url": "https://news.ycombinator.com/item?id=50784113",
+      "meta": "940 points, 420 comments - Oct 4"
+    },
+    {
+      "plat": "Hackaday",
+      "title": "AI On Your Gaming PC",
+      "url": "https://hackaday.com/2026/10/04/ai-on-your-gaming-pc/",
+      "meta": "Oct 4 - hands-on test with mixed results"
+    },
+    {
+      "plat": "AkitaOnRails",
+      "title": "LLM Benchmark V4: RTX 5090, Strix Halo, Strata",
+      "url": "https://akitaonrails.com/en/2026/10/22/llm-benchmark-v4-consumer-open-source-rtx5090-strix-halo-strata/",
+      "meta": "Oct 22 - code-review benchmark"
+    },
+    {
+      "plat": "Towards AI (Medium)",
+      "title": "Qwen3.8 Flash Next on Strata: Which Quant to Run From 16GB to 128GB",
+      "url": "https://pub.towardsai.net/qwen3-8-flash-next-on-strata-which-quant-to-run-from-16gb-to-128gb-in-2026-843778d218a1",
+      "meta": "Quantization guide"
+    },
+    {
+      "plat": "SmartScope",
+      "title": "Strata Local LLM Engine: Qwen3.8 Flash Next",
+      "url": "https://smartscope.blog/en/blog/strata-local-llm-engine-qwen3-8-flash-next-2026/",
+      "meta": "Analysis"
+    }
+  ],
+  "try": {
+    "effort": "hour",
+    "steps": [
+      "[Download the Strata installer](https://github.com/Niko1221/Strata/releases/latest) for your Windows, Mac or Linux machine (about 100 to 280 MB).",
+      "Launch Strata, let it fetch the engine for your graphics card, then pick a model pack (11 to 28 GB depending on your hardware).",
+      "Start chatting in the app. To hook up a coding tool, run `strata connect` in your terminal and follow the steps."
+    ],
+    "paste": "/skillspector https://github.com/Niko1221/Strata\nThen download and install Strata from the Releases page, pick the smallest Qwen4-35B pack, and try a prompt."
+  },
+  "footprint": {
+    "disk": "Installer: about 100 MB (Windows) to 280 MB (Linux). Model packs: 11.5 GB (Compact) to 28 GB (Ultra). Total with one model: about 12 to 29 GB.",
+    "memory": "At least 32 GB system memory. 64 GB or more recommended for large model packs. The Tencent Hy4-Flash packs need 64, 96 or 128 GB.",
+    "runs_on": "Windows, Linux, Mac (Apple Silicon M1 or newer). Graphics card: NVIDIA RTX 20/30/40/50 series, AMD Radeon RX 6800 and newer, Intel Arc (Linux only), Apple Silicon. Minimum 6 GB graphics memory (12 GB recommended). About 80 GB of storage for the full setup.",
+    "source": {
+      "title": "Strata README and Releases",
+      "url": "https://github.com/Niko1221/Strata"
+    }
+  },
+  "verdict": {
+    "best_for": [
+      "Anyone with a gaming PC (RTX 3060 or better) who wants to run large AI models for free",
+      "Privacy-first users who want AI answers without sending data to the cloud",
+      "People who already use Claude Code or Codex and want a free local backup model"
+    ],
+    "skip_if": [
+      "Your computer has less than 32 GB of memory or no dedicated graphics card",
+      "You need top-tier answer quality (cloud models still lead on hard reasoning tasks)",
+      "You want a polished, stable experience - Strata is under active development with known bugs"
+    ],
+    "alternatives": [
+      {
+        "name": "Magnitude",
+        "repo": "magnitudedev/magnitude",
+        "url": "https://github.com/magnitudedev/magnitude",
+        "line": "Similar approach, broader model support, YC-backed"
+      },
+      {
+        "name": "Ollama",
+        "url": "https://ollama.com",
+        "line": "The most popular way to run local models - simpler but less optimized for big ones"
+      },
+      {
+        "name": "LM Studio",
+        "url": "https://lmstudio.ai",
+        "line": "Desktop chat app for local models with a visual interface"
+      }
+    ]
+  },
+  "watch": [
+    "**Speed claims vary by hardware.** The '100 tokens per second' headline is on an RTX 4090. A Hackaday tester got 35 tok/s on an RTX 3060, and long conversations can slow down or run out of memory.",
+    "**Answer quality lags cloud models.** The Hackaday test found mixed factual accuracy. The AkitaOnRails benchmark scored it well on code review but only with a top-tier graphics card.",
+    "**Still in heavy development.** Version numbers jump frequently (0.1.x to 0.2.x in weeks). Setup can fail with graphics-card driver issues.",
+    "**GPU display sharing can freeze your screen.** If your graphics card also runs your display, running a large model can lock up your computer. Use a separate display card or run headless."
+  ],
+  "sources": [
+    {
+      "title": "Strata README",
+      "url": "https://github.com/Niko1221/Strata",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "Strata Releases",
+      "url": "https://github.com/Niko1221/Strata/releases",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "HN thread (940 pts)",
+      "url": "https://news.ycombinator.com/item?id=50784113",
+      "date": "2026-10-04"
+    },
+    {
+      "title": "Hackaday: AI On Your Gaming PC",
+      "url": "https://hackaday.com/2026/10/04/ai-on-your-gaming-pc/",
+      "date": "2026-10-04"
+    },
+    {
+      "title": "AkitaOnRails benchmark",
+      "url": "https://akitaonrails.com/en/2026/10/22/llm-benchmark-v4-consumer-open-source-rtx5090-strix-halo-strata/",
+      "date": "2026-10-22"
+    }
+  ]
+}

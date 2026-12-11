@@ -1,0 +1,6927 @@
+{
+  "date": "2026-12-11",
+  "measured": "2026-12-11",
+  "sources": {
+    "github-trending": {
+      "reached": true,
+      "detail": "194 rows"
+    },
+    "trendshift": {
+      "reached": true,
+      "detail": "50 rows"
+    },
+    "skills.sh": {
+      "reached": true,
+      "detail": "33 repos"
+    },
+    "findarepo": {
+      "reached": true,
+      "detail": "7 digest(s)"
+    },
+    "hacker-news": {
+      "reached": true,
+      "detail": "47 stories"
+    },
+    "youtube": {
+      "reached": false,
+      "detail": "skipped (run with --youtube on a machine with yt-dlp)"
+    },
+    "github-search": {
+      "reached": true,
+      "detail": "40 rows"
+    },
+    "github": {
+      "reached": true,
+      "detail": "255/265 read via public pages"
+    },
+    "findarepo-growth": {
+      "reached": true,
+      "detail": "59 repos filled"
+    }
+  },
+  "count": 265,
+  "candidates": [
+    {
+      "repo": "anthropics/skills",
+      "sources": {
+        "github-trending": {
+          "monthly": true
+        },
+        "skills.sh": {
+          "lists": [
+            "all-time",
+            "trending",
+            "hot"
+          ]
+        }
+      },
+      "signals": {
+        "stars": 206974,
+        "gain30": 15417,
+        "installs": 1200000,
+        "skills": 1,
+        "gain7": 2779,
+        "gain7_source": "findarepo (per-day x 7)"
+      },
+      "description": "Public repository for Agent Skills",
+      "created": "2025-09-22",
+      "pushed": "2026-12-04",
+      "archived": false,
+      "star_check": "findarepo: looks organic",
+      "last_featured": "2026-11-06",
+      "score": 49.2,
+      "independent_sources": 2,
+      "age_days": 445,
+      "floors_failed": [
+        "featured 2026-11-06 (8-week cool-down)"
+      ]
+    },
+    {
+      "repo": "microsoft/FreeHand",
+      "sources": {
+        "trendshift": {
+          "monthly": 7
+        },
+        "findarepo": {
+          "2026-12-11": 2,
+          "2026-12-10": 2,
+          "2026-12-09": 2,
+          "2026-12-08": 2,
+          "2026-12-07": 2,
+          "2026-12-06": 7
+        },
+        "github-search": {
+          "45d": true
+        }
+      },
+      "signals": {
+        "stars": 10216,
+        "gain7": 10216,
+        "gain7_source": "findarepo (per-day x 7) (capped at total stars)",
+        "gain30_source": "all stars since launch",
+        "gain30": 10216
+      },
+      "description": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one b…",
+      "created": "2026-11-17",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "star_check": "findarepo: looks organic",
+      "last_featured": null,
+      "score": 49.1,
+      "independent_sources": 2,
+      "age_days": 24,
+      "floors_failed": []
+    },
+    {
+      "repo": "tiann/iDroid",
+      "sources": {
+        "trendshift": {
+          "daily": 2,
+          "monthly": 24
+        },
+        "hacker-news": {
+          "points": 517,
+          "id": "50833569",
+          "date": "2026-12-10"
+        },
+        "github-search": {
+          "7d": true
+        }
+      },
+      "signals": {
+        "stars": 6789,
+        "gain7_source": "all stars since launch",
+        "gain7": 6789,
+        "gain30_source": "all stars since launch",
+        "gain30": 6789
+      },
+      "description": "Open an app. You're in iOS.",
+      "created": "2026-12-09",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "last_featured": null,
+      "score": 48.7,
+      "independent_sources": 2,
+      "age_days": 2,
+      "floors_failed": []
+    },
+    {
+      "repo": "larpcity/larp",
+      "sources": {
+        "trendshift": {
+          "monthly": 3
+        },
+        "github-search": {
+          "7d": true,
+          "45d": true
+        }
+      },
+      "signals": {
+        "stars": 15889,
+        "gain7_source": "all stars since launch",
+        "gain7": 15889,
+        "gain30_source": "all stars since launch",
+        "gain30": 15889
+      },
+      "description": "LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp",
+      "created": "2026-12-05",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "last_featured": null,
+      "score": 48.6,
+      "independent_sources": 1,
+      "age_days": 6,
+      "floors_failed": [
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "mxhm11cr/WSM",
+      "sources": {
+        "trendshift": {
+          "monthly": 15
+        },
+        "findarepo": {
+          "2026-12-05": 7
+        },
+        "hacker-news": {
+          "points": 153,
+          "id": "50778583",
+          "date": "2026-12-05"
+        }
+      },
+      "signals": {
+        "stars": 7043,
+        "gain7": 5299,
+        "gain7_source": "findarepo (per-day x 7)",
+        "gain30_source": "all stars since launch",
+        "gain30": 7043
+      },
+      "created": "2026-12-02",
+      "pushed": "2026-12-10",
+      "archived": false,
+      "star_check": "findarepo: looks organic",
+      "last_featured": null,
+      "score": 46.7,
+      "independent_sources": 3,
+      "age_days": 9,
+      "floors_failed": []
+    },
+    {
+      "repo": "HKUDS/Game-Anything",
+      "sources": {
+        "trendshift": {
+          "monthly": 20
+        },
+        "github-search": {
+          "7d": true
+        }
+      },
+      "signals": {
+        "stars": 6083,
+        "gain7_source": "all stars since launch",
+        "gain7": 6083,
+        "gain30_source": "all stars since launch",
+        "gain30": 6083
+      },
+      "description": "Game-Anything: Play Games. Learn Anything",
+      "created": "2026-12-06",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "last_featured": null,
+      "score": 45.3,
+      "independent_sources": 1,
+      "age_days": 5,
+      "floors_failed": [
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "QwenLM/Qwen-SVG",
+      "sources": {
+        "trendshift": {
+          "daily": 7
+        },
+        "hacker-news": {
+          "points": 732,
+          "id": "50837516",
+          "date": "2026-12-10"
+        }
+      },
+      "signals": {
+        "stars": 2276,
+        "gain7_source": "all stars since launch",
+        "gain7": 2276,
+        "gain30_source": "all stars since launch",
+        "gain30": 2276
+      },
+      "created": "2026-12-08",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "last_featured": null,
+      "score": 45,
+      "independent_sources": 2,
+      "age_days": 3,
+      "floors_failed": [
+        "under 3K stars"
+      ]
+    },
+    {
+      "repo": "BaaRai/ARTEX",
+      "sources": {
+        "github-trending": {
+          "monthly": true
+        },
+        "trendshift": {
+          "monthly": 18
+        },
+        "findarepo": {
+          "2026-12-11": 6,
+          "2026-12-10": 6,
+          "2026-12-09": 6,
+          "2026-12-08": 6,
+          "2026-12-07": 6,
+          "2026-12-06": 4,
+          "2026-12-05": 4
+        },
+        "hacker-news": {
+          "points": 161,
+          "id": "50846892",
+          "date": "2026-12-11"
+        }
+      },
+      "signals": {
+        "stars": 37502,
+        "gain30": 34521,
+        "gain7": 7500,
+        "gain7_source": "findarepo"
+      },
+      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "created": "2026-10-08",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "star_check": "findarepo: looks organic",
+      "last_featured": null,
+      "score": 43.9,
+      "independent_sources": 4,
+      "age_days": 64,
+      "floors_failed": []
+    },
+    {
+      "repo": "51bodila/all-uncensored-ai",
+      "sources": {
+        "trendshift": {
+          "daily": 1
+        },
+        "github-search": {
+          "7d": true
+        }
+      },
+      "signals": {
+        "stars": 3368,
+        "gain7_source": "all stars since launch",
+        "gain7": 3368,
+        "gain30_source": "all stars since launch",
+        "gain30": 3368
+      },
+      "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in O…",
+      "created": "2026-12-10",
+      "pushed": "2026-12-10",
+      "archived": false,
+      "last_featured": null,
+      "score": 43.4,
+      "independent_sources": 1,
+      "age_days": 1,
+      "floors_failed": [
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "RitOnchain/awesome-claude-trading",
+      "sources": {
+        "github-search": {
+          "7d": true
+        }
+      },
+      "signals": {
+        "stars": 4290,
+        "gain7_source": "all stars since launch",
+        "gain7": 4290,
+        "gain30_source": "all stars since launch",
+        "gain30": 4290
+      },
+      "description": "Curated list of awesome Claude trading resources.",
+      "created": "2026-12-08",
+      "pushed": "2026-12-09",
+      "archived": false,
+      "last_featured": null,
+      "score": 43.2,
+      "independent_sources": 0,
+      "age_days": 3,
+      "floors_failed": [
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "baidu/Unlimited-SVG",
+      "sources": {
+        "trendshift": {
+          "monthly": 23
+        },
+        "hacker-news": {
+          "points": 159,
+          "id": "50717499",
+          "date": "2026-12-01"
+        }
+      },
+      "signals": {
+        "stars": 4795,
+        "gain7": 3507,
+        "gain7_source": "findarepo (per-day x 7)",
+        "gain30_source": "all stars since launch",
+        "gain30": 4795
+      },
+      "created": "2026-11-25",
+      "pushed": "2026-12-08",
+      "archived": false,
+      "star_check": "findarepo: looks organic",
+      "last_featured": null,
+      "score": 43,
+      "independent_sources": 2,
+      "age_days": 16,
+      "floors_failed": []
+    },
+    {
+      "repo": "Leonxlnx/taste-skill",
+      "sources": {
+        "github-trending": {
+          "monthly": true
+        },
+        "skills.sh": {
+          "lists": [
+            "trending"
+          ]
+        }
+      },
+      "signals": {
+        "stars": 128179,
+        "gain30": 15544,
+        "installs": 3900,
+        "skills": 1,
+        "gain7": 3241,
+        "gain7_source": "findarepo (per-day x 7)"
+      },
+      "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
+      "created": "2026-02-19",
+      "pushed": "2026-11-26",
+      "archived": false,
+      "star_check": "findarepo: looks organic",
+      "last_featured": "2026-10-09",
+      "score": 42.6,
+      "independent_sources": 2,
+      "age_days": 295,
+      "floors_failed": []
+    },
+    {
+      "repo": "skuza-oss/vodka",
+      "sources": {
+        "trendshift": {
+          "daily": 4
+        },
+        "github-search": {
+          "7d": true
+        }
+      },
+      "signals": {
+        "stars": 2445,
+        "gain7_source": "all stars since launch",
+        "gain7": 2445,
+        "gain30_source": "all stars since launch",
+        "gain30": 2445
+      },
+      "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
+      "created": "2026-12-06",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "last_featured": null,
+      "score": 42.3,
+      "independent_sources": 1,
+      "age_days": 5,
+      "floors_failed": [
+        "under 3K stars",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "Misakago/langcore-live2d-studio",
+      "sources": {
+        "trendshift": {
+          "daily": 12
+        }
+      },
+      "signals": {
+        "stars": 2367,
+        "gain7_source": "all stars since launch",
+        "gain7": 2367,
+        "gain30_source": "all stars since launch",
+        "gain30": 2367
+      },
+      "created": "2026-12-09",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "last_featured": null,
+      "score": 42.2,
+      "independent_sources": 1,
+      "age_days": 2,
+      "floors_failed": [
+        "under 3K stars",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "51bodila/quant-trading-math",
+      "sources": {
+        "github-search": {
+          "7d": true
+        }
+      },
+      "signals": {
+        "stars": 3174,
+        "gain7_source": "all stars since launch",
+        "gain7": 3174,
+        "gain30_source": "all stars since launch",
+        "gain30": 3174
+      },
+      "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions inclu…",
+      "created": "2026-12-09",
+      "pushed": "2026-12-10",
+      "archived": false,
+      "last_featured": null,
+      "score": 42.2,
+      "independent_sources": 0,
+      "age_days": 2,
+      "floors_failed": [
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "facebookresearch/universal-brain",
+      "sources": {
+        "hacker-news": {
+          "points": 332,
+          "id": "50832741",
+          "date": "2026-12-10"
+        }
+      },
+      "signals": {
+        "stars": 1280,
+        "gain7_source": "all stars since launch",
+        "gain7": 1280,
+        "gain30_source": "all stars since launch",
+        "gain30": 1280
+      },
+      "created": "2026-12-09",
+      "pushed": "2026-12-09",
+      "archived": false,
+      "last_featured": null,
+      "score": 42.1,
+      "independent_sources": 1,
+      "age_days": 2,
+      "floors_failed": [
+        "under 3K stars",
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "Covex-Code/covex-neuron",
+      "sources": {
+        "github-search": {
+          "7d": true
+        }
+      },
+      "signals": {
+        "stars": 3148,
+        "gain7_source": "all stars since launch",
+        "gain7": 3148,
+        "gain30_source": "all stars since launch",
+        "gain30": 3148
+      },
+      "description": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
+      "created": "2026-12-05",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "last_featured": null,
+      "score": 42.1,
+      "independent_sources": 0,
+      "age_days": 6,
+      "floors_failed": [
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "MiniMax-AI/MFlashKV",
+      "sources": {
+        "github-search": {
+          "7d": true
+        }
+      },
+      "signals": {
+        "stars": 2958,
+        "gain7_source": "all stars since launch",
+        "gain7": 2958,
+        "gain30_source": "all stars since launch",
+        "gain30": 2958
+      },
+      "created": "2026-12-05",
+      "pushed": "2026-12-10",
+      "archived": false,
+      "last_featured": null,
+      "score": 41.9,
+      "independent_sources": 0,
+      "age_days": 6,
+      "floors_failed": [
+        "under 3K stars",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "stablyai/orca",
+      "sources": {
+        "github-trending": {
+          "daily": true,
+          "weekly": true,
+          "monthly": true
+        },
+        "trendshift": {
+          "daily": 23,
+          "monthly": 1
+        },
+        "findarepo": {
+          "2026-12-11": 1,
+          "2026-12-10": 1,
+          "2026-12-09": 1,
+          "2026-12-08": 1,
+          "2026-12-07": 1,
+          "2026-12-06": 1,
+          "2026-12-05": 1
+        }
+      },
+      "signals": {
+        "stars": 174856,
+        "gain1": 3341,
+        "gain7": 18651,
+        "gain30": 51812
+      },
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "created": "2026-03-17",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "last_featured": "2026-10-16",
+      "score": 41.6,
+      "independent_sources": 3,
+      "age_days": 269,
+      "floors_failed": []
+    },
+    {
+      "repo": "sai2fast/zword",
+      "sources": {
+        "github-search": {
+          "7d": true
+        }
+      },
+      "signals": {
+        "stars": 2408,
+        "gain7_source": "all stars since launch",
+        "gain7": 2408,
+        "gain30_source": "all stars since launch",
+        "gain30": 2408
+      },
+      "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+      "created": "2026-12-07",
+      "pushed": "2026-12-10",
+      "archived": false,
+      "last_featured": null,
+      "score": 41.2,
+      "independent_sources": 0,
+      "age_days": 4,
+      "floors_failed": [
+        "under 3K stars",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "anshpay/simbox",
+      "sources": {
+        "trendshift": {
+          "daily": 6
+        }
+      },
+      "signals": {
+        "stars": 1374,
+        "gain7_source": "all stars since launch",
+        "gain7": 1374,
+        "gain30_source": "all stars since launch",
+        "gain30": 1374
+      },
+      "created": "2026-12-08",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "last_featured": null,
+      "score": 40.3,
+      "independent_sources": 1,
+      "age_days": 3,
+      "floors_failed": [
+        "under 3K stars",
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "anomalyco/tear",
+      "sources": {
+        "trendshift": {
+          "daily": 24
+        }
+      },
+      "signals": {
+        "stars": 1265,
+        "gain7_source": "all stars since launch",
+        "gain7": 1265,
+        "gain30_source": "all stars since launch",
+        "gain30": 1265
+      },
+      "created": "2026-12-10",
+      "pushed": "2026-12-10",
+      "archived": false,
+      "last_featured": null,
+      "score": 40.1,
+      "independent_sources": 1,
+      "age_days": 1,
+      "floors_failed": [
+        "under 3K stars",
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "pingdotgg/t3code",
+      "sources": {
+        "github-trending": {
+          "daily": true,
+          "monthly": true
+        },
+        "trendshift": {
+          "monthly": 21
+        },
+        "findarepo": {
+          "2026-12-11": 7,
+          "2026-12-10": 7,
+          "2026-12-09": 7,
+          "2026-12-08": 7,
+          "2026-12-07": 7,
+          "2026-12-06": 6,
+          "2026-12-05": 6
+        }
+      },
+      "signals": {
+        "stars": 96529,
+        "gain1": 1216,
+        "gain30": 41066,
+        "gain7": 7266,
+        "gain7_source": "findarepo (per-day x 7)"
+      },
+      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "created": "2026-02-08",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "star_check": "findarepo: looks organic",
+      "last_featured": "2026-11-06",
+      "score": 39.3,
+      "independent_sources": 3,
+      "age_days": 306,
+      "floors_failed": [
+        "featured 2026-11-06 (8-week cool-down)"
+      ]
+    },
+    {
+      "repo": "elementalsouls/Claude-BugHunter",
+      "sources": {
+        "github-trending": {
+          "monthly": true
+        },
+        "findarepo": {
+          "2026-12-11": 9,
+          "2026-12-10": 9,
+          "2026-12-09": 9,
+          "2026-12-08": 9,
+          "2026-12-07": 9,
+          "2026-12-06": 5,
+          "2026-12-05": 3
+        }
+      },
+      "signals": {
+        "stars": 37491,
+        "gain30": 32111,
+        "gain7": 6800,
+        "gain7_source": "findarepo"
+      },
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "created": "2026-05-05",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "star_check": "findarepo: looks organic",
+      "last_featured": null,
+      "score": 39.3,
+      "independent_sources": 2,
+      "age_days": 220,
+      "floors_failed": []
+    },
+    {
+      "repo": "RitOnchain/awesome-free-ai-apis",
+      "sources": {
+        "trendshift": {
+          "daily": 11
+        }
+      },
+      "signals": {
+        "stars": 1010,
+        "gain7_source": "all stars since launch",
+        "gain7": 1010,
+        "gain30_source": "all stars since launch",
+        "gain30": 1010
+      },
+      "created": "2026-12-10",
+      "pushed": "2026-12-10",
+      "archived": false,
+      "last_featured": null,
+      "score": 39.3,
+      "independent_sources": 1,
+      "age_days": 1,
+      "floors_failed": [
+        "under 3K stars",
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "thesysdev/openui",
+      "sources": {
+        "github-trending": {
+          "weekly": true,
+          "monthly": true
+        },
+        "trendshift": {
+          "monthly": 8
+        }
+      },
+      "signals": {
+        "stars": 22636,
+        "gain7": 5893,
+        "gain30": 7404
+      },
+      "description": "The Open Standard for Generative UI",
+      "created": "2024-12-02",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "last_featured": null,
+      "score": 36.6,
+      "independent_sources": 2,
+      "age_days": 739,
+      "floors_failed": []
+    },
+    {
+      "repo": "vercel-labs/skills",
+      "sources": {
+        "github-trending": {
+          "monthly": true
+        },
+        "skills.sh": {
+          "lists": [
+            "all-time",
+            "trending"
+          ]
+        }
+      },
+      "signals": {
+        "stars": 43206,
+        "gain30": 4394,
+        "installs": 4800000,
+        "skills": 1
+      },
+      "description": "The open agent skills tool - npx skills",
+      "created": "2026-01-14",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "last_featured": "2026-10-16",
+      "score": 36.2,
+      "independent_sources": 2,
+      "age_days": 331,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d"
+      ]
+    },
+    {
+      "repo": "firecrawl/firecrawl",
+      "sources": {
+        "github-trending": {
+          "monthly": true
+        },
+        "findarepo": {
+          "2026-12-05": 8
+        }
+      },
+      "signals": {
+        "stars": 219279,
+        "gain30": 19371,
+        "gain7": 4400,
+        "gain7_source": "findarepo"
+      },
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "created": "2024-04-15",
+      "pushed": "2026-12-10",
+      "archived": false,
+      "star_check": "findarepo: looks organic",
+      "last_featured": null,
+      "score": 35.3,
+      "independent_sources": 2,
+      "age_days": 970,
+      "floors_failed": [
+        "on the blocklist"
+      ]
+    },
+    {
+      "repo": "lemomo-ai/lemo-opuscar",
+      "sources": {
+        "github-trending": {
+          "monthly": true
+        }
+      },
+      "signals": {
+        "stars": 28216,
+        "gain30": 13554,
+        "gain7": 3542,
+        "gain7_source": "findarepo (per-day x 7)"
+      },
+      "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
+      "created": "2026-09-26",
+      "pushed": "2026-11-26",
+      "archived": false,
+      "star_check": "findarepo: looks organic",
+      "last_featured": null,
+      "score": 33.9,
+      "independent_sources": 1,
+      "age_days": 76,
+      "floors_failed": [
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "affaan-m/ECC",
+      "sources": {
+        "github-trending": {
+          "weekly": true,
+          "monthly": true
+        }
+      },
+      "signals": {
+        "stars": 321120,
+        "gain7": 5302,
+        "gain30": 21342
+      },
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "created": "2026-01-18",
+      "pushed": "2026-11-20",
+      "archived": false,
+      "last_featured": "2026-10-02",
+      "score": 33.7,
+      "independent_sources": 1,
+      "age_days": 327,
+      "floors_failed": [
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "vercel-labs/agent-skills",
+      "sources": {
+        "github-trending": {
+          "monthly": true
+        },
+        "skills.sh": {
+          "lists": [
+            "all-time",
+            "trending"
+          ]
+        }
+      },
+      "signals": {
+        "stars": 35804,
+        "gain30": 2037,
+        "installs": 1950800,
+        "skills": 2
+      },
+      "description": "Vercel's official collection of agent skills",
+      "created": "2025-12-08",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "last_featured": null,
+      "score": 33.7,
+      "independent_sources": 2,
+      "age_days": 368,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d"
+      ]
+    },
+    {
+      "repo": "mvanhorn/last30days-skill",
+      "sources": {
+        "github-trending": {
+          "monthly": true
+        }
+      },
+      "signals": {
+        "stars": 83419,
+        "gain30": 16266,
+        "gain7": 3836,
+        "gain7_source": "findarepo (per-day x 7)"
+      },
+      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources.",
+      "created": "2026-01-23",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "star_check": "findarepo: looks organic",
+      "last_featured": null,
+      "score": 33.1,
+      "independent_sources": 1,
+      "age_days": 322,
+      "floors_failed": [
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "ethanplusai/sellbird",
+      "sources": {
+        "github-trending": {
+          "weekly": true,
+          "monthly": true
+        }
+      },
+      "signals": {
+        "stars": 10471,
+        "gain7": 2255,
+        "gain30": 5259
+      },
+      "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+      "created": "2026-03-12",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "last_featured": null,
+      "score": 32.8,
+      "independent_sources": 1,
+      "age_days": 274,
+      "floors_failed": [
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "google-labs-code/stitch-skills",
+      "sources": {
+        "github-trending": {
+          "monthly": true
+        }
+      },
+      "signals": {
+        "stars": 17806,
+        "gain30": 9074,
+        "gain7": 2500,
+        "gain7_source": "findarepo"
+      },
+      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+      "created": "2026-01-16",
+      "pushed": "2026-12-10",
+      "archived": false,
+      "star_check": "findarepo: looks organic",
+      "last_featured": null,
+      "score": 32.8,
+      "independent_sources": 1,
+      "age_days": 329,
+      "floors_failed": [
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "sources": {
+        "github-trending": {
+          "monthly": true
+        }
+      },
+      "signals": {
+        "stars": 162406,
+        "gain30": 15005,
+        "gain7": 4018,
+        "gain7_source": "findarepo (per-day x 7)"
+      },
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "created": "2025-11-30",
+      "pushed": "2026-12-10",
+      "archived": false,
+      "star_check": "findarepo: looks organic",
+      "last_featured": null,
+      "score": 32.7,
+      "independent_sources": 1,
+      "age_days": 376,
+      "floors_failed": [
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "heygen-com/hyperframes",
+      "sources": {
+        "skills.sh": {
+          "lists": [
+            "all-time",
+            "trending"
+          ]
+        }
+      },
+      "signals": {
+        "installs": 8212300,
+        "skills": 8,
+        "stars": 98587,
+        "gain7": 3900,
+        "gain7_source": "findarepo"
+      },
+      "created": "2026-03-10",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "star_check": "findarepo: looks organic",
+      "last_featured": "2026-11-27",
+      "score": 32.7,
+      "independent_sources": 1,
+      "age_days": 276,
+      "floors_failed": [
+        "fewer than 2 independent sources",
+        "featured 2026-11-27 (8-week cool-down)"
+      ]
+    },
+    {
+      "repo": "HKUDS/CLI-Anything",
+      "sources": {
+        "github-trending": {
+          "monthly": true
+        }
+      },
+      "signals": {
+        "stars": 72665,
+        "gain30": 14158,
+        "gain7": 3100,
+        "gain7_source": "findarepo"
+      },
+      "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+      "created": "2026-03-08",
+      "pushed": "2026-09-22",
+      "archived": false,
+      "star_check": "findarepo: looks organic",
+      "last_featured": null,
+      "score": 32.5,
+      "independent_sources": 1,
+      "age_days": 278,
+      "floors_failed": [
+        "fewer than 2 independent sources",
+        "no commit in 30 days"
+      ]
+    },
+    {
+      "repo": "tashfeenahmed/freellmapi",
+      "sources": {
+        "github-trending": {
+          "monthly": true
+        }
+      },
+      "signals": {
+        "stars": 64439,
+        "gain30": 14547,
+        "gain7": 2700,
+        "gain7_source": "findarepo"
+      },
+      "description": "10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.",
+      "created": "2026-04-21",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "star_check": "findarepo: looks organic",
+      "last_featured": "2026-10-23",
+      "score": 32.3,
+      "independent_sources": 1,
+      "age_days": 234,
+      "floors_failed": [
+        "fewer than 2 independent sources",
+        "featured 2026-10-23 (8-week cool-down)"
+      ]
+    },
+    {
+      "repo": "Graphify-Labs/graphify",
+      "sources": {
+        "github-trending": {
+          "monthly": true
+        }
+      },
+      "signals": {
+        "stars": 159728,
+        "gain30": 14398,
+        "gain7": 2793,
+        "gain7_source": "findarepo (per-day x 7)"
+      },
+      "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
+      "created": "2026-04-03",
+      "pushed": "2026-12-09",
+      "archived": false,
+      "star_check": "findarepo: looks organic",
+      "last_featured": "2026-10-23",
+      "score": 32,
+      "independent_sources": 1,
+      "age_days": 252,
+      "floors_failed": [
+        "fewer than 2 independent sources",
+        "featured 2026-10-23 (8-week cool-down)"
+      ]
+    },
+    {
+      "repo": "blader/humanizer",
+      "sources": {
+        "github-trending": {
+          "monthly": true
+        }
+      },
+      "signals": {
+        "stars": 79423,
+        "gain30": 11978,
+        "gain7": 2653,
+        "gain7_source": "findarepo (per-day x 7)"
+      },
+      "description": "Agent skill that removes signs of AI-generated writing from text",
+      "created": "2026-01-18",
+      "pushed": "2026-11-19",
+      "archived": false,
+      "star_check": "findarepo: looks organic",
+      "last_featured": null,
+      "score": 31.8,
+      "independent_sources": 1,
+      "age_days": 327,
+      "floors_failed": [
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "jingyaogong/minimind",
+      "sources": {
+        "github-trending": {
+          "monthly": true
+        }
+      },
+      "signals": {
+        "stars": 76542,
+        "gain30": 11593,
+        "gain7": 2471,
+        "gain7_source": "findarepo (per-day x 7)"
+      },
+      "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+      "created": "2024-07-27",
+      "pushed": "2026-11-26",
+      "archived": false,
+      "star_check": "findarepo: looks organic",
+      "last_featured": null,
+      "score": 31.6,
+      "independent_sources": 1,
+      "age_days": 867,
+      "floors_failed": [
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "milind-soni/OpenMausBot",
+      "sources": {
+        "github-trending": {
+          "monthly": true
+        }
+      },
+      "signals": {
+        "stars": 31844,
+        "gain30": 11559,
+        "gain7": 1900,
+        "gain7_source": "findarepo"
+      },
+      "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
+      "created": "2026-08-11",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "star_check": "findarepo: looks organic",
+      "last_featured": "2026-11-06",
+      "score": 31.6,
+      "independent_sources": 1,
+      "age_days": 122,
+      "floors_failed": [
+        "fewer than 2 independent sources",
+        "featured 2026-11-06 (8-week cool-down)"
+      ]
+    },
+    {
+      "repo": "bilalgursen/liquid-glass",
+      "sources": {
+        "trendshift": {
+          "monthly": 13
+        },
+        "findarepo": {
+          "2026-12-11": 8,
+          "2026-12-10": 8,
+          "2026-12-09": 8,
+          "2026-12-08": 8,
+          "2026-12-07": 8
+        }
+      },
+      "signals": {
+        "stars": 5854,
+        "gain7": 5854,
+        "gain7_source": "findarepo (per-day x 7) (capped at total stars)"
+      },
+      "created": "2026-10-29",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "star_check": "findarepo: looks organic",
+      "last_featured": null,
+      "score": 31.2,
+      "independent_sources": 2,
+      "age_days": 43,
+      "floors_failed": []
+    },
+    {
+      "repo": "zed-industries/gpui",
+      "sources": {
+        "github-trending": {
+          "daily": true
+        },
+        "trendshift": {
+          "daily": 18
+        }
+      },
+      "signals": {
+        "stars": 5100,
+        "gain1": 1078
+      },
+      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "created": "2022-06-20",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "last_featured": null,
+      "score": 31,
+      "independent_sources": 2,
+      "age_days": 1635,
+      "floors_failed": []
+    },
+    {
+      "repo": "Vincentwei1021/video-shotcraft",
+      "sources": {
+        "github-trending": {
+          "monthly": true
+        }
+      },
+      "signals": {
+        "stars": 26460,
+        "gain30": 7991,
+        "gain7": 1800,
+        "gain7_source": "findarepo"
+      },
+      "description": "AI video skill for Claude Code &amp; Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench &amp; JianYing (CapCut CN) export.",
+      "created": "2026-07-19",
+      "pushed": "2026-12-09",
+      "archived": false,
+      "star_check": "findarepo: looks organic",
+      "last_featured": "2026-09-04",
+      "score": 31,
+      "independent_sources": 1,
+      "age_days": 145,
+      "floors_failed": [
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "cursor/plugins",
+      "sources": {
+        "github-trending": {
+          "weekly": true,
+          "monthly": true
+        }
+      },
+      "signals": {
+        "stars": 23248,
+        "gain7": 1756,
+        "gain30": 7199
+      },
+      "description": "Cursor plugin specification and official plugins",
+      "created": "2026-01-23",
+      "pushed": "2026-12-10",
+      "archived": false,
+      "last_featured": null,
+      "score": 30.9,
+      "independent_sources": 1,
+      "age_days": 322,
+      "floors_failed": [
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "AgriciDaniel/claude-seo",
+      "sources": {
+        "github-trending": {
+          "monthly": true
+        }
+      },
+      "signals": {
+        "stars": 35443,
+        "gain30": 7660,
+        "gain7": 1600,
+        "gain7_source": "findarepo"
+      },
+      "description": "Universal SEO skill for Claude Code. 29 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/HTML/Excel reporting. 11 optional extensions for live SEO data.",
+      "created": "2026-02-07",
+      "pushed": "2026-12-01",
+      "archived": false,
+      "star_check": "findarepo: looks organic",
+      "last_featured": "2026-11-06",
+      "score": 30.4,
+      "independent_sources": 1,
+      "age_days": 307,
+      "floors_failed": [
+        "fewer than 2 independent sources",
+        "on the blocklist",
+        "featured 2026-11-06 (8-week cool-down)"
+      ]
+    },
+    {
+      "repo": "yt-dlp/yt-dlp",
+      "sources": {
+        "github-trending": {
+          "monthly": true
+        }
+      },
+      "signals": {
+        "stars": 214625,
+        "gain30": 8384,
+        "gain7": 1800,
+        "gain7_source": "findarepo"
+      },
+      "description": "A feature-rich command-line audio/video downloader",
+      "created": "2020-10-26",
+      "pushed": "2026-12-10",
+      "archived": false,
+      "star_check": "findarepo: looks organic",
+      "last_featured": null,
+      "score": 30.2,
+      "independent_sources": 1,
+      "age_days": 2237,
+      "floors_failed": [
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "obsidianmd/obsidian-skills",
+      "sources": {
+        "github-trending": {
+          "monthly": true
+        }
+      },
+      "signals": {
+        "stars": 58054,
+        "gain30": 6508,
+        "gain7": 1800,
+        "gain7_source": "findarepo"
+      },
+      "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
+      "created": "2026-01-02",
+      "pushed": "2026-11-26",
+      "archived": false,
+      "star_check": "findarepo: looks organic",
+      "last_featured": null,
+      "score": 30.1,
+      "independent_sources": 1,
+      "age_days": 343,
+      "floors_failed": [
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "unslothai/unsloth",
+      "sources": {
+        "github-trending": {
+          "weekly": true,
+          "monthly": true
+        }
+      },
+      "signals": {
+        "stars": 83255,
+        "gain7": 2496,
+        "gain30": 4071
+      },
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "created": "2023-11-29",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "last_featured": null,
+      "score": 29.7,
+      "independent_sources": 1,
+      "age_days": 1108,
+      "floors_failed": [
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "coreyhaines31/marketingskills",
+      "sources": {
+        "github-trending": {
+          "weekly": true,
+          "monthly": true
+        }
+      },
+      "signals": {
+        "stars": 65738,
+        "gain7": 1486,
+        "gain30": 6235
+      },
+      "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+      "created": "2026-01-15",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "last_featured": "2026-11-27",
+      "score": 29.6,
+      "independent_sources": 1,
+      "age_days": 330,
+      "floors_failed": [
+        "fewer than 2 independent sources",
+        "featured 2026-11-27 (8-week cool-down)"
+      ]
+    },
+    {
+      "repo": "ZhuLinsen/daily_stock_analysis",
+      "sources": {
+        "github-trending": {
+          "monthly": true
+        }
+      },
+      "signals": {
+        "stars": 77149,
+        "gain30": 7934,
+        "gain7": 1106,
+        "gain7_source": "findarepo (per-day x 7)"
+      },
+      "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+      "created": "2026-01-10",
+      "pushed": "2026-12-09",
+      "archived": false,
+      "star_check": "findarepo: looks organic",
+      "last_featured": null,
+      "score": 29.4,
+      "independent_sources": 1,
+      "age_days": 335,
+      "floors_failed": [
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "ahujasid/mcp-for-blender",
+      "sources": {
+        "github-trending": {
+          "monthly": true
+        }
+      },
+      "signals": {
+        "stars": 38308,
+        "gain30": 4440,
+        "gain7": 1300,
+        "gain7_source": "findarepo"
+      },
+      "description": "Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.",
+      "created": "2025-03-07",
+      "pushed": "2026-12-08",
+      "archived": false,
+      "star_check": "findarepo: looks organic",
+      "last_featured": null,
+      "score": 28.9,
+      "independent_sources": 1,
+      "age_days": 644,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "Anil-matcha/Open-Generative-AI",
+      "sources": {
+        "github-trending": {
+          "monthly": true
+        }
+      },
+      "signals": {
+        "stars": 38564,
+        "gain30": 4784,
+        "gain7": 1092,
+        "gain7_source": "findarepo (per-day x 7)"
+      },
+      "description": "Uncensored AI Image &amp; Video Generator — Free AI image &amp; video generation studio with 800+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed.",
+      "created": "2023-05-09",
+      "pushed": "2026-12-10",
+      "archived": false,
+      "star_check": "findarepo: looks organic",
+      "last_featured": null,
+      "score": 28.7,
+      "independent_sources": 1,
+      "age_days": 1312,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "vercel-labs/agent-browser",
+      "sources": {
+        "skills.sh": {
+          "lists": [
+            "all-time",
+            "trending"
+          ]
+        }
+      },
+      "signals": {
+        "installs": 2000000,
+        "skills": 1,
+        "stars": 56089,
+        "gain7": 1100,
+        "gain7_source": "findarepo"
+      },
+      "created": "2026-01-11",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "star_check": "findarepo: looks organic",
+      "last_featured": "2026-11-20",
+      "score": 28.7,
+      "independent_sources": 1,
+      "age_days": 334,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources",
+        "featured 2026-11-20 (8-week cool-down)"
+      ]
+    },
+    {
+      "repo": "XiaomingX/ai-money-maker-handbook",
+      "sources": {
+        "github-trending": {
+          "daily": true
+        },
+        "trendshift": {
+          "daily": 10
+        }
+      },
+      "signals": {
+        "stars": 11823,
+        "gain1": 1312
+      },
+      "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+      "created": "2024-11-12",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "last_featured": null,
+      "score": 28.6,
+      "independent_sources": 2,
+      "age_days": 759,
+      "floors_failed": []
+    },
+    {
+      "repo": "THU-MAIC/OpenMAIC",
+      "sources": {
+        "github-trending": {
+          "daily": true,
+          "weekly": true,
+          "monthly": true
+        }
+      },
+      "signals": {
+        "stars": 46810,
+        "gain1": 207,
+        "gain7": 1128,
+        "gain30": 3680
+      },
+      "description": "Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click",
+      "created": "2026-03-11",
+      "pushed": "2026-12-10",
+      "archived": false,
+      "last_featured": null,
+      "score": 28.2,
+      "independent_sources": 1,
+      "age_days": 275,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "RinDig/icm-architect",
+      "sources": {
+        "github-trending": {
+          "weekly": true
+        },
+        "trendshift": {
+          "monthly": 5
+        }
+      },
+      "signals": {
+        "stars": 11159,
+        "gain7": 8477
+      },
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "created": "2026-07-18",
+      "pushed": "2026-10-24",
+      "archived": false,
+      "last_featured": null,
+      "score": 28.2,
+      "independent_sources": 2,
+      "age_days": 146,
+      "floors_failed": [
+        "no commit in 30 days"
+      ]
+    },
+    {
+      "repo": "jackwener/OpenCLI",
+      "sources": {
+        "github-trending": {
+          "weekly": true,
+          "monthly": true
+        }
+      },
+      "signals": {
+        "stars": 33117,
+        "gain7": 1540,
+        "gain30": 2177
+      },
+      "description": "Make Any Website your CLI &amp; automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+      "created": "2026-03-14",
+      "pushed": "2026-12-09",
+      "archived": false,
+      "last_featured": null,
+      "score": 28.1,
+      "independent_sources": 1,
+      "age_days": 272,
+      "floors_failed": [
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "LadybirdBrowser/ladybird",
+      "sources": {
+        "github-trending": {
+          "monthly": true
+        }
+      },
+      "signals": {
+        "stars": 71355,
+        "gain30": 4548,
+        "gain7": 859,
+        "gain7_source": "findarepo"
+      },
+      "description": "Truly independent web browser",
+      "created": "2024-05-30",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "star_check": "findarepo: looks organic",
+      "last_featured": null,
+      "score": 28,
+      "independent_sources": 1,
+      "age_days": 925,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "MiniMax-AI/minimax-code",
+      "sources": {
+        "github-trending": {
+          "daily": true
+        }
+      },
+      "signals": {
+        "stars": 3211,
+        "gain1": 413
+      },
+      "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+      "created": "2026-06-01",
+      "pushed": "2026-12-10",
+      "archived": false,
+      "last_featured": null,
+      "score": 27.7,
+      "independent_sources": 1,
+      "age_days": 193,
+      "floors_failed": [
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "jundot/omlx",
+      "sources": {
+        "github-trending": {
+          "weekly": true,
+          "monthly": true
+        }
+      },
+      "signals": {
+        "stars": 25437,
+        "gain7": 1179,
+        "gain30": 1928
+      },
+      "description": "LLM inference server with continuous batching &amp; SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "created": "2026-02-13",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "last_featured": null,
+      "score": 27.4,
+      "independent_sources": 1,
+      "age_days": 301,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "bradautomates/claude-video",
+      "sources": {
+        "github-trending": {
+          "monthly": true
+        }
+      },
+      "signals": {
+        "stars": 23349,
+        "gain30": 2938,
+        "gain7": 752,
+        "gain7_source": "findarepo"
+      },
+      "description": "Give Claude the ability to watch any video. /watch downloads, extracts frames, transcribes, hands it all to Claude.",
+      "created": "2026-04-24",
+      "pushed": "2026-09-25",
+      "archived": false,
+      "star_check": "findarepo: looks organic",
+      "last_featured": null,
+      "score": 27.3,
+      "independent_sources": 1,
+      "age_days": 231,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources",
+        "no commit in 30 days"
+      ]
+    },
+    {
+      "repo": "usemoss/moss",
+      "sources": {
+        "github-trending": {
+          "daily": true
+        }
+      },
+      "signals": {
+        "stars": 4325,
+        "gain1": 516
+      },
+      "description": "Low-latency LLM inference with built-in retrieval for voice, web, and long-running agents. Python, TypeScript, and an OpenAI-compatible API.",
+      "created": "2025-10-04",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "last_featured": null,
+      "score": 27,
+      "independent_sources": 1,
+      "age_days": 433,
+      "floors_failed": [
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "microsoft/playwright",
+      "sources": {
+        "github-trending": {
+          "monthly": true
+        }
+      },
+      "signals": {
+        "stars": 102322,
+        "gain30": 2715,
+        "gain7": 623,
+        "gain7_source": "findarepo (per-day x 7)"
+      },
+      "description": "Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API.",
+      "created": "2019-11-15",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "star_check": "findarepo: looks organic",
+      "last_featured": null,
+      "score": 26.5,
+      "independent_sources": 1,
+      "age_days": 2583,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "greensock/GSAP",
+      "sources": {
+        "github-trending": {
+          "monthly": true
+        }
+      },
+      "signals": {
+        "stars": 32128,
+        "gain30": 1765,
+        "gain7": 420,
+        "gain7_source": "findarepo"
+      },
+      "description": "GSAP (GreenSock Animation Platform): high-performance JavaScript animation for anything JavaScript can touch. 100% free, including every plugin.",
+      "created": "2012-09-21",
+      "pushed": "2026-11-04",
+      "archived": false,
+      "star_check": "findarepo: looks organic",
+      "last_featured": null,
+      "score": 25.2,
+      "independent_sources": 1,
+      "age_days": 5194,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources",
+        "no commit in 30 days"
+      ]
+    },
+    {
+      "repo": "serhii-londar/open-source-mac-os-apps",
+      "sources": {
+        "github-trending": {
+          "daily": true,
+          "weekly": true,
+          "monthly": true
+        }
+      },
+      "signals": {
+        "stars": 52239,
+        "gain1": 498,
+        "gain7": 602,
+        "gain30": 1009
+      },
+      "description": "🚀 Awesome list of open source applications for macOS. https://serhii-londar.github.io/open-source-mac-os-apps https://t.me/s/opensourcemacosapps",
+      "created": "2017-11-03",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "last_featured": null,
+      "score": 24.7,
+      "independent_sources": 1,
+      "age_days": 3325,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "louislam/uptime-kuma",
+      "sources": {
+        "github-trending": {
+          "monthly": true
+        }
+      },
+      "signals": {
+        "stars": 95414,
+        "gain30": 2154,
+        "gain7": 245,
+        "gain7_source": "findarepo (per-day x 7)"
+      },
+      "description": "A fancy self-hosted monitoring tool",
+      "created": "2021-07-03",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "star_check": "findarepo: looks organic",
+      "last_featured": null,
+      "score": 24.6,
+      "independent_sources": 1,
+      "age_days": 1987,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "lobehub/lobehub",
+      "sources": {
+        "github-trending": {
+          "monthly": true
+        }
+      },
+      "signals": {
+        "stars": 86600,
+        "gain30": 2000,
+        "gain7": 203,
+        "gain7_source": "findarepo"
+      },
+      "description": "🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better every week.",
+      "created": "2023-05-21",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "star_check": "findarepo: looks organic",
+      "last_featured": null,
+      "score": 24.2,
+      "independent_sources": 1,
+      "age_days": 1300,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "QwenLM/qwen-code",
+      "sources": {
+        "github-trending": {
+          "monthly": true
+        }
+      },
+      "signals": {
+        "stars": 31298,
+        "gain30": 2243,
+        "gain7": 132,
+        "gain7_source": "findarepo (per-day x 7)"
+      },
+      "description": "An open-source AI coding agent that lives in your terminal.",
+      "created": "2025-06-26",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "star_check": "findarepo: looks organic",
+      "last_featured": null,
+      "score": 23.7,
+      "independent_sources": 1,
+      "age_days": 533,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "twobirdsfly/Hentai-Park",
+      "sources": {
+        "github-trending": {
+          "weekly": true
+        },
+        "trendshift": {
+          "daily": 3,
+          "monthly": 12
+        }
+      },
+      "signals": {
+        "stars": 7543,
+        "gain7": 3968
+      },
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "created": "2026-10-11",
+      "pushed": "2026-12-09",
+      "archived": false,
+      "last_featured": null,
+      "score": 23.5,
+      "independent_sources": 2,
+      "age_days": 61,
+      "floors_failed": []
+    },
+    {
+      "repo": "PostHog/posthog",
+      "sources": {
+        "github-trending": {
+          "monthly": true
+        }
+      },
+      "signals": {
+        "stars": 41492,
+        "gain30": 857,
+        "gain7": 156,
+        "gain7_source": "findarepo"
+      },
+      "description": "🦔 PostHog is the leading platform for building self-driving products. Our developer tools – AI observability, analytics, session replay, flags, experiments, error tracking, logs, and more – capture all the context agents need to diagnose problems, uncover opportunities, and ship fixes. Steer it all from Slack, web, desktop, or the MCP.",
+      "created": "2020-01-23",
+      "pushed": "2026-12-09",
+      "archived": false,
+      "star_check": "findarepo: looks organic",
+      "last_featured": null,
+      "score": 22.2,
+      "independent_sources": 1,
+      "age_days": 2514,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "magnitudedev/magnitude",
+      "sources": {
+        "github-trending": {
+          "weekly": true
+        },
+        "trendshift": {
+          "daily": 25,
+          "monthly": 6
+        }
+      },
+      "signals": {
+        "stars": 17184,
+        "gain7": 6347
+      },
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "created": "2026-06-12",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "last_featured": null,
+      "score": 21.9,
+      "independent_sources": 2,
+      "age_days": 182,
+      "floors_failed": []
+    },
+    {
+      "repo": "jesdga95/basalt",
+      "sources": {
+        "github-trending": {
+          "weekly": true
+        }
+      },
+      "signals": {
+        "stars": 5920,
+        "gain7": 2859
+      },
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "created": "2026-10-06",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "last_featured": null,
+      "score": 21.4,
+      "independent_sources": 1,
+      "age_days": 66,
+      "floors_failed": [
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "Niko1221/Strata",
+      "sources": {
+        "github-trending": {
+          "weekly": true
+        },
+        "trendshift": {
+          "monthly": 14
+        },
+        "findarepo": {
+          "2026-12-11": 10,
+          "2026-12-10": 10,
+          "2026-12-09": 10,
+          "2026-12-08": 10,
+          "2026-12-07": 10
+        }
+      },
+      "signals": {
+        "stars": 60290,
+        "gain7": 9398
+      },
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "created": "2026-09-24",
+      "pushed": "2026-12-09",
+      "archived": false,
+      "star_check": "findarepo: looks organic",
+      "last_featured": "2026-10-02",
+      "score": 21.3,
+      "independent_sources": 3,
+      "age_days": 78,
+      "floors_failed": []
+    },
+    {
+      "repo": "p-e-w/heretic",
+      "sources": {
+        "github-trending": {
+          "monthly": true
+        },
+        "hacker-news": {
+          "points": 1183,
+          "id": "50676672",
+          "date": "2026-11-28"
+        }
+      },
+      "signals": {
+        "stars": 46740,
+        "gain30": 6655
+      },
+      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+      "created": "2025-09-21",
+      "pushed": "2026-11-28",
+      "archived": true,
+      "last_featured": null,
+      "score": 21.2,
+      "independent_sources": 2,
+      "age_days": 446,
+      "floors_failed": [
+        "archived"
+      ]
+    },
+    {
+      "repo": "obra/superpowers",
+      "sources": {
+        "github-trending": {
+          "monthly": true
+        }
+      },
+      "signals": {
+        "stars": 336245,
+        "gain30": 24535
+      },
+      "description": "An agentic skills framework &amp; software development methodology that works.",
+      "created": "2025-10-09",
+      "pushed": "2026-11-03",
+      "archived": false,
+      "last_featured": "2026-10-30",
+      "score": 20.6,
+      "independent_sources": 1,
+      "age_days": 428,
+      "floors_failed": [
+        "fewer than 2 independent sources",
+        "no commit in 30 days",
+        "featured 2026-10-30 (8-week cool-down)"
+      ]
+    },
+    {
+      "repo": "wrong-nebula/sculta",
+      "sources": {
+        "findarepo": {
+          "2026-12-11": 3,
+          "2026-12-10": 3,
+          "2026-12-09": 3,
+          "2026-12-08": 3,
+          "2026-12-07": 3,
+          "2026-12-06": 2,
+          "2026-12-05": 2
+        }
+      },
+      "signals": {
+        "stars": 18031,
+        "gain30_source": "all stars since launch",
+        "gain30": 18031
+      },
+      "created": "2026-12-02",
+      "pushed": "2026-12-10",
+      "archived": false,
+      "last_featured": null,
+      "score": 20.1,
+      "independent_sources": 1,
+      "age_days": 9,
+      "floors_failed": [
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "BitterSecurity/Decepticon",
+      "sources": {
+        "github-trending": {
+          "daily": true,
+          "weekly": true
+        },
+        "trendshift": {
+          "monthly": 19
+        }
+      },
+      "signals": {
+        "stars": 10872,
+        "gain1": 844,
+        "gain7": 3337
+      },
+      "description": "Autonomous Hacking Agent for Red Team",
+      "created": "2025-06-06",
+      "pushed": "2026-12-09",
+      "archived": false,
+      "last_featured": null,
+      "score": 20,
+      "independent_sources": 2,
+      "age_days": 553,
+      "floors_failed": []
+    },
+    {
+      "repo": "mattpocock/skills",
+      "sources": {
+        "skills.sh": {
+          "lists": [
+            "all-time",
+            "trending",
+            "hot"
+          ]
+        }
+      },
+      "signals": {
+        "installs": 12880630,
+        "skills": 17,
+        "stars": 344793
+      },
+      "created": "2026-02-03",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "last_featured": "2026-11-27",
+      "score": 20,
+      "independent_sources": 1,
+      "age_days": 311,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources",
+        "featured 2026-11-27 (8-week cool-down)"
+      ]
+    },
+    {
+      "repo": "meta/astryx",
+      "sources": {
+        "github-trending": {
+          "monthly": true
+        }
+      },
+      "signals": {
+        "stars": 35963,
+        "gain30": 14231
+      },
+      "description": "An open source design system that's fully customizable and agent ready",
+      "created": "2026-01-09",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "last_featured": null,
+      "score": 19.6,
+      "independent_sources": 1,
+      "age_days": 336,
+      "floors_failed": [
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "nvdriver/nvdriver",
+      "sources": {
+        "hacker-news": {
+          "points": 956,
+          "id": "50698903",
+          "date": "2026-11-30"
+        }
+      },
+      "signals": {
+        "stars": 7997,
+        "gain30_source": "all stars since launch",
+        "gain30": 7997
+      },
+      "created": "2026-11-27",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "last_featured": null,
+      "score": 19.6,
+      "independent_sources": 1,
+      "age_days": 14,
+      "floors_failed": [
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "kajisho5/ffmpeg-skill",
+      "sources": {
+        "github-trending": {
+          "monthly": true
+        }
+      },
+      "signals": {
+        "stars": 15894,
+        "gain30": 10809
+      },
+      "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+      "created": "2026-09-03",
+      "pushed": "2026-12-10",
+      "archived": false,
+      "last_featured": "2026-11-27",
+      "score": 19.1,
+      "independent_sources": 1,
+      "age_days": 99,
+      "floors_failed": [
+        "fewer than 2 independent sources",
+        "featured 2026-11-27 (8-week cool-down)"
+      ]
+    },
+    {
+      "repo": "wrong-nebula/sculta",
+      "sources": {
+        "trendshift": {
+          "monthly": 2
+        },
+        "github-search": {
+          "45d": true
+        }
+      },
+      "signals": {
+        "stars": 18031,
+        "gain30_source": "all stars since launch",
+        "gain30": 18031
+      },
+      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+      "created": "2026-12-02",
+      "pushed": "2026-12-10",
+      "archived": false,
+      "last_featured": null,
+      "score": 19.1,
+      "independent_sources": 1,
+      "age_days": 9,
+      "floors_failed": [
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "nightly-labs/openbot",
+      "sources": {
+        "github-trending": {
+          "monthly": true
+        }
+      },
+      "signals": {
+        "stars": 16161,
+        "gain30": 9251
+      },
+      "description": "A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control, and agent-to-agent collaboration.",
+      "created": "2026-08-12",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "last_featured": null,
+      "score": 18.8,
+      "independent_sources": 1,
+      "age_days": 121,
+      "floors_failed": [
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "NVIDIA/auto-ontology",
+      "sources": {
+        "github-trending": {
+          "monthly": true
+        }
+      },
+      "signals": {
+        "stars": 19928,
+        "gain30": 8599
+      },
+      "description": "Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM and agent workflows.",
+      "created": "2026-04-27",
+      "pushed": "2026-12-09",
+      "archived": false,
+      "last_featured": "2026-11-06",
+      "score": 18.7,
+      "independent_sources": 1,
+      "age_days": 228,
+      "floors_failed": [
+        "fewer than 2 independent sources",
+        "featured 2026-11-06 (8-week cool-down)"
+      ]
+    },
+    {
+      "repo": "magentosh/superpowers",
+      "sources": {
+        "skills.sh": {
+          "lists": [
+            "all-time"
+          ]
+        }
+      },
+      "signals": {
+        "installs": 3921800,
+        "skills": 4,
+        "stars": 7
+      },
+      "created": "2026-08-28",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "last_featured": null,
+      "score": 18.5,
+      "independent_sources": 1,
+      "age_days": 105,
+      "floors_failed": [
+        "under 3K stars",
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "backnotprop/plannotator",
+      "sources": {
+        "github-trending": {
+          "monthly": true
+        }
+      },
+      "signals": {
+        "stars": 17187,
+        "gain30": 7241
+      },
+      "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
+      "created": "2025-12-28",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "last_featured": null,
+      "score": 18.4,
+      "independent_sources": 1,
+      "age_days": 348,
+      "floors_failed": [
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "google/anneal",
+      "sources": {
+        "hacker-news": {
+          "points": 770,
+          "id": "50818064",
+          "date": "2026-12-09"
+        }
+      },
+      "signals": {
+        "stars": 4261,
+        "gain30_source": "all stars since launch",
+        "gain30": 4261
+      },
+      "created": "2026-11-24",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "last_featured": null,
+      "score": 18.4,
+      "independent_sources": 1,
+      "age_days": 17,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "tradermonty/claude-trading-skills",
+      "sources": {
+        "github-trending": {
+          "monthly": true
+        }
+      },
+      "signals": {
+        "stars": 10590,
+        "gain30": 6808
+      },
+      "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
+      "created": "2025-10-19",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "last_featured": null,
+      "score": 18.3,
+      "independent_sources": 1,
+      "age_days": 418,
+      "floors_failed": [
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "openai/mcpfs",
+      "sources": {
+        "hacker-news": {
+          "points": 140,
+          "id": "50773105",
+          "date": "2026-12-05"
+        }
+      },
+      "signals": {
+        "stars": 3753,
+        "gain30_source": "all stars since launch",
+        "gain30": 3753
+      },
+      "created": "2026-12-01",
+      "pushed": "2026-12-01",
+      "archived": false,
+      "last_featured": null,
+      "score": 18.2,
+      "independent_sources": 1,
+      "age_days": 10,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "PurpleDoubleD/locally-uncensored",
+      "sources": {
+        "github-trending": {
+          "daily": true,
+          "weekly": true
+        }
+      },
+      "signals": {
+        "stars": 7866,
+        "gain1": 1036,
+        "gain7": 2244
+      },
+      "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+      "created": "2026-03-24",
+      "pushed": "2026-12-10",
+      "archived": false,
+      "last_featured": null,
+      "score": 18,
+      "independent_sources": 1,
+      "age_days": 262,
+      "floors_failed": [
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "ag-ui-protocol/ag-ui",
+      "sources": {
+        "github-trending": {
+          "monthly": true
+        }
+      },
+      "signals": {
+        "stars": 22836,
+        "gain30": 5808
+      },
+      "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+      "created": "2025-05-07",
+      "pushed": "2026-12-08",
+      "archived": false,
+      "last_featured": null,
+      "score": 18,
+      "independent_sources": 1,
+      "age_days": 583,
+      "floors_failed": [
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "erkamyaman/rust-anything",
+      "sources": {
+        "github-search": {
+          "45d": true
+        }
+      },
+      "signals": {
+        "stars": 16061,
+        "gain30_source": "all stars since launch",
+        "gain30": 16061
+      },
+      "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby…",
+      "created": "2026-11-16",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "last_featured": "2026-11-20",
+      "score": 17.8,
+      "independent_sources": 0,
+      "age_days": 25,
+      "floors_failed": [
+        "fewer than 2 independent sources",
+        "featured 2026-11-20 (8-week cool-down)"
+      ]
+    },
+    {
+      "repo": "ArnasDon/wacrm",
+      "sources": {
+        "github-trending": {
+          "daily": true,
+          "weekly": true
+        }
+      },
+      "signals": {
+        "stars": 4361,
+        "gain1": 144,
+        "gain7": 1372
+      },
+      "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+      "created": "2026-04-16",
+      "pushed": "2026-12-10",
+      "archived": false,
+      "last_featured": null,
+      "score": 17.7,
+      "independent_sources": 1,
+      "age_days": 239,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "DeanChensj/jiangshan-map",
+      "sources": {
+        "github-trending": {
+          "monthly": true
+        }
+      },
+      "signals": {
+        "stars": 10388,
+        "gain30": 5149
+      },
+      "description": "江山时序 · 中国历史交互地图时间轴 (403 BCE – Present) | Interactive Historical Atlas of China across 18 dynasties, 200+ territory snapshots, ancient-to-modern place genealogy &amp; classical poetry routes",
+      "created": "2026-07-23",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "last_featured": null,
+      "score": 17.7,
+      "independent_sources": 1,
+      "age_days": 141,
+      "floors_failed": [
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "designed-by-ai/skills",
+      "sources": {
+        "skills.sh": {
+          "lists": [
+            "all-time",
+            "trending",
+            "hot"
+          ]
+        }
+      },
+      "signals": {
+        "installs": 1900000,
+        "skills": 1,
+        "stars": 60
+      },
+      "created": "2026-09-04",
+      "pushed": "2026-11-30",
+      "archived": false,
+      "last_featured": null,
+      "score": 17.7,
+      "independent_sources": 1,
+      "age_days": 98,
+      "floors_failed": [
+        "under 3K stars",
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "beltsh/superpowers",
+      "sources": {
+        "skills.sh": {
+          "lists": [
+            "trending"
+          ]
+        }
+      },
+      "signals": {
+        "installs": 51300,
+        "skills": 6,
+        "stars": 10,
+        "gain30_source": "all stars since launch",
+        "gain30": 10
+      },
+      "created": "2026-11-13",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "last_featured": null,
+      "score": 17.7,
+      "independent_sources": 1,
+      "age_days": 28,
+      "floors_failed": [
+        "under 3K stars",
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "ccch1mneyyy/dsh-Go",
+      "sources": {
+        "trendshift": {
+          "daily": 5
+        },
+        "findarepo": {
+          "2026-12-05": 10
+        }
+      },
+      "signals": {
+        "stars": 45822,
+        "gain7": 5012,
+        "gain7_source": "findarepo (per-day x 7)"
+      },
+      "created": "2026-10-25",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "star_check": "findarepo: looks organic",
+      "last_featured": "2026-11-06",
+      "score": 17.6,
+      "independent_sources": 2,
+      "age_days": 47,
+      "floors_failed": [
+        "featured 2026-11-06 (8-week cool-down)"
+      ]
+    },
+    {
+      "repo": "nvdriver/nvdriver",
+      "sources": {
+        "trendshift": {
+          "monthly": 10
+        },
+        "github-search": {
+          "45d": true
+        }
+      },
+      "signals": {
+        "stars": 7997,
+        "gain30_source": "all stars since launch",
+        "gain30": 7997
+      },
+      "created": "2026-11-27",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "last_featured": null,
+      "score": 17.6,
+      "independent_sources": 1,
+      "age_days": 14,
+      "floors_failed": [
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "flowkit-labs/skills",
+      "sources": {
+        "skills.sh": {
+          "lists": [
+            "all-time"
+          ]
+        }
+      },
+      "signals": {
+        "installs": 1700000,
+        "skills": 1,
+        "stars": 56
+      },
+      "created": "2026-08-12",
+      "pushed": "2026-11-17",
+      "archived": false,
+      "last_featured": null,
+      "score": 17.5,
+      "independent_sources": 1,
+      "age_days": 121,
+      "floors_failed": [
+        "under 3K stars",
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "dmtrKovalenko/fframes",
+      "sources": {
+        "github-trending": {
+          "weekly": true
+        }
+      },
+      "signals": {
+        "stars": 6685,
+        "gain7": 1789
+      },
+      "description": "programmatic video rendering framework that is actually fast",
+      "created": "2021-11-22",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "last_featured": null,
+      "score": 17.4,
+      "independent_sources": 1,
+      "age_days": 1845,
+      "floors_failed": [
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "arjun988/blender-skills",
+      "sources": {
+        "github-trending": {
+          "monthly": true
+        }
+      },
+      "signals": {
+        "stars": 6782,
+        "gain30": 4221
+      },
+      "description": "94 specialist Blender skills for Cursor, Claude Code, Kiro &amp; Codex -&gt; MCP-powered production pipeline from blockout to engine export.",
+      "created": "2026-07-05",
+      "pushed": "2026-12-10",
+      "archived": false,
+      "last_featured": null,
+      "score": 17.4,
+      "independent_sources": 1,
+      "age_days": 159,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "VoltAgent/awesome-design-md",
+      "sources": {
+        "github-trending": {
+          "weekly": true
+        },
+        "trendshift": {
+          "monthly": 11
+        }
+      },
+      "signals": {
+        "stars": 138978,
+        "gain7": 6790
+      },
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "created": "2026-03-31",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "last_featured": null,
+      "score": 17.2,
+      "independent_sources": 2,
+      "age_days": 255,
+      "floors_failed": []
+    },
+    {
+      "repo": "elie222/rakazo",
+      "sources": {
+        "github-trending": {
+          "monthly": true
+        }
+      },
+      "signals": {
+        "stars": 11641,
+        "gain30": 3862
+      },
+      "description": "Open-source Grok Bot alternative. Choose your own model and sandbox.",
+      "created": "2026-08-13",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "last_featured": null,
+      "score": 17.2,
+      "independent_sources": 1,
+      "age_days": 120,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "microsoft/agent-framework",
+      "sources": {
+        "github-trending": {
+          "weekly": true
+        }
+      },
+      "signals": {
+        "stars": 289,
+        "gain7": 145
+      },
+      "description": "A framework for building, orchestrating and deploying AI agents and multi-agent workflows with support for Python and .NET.",
+      "created": "2025-04-28",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "last_featured": null,
+      "score": 17.1,
+      "independent_sources": 1,
+      "age_days": 592,
+      "floors_failed": [
+        "under 3K stars",
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "101-skills/superpowers",
+      "sources": {
+        "skills.sh": {
+          "lists": [
+            "all-time"
+          ]
+        }
+      },
+      "signals": {
+        "installs": 1100000,
+        "skills": 1,
+        "stars": 42
+      },
+      "created": "2026-08-31",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "last_featured": null,
+      "score": 17,
+      "independent_sources": 1,
+      "age_days": 102,
+      "floors_failed": [
+        "under 3K stars",
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "remotion-dev/skills",
+      "sources": {
+        "skills.sh": {
+          "lists": [
+            "all-time",
+            "trending"
+          ]
+        }
+      },
+      "signals": {
+        "installs": 1100000,
+        "skills": 1,
+        "stars": 9147
+      },
+      "created": "2026-01-19",
+      "pushed": "2026-12-07",
+      "archived": false,
+      "last_featured": null,
+      "score": 17,
+      "independent_sources": 1,
+      "age_days": 326,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "zhouxiaoka/autoclip",
+      "sources": {
+        "findarepo": {
+          "2026-12-11": 12,
+          "2026-12-10": 12,
+          "2026-12-09": 12,
+          "2026-12-08": 12,
+          "2026-12-07": 12,
+          "2026-12-06": 9,
+          "2026-12-05": 11
+        }
+      },
+      "signals": {
+        "stars": 23811,
+        "gain7": 3800,
+        "gain7_source": "findarepo"
+      },
+      "created": "2025-07-08",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "star_check": "findarepo: looks organic",
+      "last_featured": null,
+      "score": 17,
+      "independent_sources": 1,
+      "age_days": 521,
+      "floors_failed": [
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "laravel/rust",
+      "sources": {
+        "github-trending": {
+          "weekly": true
+        }
+      },
+      "signals": {
+        "stars": 3180,
+        "gain7": 945
+      },
+      "description": "Laravel Rust is a full-stack web framework for ambitious applications.",
+      "created": "2026-10-05",
+      "pushed": "2026-12-10",
+      "archived": false,
+      "last_featured": null,
+      "score": 16.9,
+      "independent_sources": 1,
+      "age_days": 67,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "morluto/rea",
+      "sources": {
+        "trendshift": {
+          "monthly": 25
+        },
+        "findarepo": {
+          "2026-12-11": 5,
+          "2026-12-10": 5,
+          "2026-12-09": 5,
+          "2026-12-08": 5,
+          "2026-12-07": 5,
+          "2026-12-06": 3,
+          "2026-12-05": 5
+        }
+      },
+      "signals": {
+        "stars": 496287,
+        "gain7": 7900,
+        "gain7_source": "findarepo"
+      },
+      "created": "2026-04-14",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "star_check": "findarepo: looks organic",
+      "last_featured": "2026-10-09",
+      "score": 16.9,
+      "independent_sources": 2,
+      "age_days": 241,
+      "floors_failed": []
+    },
+    {
+      "repo": "Koimsurai/Arke",
+      "sources": {
+        "trendshift": {
+          "daily": 9,
+          "monthly": 9
+        },
+        "github-search": {
+          "45d": true
+        }
+      },
+      "signals": {
+        "stars": 9355,
+        "gain7": 2443,
+        "gain7_source": "findarepo (per-day x 7)"
+      },
+      "description": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
+      "created": "2026-11-08",
+      "pushed": "2026-12-10",
+      "archived": false,
+      "star_check": "findarepo: looks organic",
+      "last_featured": null,
+      "score": 16.8,
+      "independent_sources": 1,
+      "age_days": 33,
+      "floors_failed": [
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "qu-skills/superpowers",
+      "sources": {
+        "skills.sh": {
+          "lists": [
+            "all-time"
+          ]
+        }
+      },
+      "signals": {
+        "installs": 952900,
+        "skills": 1,
+        "stars": 4
+      },
+      "created": "2026-09-02",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "last_featured": null,
+      "score": 16.8,
+      "independent_sources": 1,
+      "age_days": 100,
+      "floors_failed": [
+        "under 3K stars",
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "skills-shell/superpowers",
+      "sources": {
+        "skills.sh": {
+          "lists": [
+            "all-time",
+            "hot"
+          ]
+        }
+      },
+      "signals": {
+        "installs": 939800,
+        "skills": 1,
+        "stars": 9
+      },
+      "created": "2026-09-02",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "last_featured": null,
+      "score": 16.8,
+      "independent_sources": 1,
+      "age_days": 100,
+      "floors_failed": [
+        "under 3K stars",
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "ibelick/skills",
+      "sources": {
+        "findarepo": {
+          "2026-12-11": 4,
+          "2026-12-10": 4,
+          "2026-12-09": 4,
+          "2026-12-08": 4,
+          "2026-12-07": 4
+        }
+      },
+      "signals": {
+        "stars": 3011,
+        "gain30_source": "all stars since launch",
+        "gain30": 3011
+      },
+      "created": "2026-11-30",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "last_featured": null,
+      "score": 16.8,
+      "independent_sources": 1,
+      "age_days": 11,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "4lwayz/portwatch-vi",
+      "sources": {
+        "github-search": {
+          "45d": true
+        }
+      },
+      "signals": {
+        "stars": 9145,
+        "gain30_source": "all stars since launch",
+        "gain30": 9145
+      },
+      "description": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
+      "created": "2026-11-21",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "last_featured": null,
+      "score": 16.8,
+      "independent_sources": 0,
+      "age_days": 20,
+      "floors_failed": [
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "mrdoob/three.js",
+      "sources": {
+        "github-trending": {
+          "monthly": true
+        }
+      },
+      "signals": {
+        "stars": 120878,
+        "gain30": 2940
+      },
+      "description": "JavaScript 3D Library.",
+      "created": "2010-03-23",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "last_featured": null,
+      "score": 16.7,
+      "independent_sources": 1,
+      "age_days": 6107,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "hindsightai/hindsight",
+      "sources": {
+        "github-trending": {
+          "daily": true,
+          "weekly": true
+        }
+      },
+      "signals": {
+        "stars": 70285,
+        "gain1": 1288,
+        "gain7": 5833
+      },
+      "description": "Hindsight: Agent Memory That Learns",
+      "created": "2025-10-30",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "last_featured": null,
+      "score": 16.5,
+      "independent_sources": 1,
+      "age_days": 407,
+      "floors_failed": [
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "a2ui-project/a2ui",
+      "sources": {
+        "github-trending": {
+          "monthly": true
+        }
+      },
+      "signals": {
+        "stars": 19679,
+        "gain30": 2655
+      },
+      "description": "Open-source generative UI framework: agents stream layout data, and apps render it with native components in React, Angular, Lit, Flutter, SwiftUI and Jetpack Compose.",
+      "created": "2025-09-24",
+      "pushed": "2026-12-10",
+      "archived": false,
+      "last_featured": null,
+      "score": 16.5,
+      "independent_sources": 1,
+      "age_days": 443,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "Hut-hzf/ung220z-tool",
+      "sources": {
+        "github-search": {
+          "45d": true
+        }
+      },
+      "signals": {
+        "stars": 7941,
+        "gain30_source": "all stars since launch",
+        "gain30": 7941
+      },
+      "description": "ung220z-tool 是一个针对 UNG220Z，另含中兴/烽火/华为/九联多厂商适配、固件指纹识别与分家族排障建议的一键凭据提取工具，仅限在你自己的设备上用于找回忘记的管理密码、迁移宽带配置或安全自查。",
+      "created": "2026-11-15",
+      "pushed": "2026-11-29",
+      "archived": false,
+      "last_featured": null,
+      "score": 16.5,
+      "independent_sources": 0,
+      "age_days": 26,
+      "floors_failed": [
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "Eynnzerr/TelemetryCleaner",
+      "sources": {
+        "github-search": {
+          "45d": true
+        }
+      },
+      "signals": {
+        "stars": 7818,
+        "gain30_source": "all stars since launch",
+        "gain30": 7818
+      },
+      "description": "基于 Shizuku 免 Root 清除国产安卓 SystemHelper、RegService 等系统预装隐私数据收集模块",
+      "created": "2026-11-11",
+      "pushed": "2026-12-08",
+      "archived": false,
+      "last_featured": null,
+      "score": 16.5,
+      "independent_sources": 0,
+      "age_days": 30,
+      "floors_failed": [
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "EL4CTEO/fast-anything",
+      "sources": {
+        "github-search": {
+          "45d": true
+        }
+      },
+      "signals": {
+        "stars": 7251,
+        "gain30_source": "all stars since launch",
+        "gain30": 7251
+      },
+      "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave …",
+      "created": "2026-11-21",
+      "pushed": "2026-12-09",
+      "archived": false,
+      "last_featured": "2026-11-27",
+      "score": 16.4,
+      "independent_sources": 0,
+      "age_days": 20,
+      "floors_failed": [
+        "fewer than 2 independent sources",
+        "featured 2026-11-27 (8-week cool-down)"
+      ]
+    },
+    {
+      "repo": "pithings/unkernel",
+      "sources": {
+        "github-search": {
+          "45d": true
+        }
+      },
+      "signals": {
+        "stars": 7225,
+        "gain30_source": "all stars since launch",
+        "gain30": 7225
+      },
+      "description": "A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.",
+      "created": "2026-11-12",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "last_featured": null,
+      "score": 16.4,
+      "independent_sources": 0,
+      "age_days": 29,
+      "floors_failed": [
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "NebuSec/ArtexPot",
+      "sources": {
+        "hacker-news": {
+          "points": 158,
+          "id": "50752625",
+          "date": "2026-12-03"
+        }
+      },
+      "signals": {
+        "stars": 1392,
+        "gain30_source": "all stars since launch",
+        "gain30": 1392
+      },
+      "created": "2026-11-30",
+      "pushed": "2026-12-01",
+      "archived": false,
+      "last_featured": null,
+      "score": 16.3,
+      "independent_sources": 1,
+      "age_days": 11,
+      "floors_failed": [
+        "under 3K stars",
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "zarazhangrui/frontend-slides",
+      "sources": {
+        "github-trending": {
+          "monthly": true
+        }
+      },
+      "signals": {
+        "stars": 34312,
+        "gain30": 2187
+      },
+      "description": "Create beautiful slides on the web using a coding agent's frontend skills",
+      "created": "2026-01-28",
+      "pushed": "2026-06-23",
+      "archived": false,
+      "last_featured": null,
+      "score": 16.2,
+      "independent_sources": 1,
+      "age_days": 317,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources",
+        "no commit in 30 days"
+      ]
+    },
+    {
+      "repo": "margbug01/MyDouyin",
+      "sources": {
+        "trendshift": {
+          "monthly": 22
+        }
+      },
+      "signals": {
+        "stars": 3733,
+        "gain30_source": "all stars since launch",
+        "gain30": 3733
+      },
+      "created": "2026-11-15",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "last_featured": null,
+      "score": 16.2,
+      "independent_sources": 1,
+      "age_days": 26,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "MiniMax-AI/MiniMax-M4",
+      "sources": {
+        "hacker-news": {
+          "points": 569,
+          "id": "50747624",
+          "date": "2026-12-03"
+        }
+      },
+      "signals": {
+        "stars": 1293,
+        "gain30_source": "all stars since launch",
+        "gain30": 1293
+      },
+      "created": "2026-12-03",
+      "pushed": "2026-12-04",
+      "archived": false,
+      "last_featured": null,
+      "score": 16.2,
+      "independent_sources": 1,
+      "age_days": 8,
+      "floors_failed": [
+        "under 3K stars",
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "andrewyng/openworker",
+      "sources": {
+        "github-trending": {
+          "weekly": true
+        }
+      },
+      "signals": {
+        "stars": 23075,
+        "gain7": 2909
+      },
+      "created": "2026-07-20",
+      "pushed": "2026-12-10",
+      "archived": false,
+      "last_featured": "2026-09-04",
+      "score": 16.1,
+      "independent_sources": 1,
+      "age_days": 144,
+      "floors_failed": [
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "scrolltide/ai-studio-skill",
+      "sources": {
+        "skills.sh": {
+          "lists": [
+            "hot"
+          ]
+        }
+      },
+      "signals": {
+        "installs": 9,
+        "skills": 1,
+        "stars": 1227,
+        "gain30_source": "all stars since launch",
+        "gain30": 1227
+      },
+      "created": "2026-11-23",
+      "pushed": "2026-12-03",
+      "archived": false,
+      "last_featured": null,
+      "score": 15.9,
+      "independent_sources": 1,
+      "age_days": 18,
+      "floors_failed": [
+        "under 3K stars",
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "Nutlope/hallmark",
+      "sources": {
+        "findarepo": {
+          "2026-12-11": 11,
+          "2026-12-10": 11,
+          "2026-12-09": 11,
+          "2026-12-08": 11,
+          "2026-12-07": 11,
+          "2026-12-06": 10,
+          "2026-12-05": 12
+        }
+      },
+      "signals": {
+        "stars": 69401,
+        "gain7": 4753,
+        "gain7_source": "findarepo (per-day x 7)"
+      },
+      "created": "2026-04-27",
+      "pushed": "2026-11-11",
+      "archived": false,
+      "star_check": "findarepo: looks organic",
+      "last_featured": "2026-10-30",
+      "score": 15.9,
+      "independent_sources": 1,
+      "age_days": 228,
+      "floors_failed": [
+        "fewer than 2 independent sources",
+        "featured 2026-10-30 (8-week cool-down)"
+      ]
+    },
+    {
+      "repo": "langbot-app/LangBot",
+      "sources": {
+        "github-trending": {
+          "daily": true,
+          "weekly": true
+        },
+        "trendshift": {
+          "daily": 8
+        }
+      },
+      "signals": {
+        "stars": 22626,
+        "gain1": 1555,
+        "gain7": 1916
+      },
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "created": "2022-12-07",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "last_featured": null,
+      "score": 15.8,
+      "independent_sources": 2,
+      "age_days": 1465,
+      "floors_failed": []
+    },
+    {
+      "repo": "genspark-ai/genoffice",
+      "sources": {
+        "github-trending": {
+          "daily": true
+        }
+      },
+      "signals": {
+        "stars": 14370,
+        "gain1": 280
+      },
+      "description": "Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and edit real .docx/.xlsx/.pptx files locally. Bring your own key. macOS, Windows &amp; Linux.",
+      "created": "2026-07-31",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "last_featured": "2026-09-18",
+      "score": 15.6,
+      "independent_sources": 1,
+      "age_days": 133,
+      "floors_failed": [
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "vercel-labs/json-render",
+      "sources": {
+        "github-trending": {
+          "daily": true
+        },
+        "skills.sh": {
+          "lists": [
+            "hot"
+          ]
+        }
+      },
+      "signals": {
+        "stars": 20087,
+        "gain1": 54,
+        "installs": 32,
+        "skills": 2
+      },
+      "description": "The Generative UI framework",
+      "created": "2026-01-14",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "last_featured": null,
+      "score": 15.6,
+      "independent_sources": 2,
+      "age_days": 331,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d"
+      ]
+    },
+    {
+      "repo": "tt-a1i/archify",
+      "sources": {
+        "github-trending": {
+          "weekly": true
+        }
+      },
+      "signals": {
+        "stars": 107735,
+        "gain7": 4584
+      },
+      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+      "created": "2026-04-15",
+      "pushed": "2026-12-10",
+      "archived": false,
+      "star_check": "findarepo: looks organic",
+      "last_featured": "2026-10-02",
+      "score": 15.5,
+      "independent_sources": 1,
+      "age_days": 240,
+      "floors_failed": [
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "Ebony-Vinyl/dsh-our-free-model",
+      "sources": {
+        "findarepo": {
+          "2026-12-05": 9
+        }
+      },
+      "signals": {
+        "stars": 97124,
+        "gain7": 4375,
+        "gain7_source": "findarepo (per-day x 7)"
+      },
+      "created": "2026-09-24",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "star_check": "findarepo: looks organic",
+      "last_featured": "2026-10-30",
+      "score": 15.5,
+      "independent_sources": 1,
+      "age_days": 78,
+      "floors_failed": [
+        "fewer than 2 independent sources",
+        "featured 2026-10-30 (8-week cool-down)"
+      ]
+    },
+    {
+      "repo": "finiteloop/truss",
+      "sources": {
+        "hacker-news": {
+          "points": 132,
+          "id": "50733838",
+          "date": "2026-12-02"
+        }
+      },
+      "signals": {
+        "stars": 901,
+        "gain30_source": "all stars since launch",
+        "gain30": 901
+      },
+      "created": "2026-11-30",
+      "pushed": "2026-12-04",
+      "archived": false,
+      "last_featured": null,
+      "score": 15.5,
+      "independent_sources": 1,
+      "age_days": 11,
+      "floors_failed": [
+        "under 3K stars",
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "Infisical/infisical",
+      "sources": {
+        "github-trending": {
+          "weekly": true
+        }
+      },
+      "signals": {
+        "stars": 33714,
+        "gain7": 2610
+      },
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "created": "2022-08-05",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "last_featured": null,
+      "score": 15.2,
+      "independent_sources": 1,
+      "age_days": 1589,
+      "floors_failed": [
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "DietrichGebert/ponytail",
+      "sources": {
+        "github-trending": {
+          "daily": true
+        }
+      },
+      "signals": {
+        "stars": 208885,
+        "gain1": 645,
+        "gain7": 4445,
+        "gain7_source": "findarepo (per-day x 7)"
+      },
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "created": "2026-06-12",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "star_check": "findarepo: looks organic",
+      "last_featured": "2026-10-02",
+      "score": 15.1,
+      "independent_sources": 1,
+      "age_days": 182,
+      "floors_failed": [
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "nfzerox/iOSOniPodNano",
+      "sources": {
+        "hacker-news": {
+          "points": 218,
+          "id": "50678290",
+          "date": "2026-11-28"
+        }
+      },
+      "signals": {
+        "stars": 681,
+        "gain30_source": "all stars since launch",
+        "gain30": 681
+      },
+      "created": "2026-11-28",
+      "pushed": "2026-12-07",
+      "archived": false,
+      "last_featured": null,
+      "score": 15,
+      "independent_sources": 1,
+      "age_days": 13,
+      "floors_failed": [
+        "under 3K stars",
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "cloudflare/security-audit-skill",
+      "sources": {
+        "github-trending": {
+          "daily": true
+        }
+      },
+      "signals": {
+        "stars": 84495,
+        "gain1": 453
+      },
+      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "created": "2026-06-18",
+      "pushed": "2026-12-09",
+      "archived": false,
+      "last_featured": "2026-09-18",
+      "score": 14.9,
+      "independent_sources": 1,
+      "age_days": 176,
+      "floors_failed": [
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "abedegno/borland-reborn",
+      "sources": {
+        "hacker-news": {
+          "points": 265,
+          "id": "50687448",
+          "date": "2026-11-29"
+        }
+      },
+      "signals": {
+        "stars": 506,
+        "gain30_source": "all stars since launch",
+        "gain30": 506
+      },
+      "created": "2026-11-12",
+      "pushed": "2026-12-06",
+      "archived": false,
+      "last_featured": null,
+      "score": 14.5,
+      "independent_sources": 1,
+      "age_days": 29,
+      "floors_failed": [
+        "under 3K stars",
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "netease-youdao/LobsterAI",
+      "sources": {
+        "github-trending": {
+          "daily": true
+        }
+      },
+      "signals": {
+        "stars": 6526,
+        "gain1": 124
+      },
+      "description": "Open-source, local-first desktop AI agent powered by DeepSeek Harness (DSH) — native Office editing, browser &amp; computer use, multi-agent, MCP, plugins &amp; scheduled tasks, controllable via WeChat, WeCom, Feishu, DingTalk, QQ, Telegram &amp; Discord.",
+      "created": "2026-02-12",
+      "pushed": "2026-12-09",
+      "archived": false,
+      "last_featured": null,
+      "score": 14.3,
+      "independent_sources": 1,
+      "age_days": 302,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "openai/plugins",
+      "sources": {
+        "github-trending": {
+          "monthly": true
+        }
+      },
+      "signals": {
+        "stars": 8645,
+        "gain30": 794
+      },
+      "description": "OpenAI Plugins",
+      "created": "2026-03-04",
+      "pushed": "2026-12-10",
+      "archived": false,
+      "last_featured": null,
+      "score": 14.3,
+      "independent_sources": 1,
+      "age_days": 282,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "heydamir/unslop",
+      "sources": {
+        "github-search": {
+          "45d": true
+        }
+      },
+      "signals": {
+        "stars": 28993,
+        "gain7": 3400,
+        "gain7_source": "findarepo"
+      },
+      "description": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
+      "created": "2026-10-29",
+      "pushed": "2026-12-10",
+      "archived": false,
+      "star_check": "findarepo: looks organic",
+      "last_featured": "2026-11-06",
+      "score": 14.2,
+      "independent_sources": 0,
+      "age_days": 43,
+      "floors_failed": [
+        "fewer than 2 independent sources",
+        "featured 2026-11-06 (8-week cool-down)"
+      ]
+    },
+    {
+      "repo": "citrolabs/ego-lite",
+      "sources": {
+        "github-trending": {
+          "daily": true
+        }
+      },
+      "signals": {
+        "stars": 27426,
+        "gain1": 230,
+        "gain7": 1582,
+        "gain7_source": "findarepo (per-day x 7)"
+      },
+      "description": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.",
+      "created": "2026-04-16",
+      "pushed": "2026-12-08",
+      "archived": false,
+      "star_check": "findarepo: looks organic",
+      "last_featured": null,
+      "score": 14.1,
+      "independent_sources": 1,
+      "age_days": 239,
+      "floors_failed": [
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "google-research/harness2",
+      "sources": {
+        "github-trending": {
+          "daily": true
+        }
+      },
+      "signals": {
+        "stars": 27997,
+        "gain1": 232
+      },
+      "created": "2026-10-06",
+      "pushed": "2026-11-02",
+      "archived": false,
+      "last_featured": null,
+      "score": 14.1,
+      "independent_sources": 1,
+      "age_days": 66,
+      "floors_failed": [
+        "fewer than 2 independent sources",
+        "no commit in 30 days"
+      ]
+    },
+    {
+      "repo": "ayghri/i-have-adhd",
+      "sources": {
+        "github-trending": {
+          "weekly": true
+        }
+      },
+      "signals": {
+        "stars": 66036,
+        "gain7": 2097
+      },
+      "description": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
+      "created": "2026-05-13",
+      "pushed": "2026-12-10",
+      "archived": false,
+      "last_featured": null,
+      "score": 14.1,
+      "independent_sources": 1,
+      "age_days": 212,
+      "floors_failed": [
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "google-gemini/gemini-skills",
+      "sources": {
+        "github-trending": {
+          "weekly": true
+        },
+        "skills.sh": {
+          "lists": [
+            "hot"
+          ]
+        }
+      },
+      "signals": {
+        "stars": 5268,
+        "gain7": 216,
+        "installs": 14,
+        "skills": 1
+      },
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "created": "2026-02-06",
+      "pushed": "2026-12-10",
+      "archived": false,
+      "last_featured": null,
+      "score": 14.1,
+      "independent_sources": 2,
+      "age_days": 308,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d"
+      ]
+    },
+    {
+      "repo": "garrytan/gstack",
+      "sources": {
+        "github-trending": {
+          "daily": true
+        }
+      },
+      "signals": {
+        "stars": 143525,
+        "gain1": 290
+      },
+      "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
+      "created": "2026-03-11",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "star_check": "findarepo: looks organic",
+      "last_featured": null,
+      "score": 13.8,
+      "independent_sources": 1,
+      "age_days": 275,
+      "floors_failed": [
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "majidmanzarpour/threejs-game-skills",
+      "sources": {
+        "github-trending": {
+          "daily": true
+        }
+      },
+      "signals": {
+        "stars": 3659,
+        "gain1": 77
+      },
+      "description": "Agent skills for building playable, polished Three.js browser games with gameplay, AAA-style graphics, UI, QA, and optional AI-generated 3D, image, and audio assets.",
+      "created": "2026-06-14",
+      "pushed": "2026-12-10",
+      "archived": false,
+      "last_featured": null,
+      "score": 13.8,
+      "independent_sources": 1,
+      "age_days": 180,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "storytold/craft-anything",
+      "sources": {
+        "github-search": {
+          "45d": true
+        }
+      },
+      "signals": {
+        "stars": 51654,
+        "gain7": 3759,
+        "gain7_source": "findarepo (per-day x 7)"
+      },
+      "description": "Craft Anything: understand how any software works, and craft your own.",
+      "created": "2026-10-31",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "star_check": "findarepo: looks organic",
+      "last_featured": "2026-11-06",
+      "score": 13.6,
+      "independent_sources": 0,
+      "age_days": 41,
+      "floors_failed": [
+        "fewer than 2 independent sources",
+        "featured 2026-11-06 (8-week cool-down)"
+      ]
+    },
+    {
+      "repo": "addyosmani/agent-skills",
+      "sources": {
+        "github-trending": {
+          "daily": true
+        }
+      },
+      "signals": {
+        "stars": 124127,
+        "gain1": 215,
+        "gain7": 1694,
+        "gain7_source": "findarepo (per-day x 7)"
+      },
+      "description": "Production-grade engineering skills for AI coding agents.",
+      "created": "2026-02-15",
+      "pushed": "2026-12-03",
+      "archived": false,
+      "star_check": "findarepo: looks organic",
+      "last_featured": "2026-10-23",
+      "score": 13.5,
+      "independent_sources": 1,
+      "age_days": 299,
+      "floors_failed": [
+        "fewer than 2 independent sources",
+        "featured 2026-10-23 (8-week cool-down)"
+      ]
+    },
+    {
+      "repo": "bitcoin/bitcoin",
+      "sources": {
+        "github-trending": {
+          "weekly": true
+        }
+      },
+      "signals": {
+        "stars": 92344,
+        "gain7": 1566
+      },
+      "description": "Bitcoin Core integration/staging tree",
+      "created": "2010-12-19",
+      "pushed": "2026-12-10",
+      "archived": false,
+      "star_check": "findarepo: looks organic",
+      "last_featured": null,
+      "score": 13.5,
+      "independent_sources": 1,
+      "age_days": 5836,
+      "floors_failed": [
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "croffasia/itsaplan",
+      "sources": {
+        "github-trending": {
+          "weekly": true
+        }
+      },
+      "signals": {
+        "stars": 3322,
+        "gain7": 457
+      },
+      "description": "⭐️⭐️⭐️ Open-source, self-hosted alternative to Linear and Plane. Project management and issue tracking where teams and AI agents work side by side to plan and ship products.",
+      "created": "2026-07-14",
+      "pushed": "2026-12-10",
+      "archived": false,
+      "last_featured": null,
+      "score": 13.4,
+      "independent_sources": 1,
+      "age_days": 150,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "koala73/worldmonitor",
+      "sources": {
+        "github-trending": {
+          "daily": true,
+          "weekly": true
+        },
+        "trendshift": {
+          "daily": 22
+        }
+      },
+      "signals": {
+        "stars": 92666,
+        "gain1": 673,
+        "gain7": 772
+      },
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "created": "2026-01-08",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "star_check": "findarepo: looks organic",
+      "last_featured": null,
+      "score": 13.3,
+      "independent_sources": 2,
+      "age_days": 337,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "on the blocklist"
+      ]
+    },
+    {
+      "repo": "pihedy/laravel-cobol",
+      "sources": {
+        "hacker-news": {
+          "points": 475,
+          "id": "50748433",
+          "date": "2026-12-03"
+        }
+      },
+      "signals": {
+        "stars": 269,
+        "gain30_source": "all stars since launch",
+        "gain30": 269
+      },
+      "created": "2026-12-02",
+      "pushed": "2026-12-08",
+      "archived": false,
+      "last_featured": null,
+      "score": 13.3,
+      "independent_sources": 1,
+      "age_days": 9,
+      "floors_failed": [
+        "under 3K stars",
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "JuneYaooo/rea-video",
+      "sources": {
+        "github-search": {
+          "45d": true
+        }
+      },
+      "signals": {
+        "stars": 18033,
+        "gain7": 2009,
+        "gain7_source": "findarepo (per-day x 7)"
+      },
+      "description": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向…",
+      "created": "2026-10-29",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "star_check": "findarepo: looks organic",
+      "last_featured": "2026-11-20",
+      "score": 13.3,
+      "independent_sources": 0,
+      "age_days": 43,
+      "floors_failed": [
+        "fewer than 2 independent sources",
+        "featured 2026-11-20 (8-week cool-down)"
+      ]
+    },
+    {
+      "repo": "mksglu/context-mode",
+      "sources": {
+        "github-trending": {
+          "daily": true,
+          "weekly": true
+        }
+      },
+      "signals": {
+        "stars": 36178,
+        "gain1": 469,
+        "gain7": 1091
+      },
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "created": "2026-02-23",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "star_check": "findarepo: looks organic",
+      "last_featured": "2026-10-16",
+      "score": 13.1,
+      "independent_sources": 1,
+      "age_days": 291,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "ruvnet/ruflo",
+      "sources": {
+        "github-trending": {
+          "weekly": true
+        }
+      },
+      "signals": {
+        "stars": 84087,
+        "gain7": 1285
+      },
+      "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+      "created": "2025-06-02",
+      "pushed": "2026-12-10",
+      "archived": false,
+      "star_check": "findarepo: looks organic",
+      "last_featured": null,
+      "score": 13.1,
+      "independent_sources": 1,
+      "age_days": 557,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "maam00/fujikit",
+      "sources": {
+        "hacker-news": {
+          "points": 119,
+          "id": "50703504",
+          "date": "2026-11-30"
+        }
+      },
+      "signals": {
+        "stars": 240,
+        "gain30_source": "all stars since launch",
+        "gain30": 240
+      },
+      "created": "2026-11-30",
+      "pushed": "2026-12-07",
+      "archived": false,
+      "last_featured": null,
+      "score": 13.1,
+      "independent_sources": 1,
+      "age_days": 11,
+      "floors_failed": [
+        "under 3K stars",
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "D4Vinci/Scrapling",
+      "sources": {
+        "github-trending": {
+          "daily": true
+        }
+      },
+      "signals": {
+        "stars": 109007,
+        "gain1": 175,
+        "gain7": 1200,
+        "gain7_source": "findarepo"
+      },
+      "description": "🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev",
+      "created": "2024-10-13",
+      "pushed": "2026-12-08",
+      "archived": false,
+      "star_check": "findarepo: looks organic",
+      "last_featured": "2026-11-27",
+      "score": 13,
+      "independent_sources": 1,
+      "age_days": 789,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources",
+        "featured 2026-11-27 (8-week cool-down)"
+      ]
+    },
+    {
+      "repo": "Kruk2/jasna",
+      "sources": {
+        "github-trending": {
+          "daily": true
+        }
+      },
+      "signals": {
+        "stars": 6320,
+        "gain1": 79
+      },
+      "description": "Video restoration tool",
+      "created": "2026-01-18",
+      "pushed": "2026-12-05",
+      "archived": false,
+      "last_featured": null,
+      "score": 12.9,
+      "independent_sources": 1,
+      "age_days": 327,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "ActionRetro/nugget-linux",
+      "sources": {
+        "hacker-news": {
+          "points": 189,
+          "id": "50779630",
+          "date": "2026-12-06"
+        }
+      },
+      "signals": {
+        "stars": 217,
+        "gain30_source": "all stars since launch",
+        "gain30": 217
+      },
+      "created": "2026-11-29",
+      "pushed": "2026-11-30",
+      "archived": false,
+      "last_featured": null,
+      "score": 12.9,
+      "independent_sources": 1,
+      "age_days": 12,
+      "floors_failed": [
+        "under 3K stars",
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "forcedotcom/sf-skills",
+      "sources": {
+        "github-trending": {
+          "daily": true,
+          "weekly": true
+        }
+      },
+      "signals": {
+        "stars": 1442,
+        "gain1": 213,
+        "gain7": 229
+      },
+      "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+      "created": "2025-11-07",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "last_featured": null,
+      "score": 12.7,
+      "independent_sources": 1,
+      "age_days": 399,
+      "floors_failed": [
+        "under 3K stars",
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "karpathy/autoresearch",
+      "sources": {
+        "github-trending": {
+          "weekly": true
+        }
+      },
+      "signals": {
+        "stars": 101941,
+        "gain7": 939
+      },
+      "description": "AI agents running research on single-GPU nanochat training automatically",
+      "created": "2026-03-06",
+      "pushed": "2026-03-26",
+      "archived": false,
+      "last_featured": null,
+      "score": 12.6,
+      "independent_sources": 1,
+      "age_days": 280,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources",
+        "no commit in 30 days"
+      ]
+    },
+    {
+      "repo": "weave-os/router",
+      "sources": {
+        "github-trending": {
+          "daily": true
+        }
+      },
+      "signals": {
+        "stars": 5867,
+        "gain1": 65
+      },
+      "description": "Model router for agentic systems. Routes every prompt to the right model in &lt;50ms. Cut costs 40-70% with just an endpoint change.",
+      "created": "2026-04-27",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "last_featured": null,
+      "score": 12.5,
+      "independent_sources": 1,
+      "age_days": 228,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "OpenWhispr/openwhispr",
+      "sources": {
+        "github-trending": {
+          "daily": true
+        }
+      },
+      "signals": {
+        "stars": 13055,
+        "gain1": 89
+      },
+      "description": "Voice-to-text dictation app with local (Nvidia Parakeet/Whisper) and cloud models (BYOK). Privacy-first and available cross-platform.",
+      "created": "2025-06-19",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "last_featured": null,
+      "score": 12.5,
+      "independent_sources": 1,
+      "age_days": 540,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "figma/mcp-server-guide",
+      "sources": {
+        "github-trending": {
+          "weekly": true
+        }
+      },
+      "signals": {
+        "stars": 2589,
+        "gain7": 304
+      },
+      "description": "A guide on how to use the Figma MCP server",
+      "created": "2025-08-05",
+      "pushed": "2026-12-09",
+      "archived": false,
+      "last_featured": null,
+      "score": 12.5,
+      "independent_sources": 1,
+      "age_days": 493,
+      "floors_failed": [
+        "under 3K stars",
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "AienTech/dossier",
+      "sources": {
+        "github-trending": {
+          "daily": true
+        }
+      },
+      "signals": {
+        "stars": 5860,
+        "gain1": 62
+      },
+      "description": "A self-hosted job search and resume builder app that writes tailored resumes and cover letters from your profile.",
+      "created": "2026-10-03",
+      "pushed": "2026-12-06",
+      "archived": false,
+      "last_featured": null,
+      "score": 12.4,
+      "independent_sources": 1,
+      "age_days": 69,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "sources": {
+        "github-trending": {
+          "daily": true
+        }
+      },
+      "signals": {
+        "stars": 158967,
+        "gain1": 201,
+        "gain7": 819,
+        "gain7_source": "findarepo (per-day x 7)"
+      },
+      "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
+      "created": "2025-02-22",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "star_check": "findarepo: looks organic",
+      "last_featured": null,
+      "score": 12.3,
+      "independent_sources": 1,
+      "age_days": 657,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "matu6968/open-mt7601u-fw",
+      "sources": {
+        "hacker-news": {
+          "points": 243,
+          "id": "50788025",
+          "date": "2026-12-06"
+        }
+      },
+      "signals": {
+        "stars": 147,
+        "gain30_source": "all stars since launch",
+        "gain30": 147
+      },
+      "created": "2026-11-21",
+      "pushed": "2026-12-08",
+      "archived": false,
+      "last_featured": null,
+      "score": 12.2,
+      "independent_sources": 1,
+      "age_days": 20,
+      "floors_failed": [
+        "under 3K stars",
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "FreeCAD/FreeCAD",
+      "sources": {
+        "hacker-news": {
+          "points": 348,
+          "id": "50790663",
+          "date": "2026-12-07"
+        }
+      },
+      "signals": {
+        "stars": 36456,
+        "gain7": 331,
+        "gain7_source": "findarepo"
+      },
+      "created": "2012-09-09",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "star_check": "findarepo: looks organic",
+      "last_featured": null,
+      "score": 12,
+      "independent_sources": 1,
+      "age_days": 5206,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "ahmedkhaleel2004/gitdiagram",
+      "sources": {
+        "github-trending": {
+          "daily": true,
+          "weekly": true
+        }
+      },
+      "signals": {
+        "stars": 19784,
+        "gain1": 163,
+        "gain7": 503
+      },
+      "description": "Visualize any GitHub codebase: free interactive architecture diagrams and one-minute explainer videos. Replace 'hub' with 'diagram' in any GitHub URL.",
+      "created": "2024-12-15",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "last_featured": null,
+      "score": 11.9,
+      "independent_sources": 1,
+      "age_days": 726,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "langchain-ai/langgraph",
+      "sources": {
+        "github-trending": {
+          "daily": true
+        }
+      },
+      "signals": {
+        "stars": 46170,
+        "gain1": 81
+      },
+      "description": "Build resilient agents.",
+      "created": "2023-08-09",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "last_featured": null,
+      "score": 11.9,
+      "independent_sources": 1,
+      "age_days": 1220,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "google/agents-cli",
+      "sources": {
+        "skills.sh": {
+          "lists": [
+            "trending",
+            "hot"
+          ]
+        }
+      },
+      "signals": {
+        "installs": 16800,
+        "skills": 4,
+        "stars": 6555
+      },
+      "created": "2026-04-08",
+      "pushed": "2026-12-09",
+      "archived": false,
+      "last_featured": null,
+      "score": 11.9,
+      "independent_sources": 1,
+      "age_days": 247,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "microsoft/azure-skills",
+      "sources": {
+        "skills.sh": {
+          "lists": [
+            "trending"
+          ]
+        }
+      },
+      "signals": {
+        "installs": 15400,
+        "skills": 1,
+        "stars": 1706
+      },
+      "created": "2026-02-26",
+      "pushed": "2026-12-10",
+      "archived": false,
+      "last_featured": null,
+      "score": 11.8,
+      "independent_sources": 1,
+      "age_days": 288,
+      "floors_failed": [
+        "under 3K stars",
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "tianma-if/edgeever",
+      "sources": {
+        "github-trending": {
+          "weekly": true
+        }
+      },
+      "signals": {
+        "stars": 4242,
+        "gain7": 290
+      },
+      "description": "AI-native note-taking app &amp; Evernote/Obsidian alternative. Instant all-platform sync, rich notes (tables, mind maps, diagrams, posters), web clipper &amp; MCP. 100% free on Cloudflare or Docker.",
+      "created": "2026-06-26",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "last_featured": null,
+      "score": 11.7,
+      "independent_sources": 1,
+      "age_days": 168,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "can1357/oh-my-pi",
+      "sources": {
+        "github-trending": {
+          "daily": true
+        }
+      },
+      "signals": {
+        "stars": 40980,
+        "gain1": 88,
+        "gain7": 464,
+        "gain7_source": "findarepo"
+      },
+      "description": "⌥ Coding agent with the IDE wired in. Built by Stencil Labs.",
+      "created": "2025-12-31",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "star_check": "findarepo: looks organic",
+      "last_featured": null,
+      "score": 11.5,
+      "independent_sources": 1,
+      "age_days": 345,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "ComposioHQ/awesome-claude-skills",
+      "sources": {
+        "github-trending": {
+          "daily": true
+        }
+      },
+      "signals": {
+        "stars": 81440,
+        "gain1": 82,
+        "gain7": 490,
+        "gain7_source": "findarepo (per-day x 7)"
+      },
+      "description": "A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows",
+      "created": "2025-10-17",
+      "pushed": "2026-07-24",
+      "archived": false,
+      "star_check": "findarepo: looks organic",
+      "last_featured": null,
+      "score": 11.5,
+      "independent_sources": 1,
+      "age_days": 420,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources",
+        "no commit in 30 days"
+      ]
+    },
+    {
+      "repo": "eslint/eslint",
+      "sources": {
+        "github-trending": {
+          "weekly": true
+        },
+        "hacker-news": {
+          "points": 272,
+          "id": "50773224",
+          "date": "2026-12-05"
+        }
+      },
+      "signals": {
+        "stars": 27716,
+        "gain7": 67
+      },
+      "description": "Find and fix problems in your JavaScript code.",
+      "created": "2013-06-29",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "last_featured": null,
+      "score": 11.5,
+      "independent_sources": 2,
+      "age_days": 4913,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d"
+      ]
+    },
+    {
+      "repo": "BytePioneer-AI/codex-host",
+      "sources": {
+        "github-trending": {
+          "weekly": true
+        }
+      },
+      "signals": {
+        "stars": 4016,
+        "gain7": 252
+      },
+      "description": "Codex-grade GUI for multi-agent coding — seamless cross-harness delegation, multi-agent group chats, and cross-machine agent collaboration. Codex 级简洁体验：跨 Harness 委派 · 多 Agent 群聊 · 跨机器协作。",
+      "created": "2026-07-24",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "last_featured": null,
+      "score": 11.4,
+      "independent_sources": 1,
+      "age_days": 140,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "fluxerapp/fluxer",
+      "sources": {
+        "github-trending": {
+          "weekly": true
+        }
+      },
+      "signals": {
+        "stars": 11570,
+        "gain7": 323
+      },
+      "description": "A free and open source instant messaging and VoIP chat app built for friends, groups, and communities.",
+      "created": "2026-01-01",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "last_featured": null,
+      "score": 11.2,
+      "independent_sources": 1,
+      "age_days": 344,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "jamiepine/voicebox",
+      "sources": {
+        "github-trending": {
+          "daily": true
+        }
+      },
+      "signals": {
+        "stars": 62605,
+        "gain1": 200,
+        "gain7": 378,
+        "gain7_source": "findarepo (per-day x 7)"
+      },
+      "description": "The open-source AI voice studio. Clone, dictate, create.",
+      "created": "2026-01-25",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "star_check": "findarepo: looks organic",
+      "last_featured": null,
+      "score": 11.1,
+      "independent_sources": 1,
+      "age_days": 320,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "freqtrade/freqtrade",
+      "sources": {
+        "github-trending": {
+          "daily": true
+        }
+      },
+      "signals": {
+        "stars": 57830,
+        "gain1": 50
+      },
+      "description": "Free, open source crypto trading bot",
+      "created": "2017-05-17",
+      "pushed": "2026-12-10",
+      "archived": false,
+      "last_featured": null,
+      "score": 11,
+      "independent_sources": 1,
+      "age_days": 3495,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "prettier/prettier",
+      "sources": {
+        "github-trending": {
+          "weekly": true
+        }
+      },
+      "signals": {
+        "stars": 52802,
+        "gain7": 351
+      },
+      "description": "Prettier is an opinionated code formatter.",
+      "created": "2016-11-29",
+      "pushed": "2026-12-10",
+      "archived": false,
+      "star_check": "findarepo: looks organic",
+      "last_featured": null,
+      "score": 11,
+      "independent_sources": 1,
+      "age_days": 3664,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "xtool-org/xtool",
+      "sources": {
+        "github-trending": {
+          "daily": true
+        }
+      },
+      "signals": {
+        "stars": 17212,
+        "gain1": 531,
+        "gain7": 259,
+        "gain7_source": "findarepo (per-day x 7)"
+      },
+      "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
+      "created": "2024-11-17",
+      "pushed": "2026-12-04",
+      "archived": false,
+      "star_check": "findarepo: looks organic",
+      "last_featured": null,
+      "score": 10.7,
+      "independent_sources": 1,
+      "age_days": 754,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "honojs/hono",
+      "sources": {
+        "github-trending": {
+          "weekly": true
+        }
+      },
+      "signals": {
+        "stars": 33509,
+        "gain7": 261
+      },
+      "description": "Web framework built on Web Standards",
+      "created": "2021-12-14",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "last_featured": null,
+      "score": 10.6,
+      "independent_sources": 1,
+      "age_days": 1823,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "Osmantic/ODS",
+      "sources": {
+        "github-trending": {
+          "weekly": true
+        }
+      },
+      "signals": {
+        "stars": 8238,
+        "gain7": 221
+      },
+      "description": "Local AI on your own hardware: models, chat, agents, and workflows for Linux, Apple Silicon macOS, and Windows",
+      "created": "2026-02-09",
+      "pushed": "2026-12-06",
+      "archived": false,
+      "last_featured": null,
+      "score": 10.6,
+      "independent_sources": 1,
+      "age_days": 305,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "benkrasnow/Two_photon_mesoscope",
+      "sources": {
+        "hacker-news": {
+          "points": 108,
+          "id": "50727227",
+          "date": "2026-12-02"
+        }
+      },
+      "signals": {
+        "stars": 61,
+        "gain30_source": "all stars since launch",
+        "gain30": 61
+      },
+      "created": "2026-11-29",
+      "pushed": "2026-11-29",
+      "archived": false,
+      "last_featured": null,
+      "score": 10.6,
+      "independent_sources": 1,
+      "age_days": 12,
+      "floors_failed": [
+        "under 3K stars",
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "vllm-project/vllm-omni",
+      "sources": {
+        "github-trending": {
+          "daily": true
+        }
+      },
+      "signals": {
+        "stars": 8287,
+        "gain1": 29
+      },
+      "description": "A framework for efficient model inference with omni-modality models",
+      "created": "2025-09-11",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "last_featured": null,
+      "score": 10.5,
+      "independent_sources": 1,
+      "age_days": 456,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "browser-use/video-use",
+      "sources": {
+        "github-trending": {
+          "daily": true
+        }
+      },
+      "signals": {
+        "stars": 32222,
+        "gain1": 57,
+        "gain7": 245,
+        "gain7_source": "findarepo (per-day x 7)"
+      },
+      "description": "Edit videos with coding agents",
+      "created": "2026-04-12",
+      "pushed": "2026-10-08",
+      "archived": false,
+      "star_check": "findarepo: looks organic",
+      "last_featured": null,
+      "score": 10.5,
+      "independent_sources": 1,
+      "age_days": 243,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources",
+        "no commit in 30 days"
+      ]
+    },
+    {
+      "repo": "tradingview/lightweight-charts",
+      "sources": {
+        "github-trending": {
+          "daily": true
+        }
+      },
+      "signals": {
+        "stars": 18253,
+        "gain1": 30
+      },
+      "description": "Performant financial charts built with HTML5 canvas",
+      "created": "2019-05-24",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "last_featured": null,
+      "score": 10.3,
+      "independent_sources": 1,
+      "age_days": 2758,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "whytryharder/superpowers",
+      "sources": {
+        "skills.sh": {
+          "lists": [
+            "trending"
+          ]
+        }
+      },
+      "signals": {
+        "installs": 4500,
+        "skills": 1,
+        "stars": 0,
+        "gain30_source": "all stars since launch",
+        "gain30": 0
+      },
+      "created": "2026-11-13",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "last_featured": null,
+      "score": 10.3,
+      "independent_sources": 1,
+      "age_days": 28,
+      "floors_failed": [
+        "under 3K stars",
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "MervinPraison/PraisonAI",
+      "sources": {
+        "github-trending": {
+          "daily": true
+        }
+      },
+      "signals": {
+        "stars": 9936,
+        "gain1": 24
+      },
+      "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+      "created": "2024-03-19",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "last_featured": null,
+      "score": 10.1,
+      "independent_sources": 1,
+      "age_days": 997,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "arduino/arduino-ide",
+      "sources": {
+        "github-trending": {
+          "daily": true
+        }
+      },
+      "signals": {
+        "stars": 3505,
+        "gain1": 20
+      },
+      "description": "Arduino IDE 2.x",
+      "created": "2021-02-08",
+      "pushed": "2026-11-16",
+      "archived": false,
+      "last_featured": null,
+      "score": 10.1,
+      "independent_sources": 1,
+      "age_days": 2132,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "KKKKhazix/khazix-skills",
+      "sources": {
+        "github-trending": {
+          "daily": true
+        }
+      },
+      "signals": {
+        "stars": 23341,
+        "gain1": 175,
+        "gain7": 141,
+        "gain7_source": "findarepo"
+      },
+      "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex &amp; 40+ agents",
+      "created": "2026-04-06",
+      "pushed": "2026-12-09",
+      "archived": false,
+      "star_check": "findarepo: looks organic",
+      "last_featured": null,
+      "score": 9.7,
+      "independent_sources": 1,
+      "age_days": 249,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "zkpstandard/latticefrontier",
+      "sources": {
+        "hacker-news": {
+          "points": 291,
+          "id": "50692564",
+          "date": "2026-11-29"
+        }
+      },
+      "signals": {
+        "stars": 34,
+        "gain30_source": "all stars since launch",
+        "gain30": 34
+      },
+      "created": "2026-11-15",
+      "pushed": "2026-12-01",
+      "archived": false,
+      "last_featured": null,
+      "score": 9.6,
+      "independent_sources": 1,
+      "age_days": 26,
+      "floors_failed": [
+        "under 3K stars",
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "someben/dungeon-bang",
+      "sources": {
+        "hacker-news": {
+          "points": 127,
+          "id": "50706875",
+          "date": "2026-11-30"
+        }
+      },
+      "signals": {
+        "stars": 34,
+        "gain30_source": "all stars since launch",
+        "gain30": 34
+      },
+      "created": "2026-11-20",
+      "pushed": "2026-11-30",
+      "archived": false,
+      "last_featured": null,
+      "score": 9.6,
+      "independent_sources": 1,
+      "age_days": 21,
+      "floors_failed": [
+        "under 3K stars",
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "sources": {
+        "github-trending": {
+          "daily": true
+        }
+      },
+      "signals": {
+        "stars": 2037,
+        "gain1": 12
+      },
+      "created": "2024-12-02",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "last_featured": null,
+      "score": 9.4,
+      "independent_sources": 1,
+      "age_days": 739,
+      "floors_failed": [
+        "under 3K stars",
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "deepseek-ai/dsh-superagent-prototype",
+      "sources": {
+        "github-search": {
+          "45d": true
+        }
+      },
+      "signals": {
+        "stars": 25413,
+        "gain7": 399,
+        "gain7_source": "findarepo"
+      },
+      "description": "Towards a More Autonomous Agent System",
+      "created": "2026-10-31",
+      "pushed": "2026-10-31",
+      "archived": false,
+      "star_check": "findarepo: looks organic",
+      "last_featured": "2026-11-06",
+      "score": 9.4,
+      "independent_sources": 0,
+      "age_days": 41,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources",
+        "no commit in 30 days",
+        "featured 2026-11-06 (8-week cool-down)"
+      ]
+    },
+    {
+      "repo": "turboderp-org/exllamav3",
+      "sources": {
+        "github-trending": {
+          "weekly": true
+        }
+      },
+      "signals": {
+        "stars": 1974,
+        "gain7": 67
+      },
+      "description": "An optimized quantization and inference library for running LLMs locally on modern consumer-class GPUs",
+      "created": "2025-04-06",
+      "pushed": "2026-12-09",
+      "archived": false,
+      "last_featured": null,
+      "score": 8.9,
+      "independent_sources": 1,
+      "age_days": 614,
+      "floors_failed": [
+        "under 3K stars",
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "tiagozip/cap",
+      "sources": {
+        "github-trending": {
+          "daily": true
+        }
+      },
+      "signals": {
+        "stars": 8691,
+        "gain1": 10
+      },
+      "description": "The open-source, privacy-friendly CAPTCHA you host yourself. Bots and AI agents out, people in.",
+      "created": "2025-01-11",
+      "pushed": "2026-12-06",
+      "archived": false,
+      "last_featured": null,
+      "score": 8.6,
+      "independent_sources": 1,
+      "age_days": 699,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "projectdiscovery/nuclei-templates",
+      "sources": {
+        "github-trending": {
+          "daily": true,
+          "weekly": true
+        }
+      },
+      "signals": {
+        "stars": 13533,
+        "gain1": 22,
+        "gain7": 60
+      },
+      "description": "Community curated list of templates for the nuclei engine to find security vulnerabilities.",
+      "created": "2020-04-04",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "last_featured": null,
+      "score": 8.3,
+      "independent_sources": 1,
+      "age_days": 2442,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "psf/black",
+      "sources": {
+        "github-trending": {
+          "daily": true
+        }
+      },
+      "signals": {
+        "stars": 42282,
+        "gain1": 7
+      },
+      "description": "The uncompromising Python code formatter",
+      "created": "2018-03-14",
+      "pushed": "2026-12-09",
+      "archived": false,
+      "last_featured": null,
+      "score": 8,
+      "independent_sources": 1,
+      "age_days": 3194,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "chartjs/Chart.js",
+      "sources": {
+        "github-trending": {
+          "weekly": true
+        }
+      },
+      "signals": {
+        "stars": 67869,
+        "gain7": 37
+      },
+      "description": "Simple HTML5 Charts using the &lt;canvas&gt; tag",
+      "created": "2013-03-17",
+      "pushed": "2026-12-06",
+      "archived": false,
+      "star_check": "findarepo: looks organic",
+      "last_featured": null,
+      "score": 7.6,
+      "independent_sources": 1,
+      "age_days": 5017,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "superagent-ai/skills",
+      "sources": {
+        "skills.sh": {
+          "lists": [
+            "hot"
+          ]
+        }
+      },
+      "signals": {
+        "installs": 300,
+        "skills": 2,
+        "stars": 82
+      },
+      "created": "2026-05-18",
+      "pushed": "2026-08-15",
+      "archived": false,
+      "last_featured": null,
+      "score": 7,
+      "independent_sources": 1,
+      "age_days": 207,
+      "floors_failed": [
+        "under 3K stars",
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources",
+        "no commit in 30 days"
+      ]
+    },
+    {
+      "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sources": {
+        "skills.sh": {
+          "lists": [
+            "hot"
+          ]
+        }
+      },
+      "signals": {
+        "installs": 117,
+        "skills": 4,
+        "stars": 14597
+      },
+      "created": "2026-06-24",
+      "pushed": "2026-12-07",
+      "archived": false,
+      "last_featured": null,
+      "score": 5.8,
+      "independent_sources": 1,
+      "age_days": 170,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "vercel/next.js",
+      "sources": {
+        "skills.sh": {
+          "lists": [
+            "hot"
+          ]
+        }
+      },
+      "signals": {
+        "installs": 62,
+        "skills": 6,
+        "stars": 144062
+      },
+      "created": "2016-10-05",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "last_featured": null,
+      "score": 5.1,
+      "independent_sources": 1,
+      "age_days": 3719,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "google-gemini/demolab",
+      "sources": {
+        "skills.sh": {
+          "lists": [
+            "hot"
+          ]
+        }
+      },
+      "signals": {
+        "installs": 44,
+        "skills": 1,
+        "stars": 7243
+      },
+      "created": "2026-10-20",
+      "pushed": "2026-12-08",
+      "archived": false,
+      "last_featured": null,
+      "score": 4.7,
+      "independent_sources": 1,
+      "age_days": 52,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "lucasmarkes/hairline",
+      "sources": {
+        "skills.sh": {
+          "lists": [
+            "hot"
+          ]
+        }
+      },
+      "signals": {
+        "installs": 29,
+        "skills": 2,
+        "stars": 4790
+      },
+      "created": "2026-10-01",
+      "pushed": "2026-11-13",
+      "archived": false,
+      "last_featured": null,
+      "score": 4.2,
+      "independent_sources": 1,
+      "age_days": 71,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "kotot/byted-web-search",
+      "sources": {
+        "skills.sh": {
+          "lists": [
+            "hot"
+          ]
+        }
+      },
+      "signals": {
+        "installs": 18,
+        "skills": 1,
+        "stars": 1
+      },
+      "created": "2026-07-02",
+      "pushed": "2026-09-07",
+      "archived": false,
+      "last_featured": null,
+      "score": 3.6,
+      "independent_sources": 1,
+      "age_days": 162,
+      "floors_failed": [
+        "under 3K stars",
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources",
+        "no commit in 30 days"
+      ]
+    },
+    {
+      "repo": "kotot/byted-ark-seedream-skill",
+      "sources": {
+        "skills.sh": {
+          "lists": [
+            "hot"
+          ]
+        }
+      },
+      "signals": {
+        "installs": 18,
+        "skills": 1,
+        "stars": 2
+      },
+      "created": "2026-06-29",
+      "pushed": "2026-11-23",
+      "archived": false,
+      "last_featured": null,
+      "score": 3.6,
+      "independent_sources": 1,
+      "age_days": 165,
+      "floors_failed": [
+        "under 3K stars",
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "kotot/vision",
+      "sources": {
+        "skills.sh": {
+          "lists": [
+            "hot"
+          ]
+        }
+      },
+      "signals": {
+        "installs": 15,
+        "skills": 1,
+        "stars": 4
+      },
+      "created": "2026-06-29",
+      "pushed": "2026-07-02",
+      "archived": false,
+      "last_featured": null,
+      "score": 3.4,
+      "independent_sources": 1,
+      "age_days": 165,
+      "floors_failed": [
+        "under 3K stars",
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources",
+        "no commit in 30 days"
+      ]
+    },
+    {
+      "repo": "SonarSource/sonarqube-agent-plugins",
+      "sources": {
+        "skills.sh": {
+          "lists": [
+            "hot"
+          ]
+        }
+      },
+      "signals": {
+        "installs": 14,
+        "skills": 1,
+        "stars": 119
+      },
+      "created": "2026-02-06",
+      "pushed": "2026-12-07",
+      "archived": false,
+      "last_featured": null,
+      "score": 3.3,
+      "independent_sources": 1,
+      "age_days": 308,
+      "floors_failed": [
+        "under 3K stars",
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "carsxe/skills",
+      "sources": {
+        "skills.sh": {
+          "lists": [
+            "hot"
+          ]
+        }
+      },
+      "signals": {
+        "installs": 12,
+        "skills": 1,
+        "stars": 0
+      },
+      "created": "2026-09-01",
+      "pushed": "2026-12-03",
+      "archived": false,
+      "last_featured": null,
+      "score": 3.1,
+      "independent_sources": 1,
+      "age_days": 101,
+      "floors_failed": [
+        "under 3K stars",
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "openai/math",
+      "sources": {
+        "hacker-news": {
+          "points": 267,
+          "id": "50769342",
+          "date": "2026-12-05"
+        }
+      },
+      "signals": {
+        "stars": 19139
+      },
+      "created": "2026-10-06",
+      "pushed": "2026-12-05",
+      "archived": false,
+      "last_featured": null,
+      "score": 3,
+      "independent_sources": 1,
+      "age_days": 66,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "birep/bb865b2799d3f86d55fde62d7911afbb",
+      "sources": {
+        "hacker-news": {
+          "points": 1157,
+          "id": "50783703",
+          "date": "2026-12-06"
+        }
+      },
+      "signals": {},
+      "enrich_error": true,
+      "last_featured": null,
+      "score": 3,
+      "independent_sources": 1,
+      "age_days": null,
+      "floors_failed": [
+        "star count unknown",
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources",
+        "commit date unknown"
+      ]
+    },
+    {
+      "repo": "google-antigravity/antigravity-cli",
+      "sources": {
+        "hacker-news": {
+          "points": 667,
+          "id": "50686688",
+          "date": "2026-11-29"
+        }
+      },
+      "signals": {
+        "stars": 3642
+      },
+      "created": "2026-05-13",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "last_featured": null,
+      "score": 3,
+      "independent_sources": 1,
+      "age_days": 212,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "openssh/openssh-portable",
+      "sources": {
+        "hacker-news": {
+          "points": 437,
+          "id": "50781297",
+          "date": "2026-12-06"
+        }
+      },
+      "signals": {
+        "stars": 4231
+      },
+      "created": "2014-01-17",
+      "pushed": "2026-12-10",
+      "archived": false,
+      "last_featured": null,
+      "score": 3,
+      "independent_sources": 1,
+      "age_days": 4711,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "pocketbase/pocketbase",
+      "sources": {
+        "hacker-news": {
+          "points": 396,
+          "id": "50682659",
+          "date": "2026-11-28"
+        }
+      },
+      "signals": {
+        "stars": 61620
+      },
+      "created": "2022-07-05",
+      "pushed": "2026-10-26",
+      "archived": true,
+      "last_featured": null,
+      "score": 3,
+      "independent_sources": 1,
+      "age_days": 1620,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources",
+        "no commit in 30 days",
+        "archived"
+      ]
+    },
+    {
+      "repo": "convex/convex-backend-skill",
+      "sources": {
+        "hacker-news": {
+          "points": 379,
+          "id": "50669765",
+          "date": "2026-11-27"
+        }
+      },
+      "signals": {
+        "stars": 15
+      },
+      "created": "2026-05-16",
+      "pushed": "2026-12-09",
+      "archived": false,
+      "last_featured": null,
+      "score": 3,
+      "independent_sources": 1,
+      "age_days": 209,
+      "floors_failed": [
+        "under 3K stars",
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "weavon/weavon",
+      "sources": {
+        "hacker-news": {
+          "points": 351,
+          "id": "50762625",
+          "date": "2026-12-04"
+        }
+      },
+      "signals": {
+        "stars": 1118
+      },
+      "created": "2026-11-09",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "last_featured": null,
+      "score": 3,
+      "independent_sources": 1,
+      "age_days": 32,
+      "floors_failed": [
+        "under 3K stars",
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "anthropics/formal-math",
+      "sources": {
+        "hacker-news": {
+          "points": 315,
+          "id": "50707904",
+          "date": "2026-11-30"
+        }
+      },
+      "signals": {
+        "stars": 2419
+      },
+      "created": "2026-08-06",
+      "pushed": "2026-12-02",
+      "archived": false,
+      "last_featured": null,
+      "score": 3,
+      "independent_sources": 1,
+      "age_days": 127,
+      "floors_failed": [
+        "under 3K stars",
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "tinygo-org/tinygo",
+      "sources": {
+        "hacker-news": {
+          "points": 306,
+          "id": "50724771",
+          "date": "2026-12-02"
+        }
+      },
+      "signals": {
+        "stars": 18219
+      },
+      "created": "2018-06-07",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "last_featured": null,
+      "score": 3,
+      "independent_sources": 1,
+      "age_days": 3109,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "laravel/go",
+      "sources": {
+        "hacker-news": {
+          "points": 302,
+          "id": "50733083",
+          "date": "2026-12-02"
+        }
+      },
+      "signals": {
+        "stars": 2011
+      },
+      "created": "2026-11-10",
+      "pushed": "2026-12-10",
+      "archived": false,
+      "last_featured": null,
+      "score": 3,
+      "independent_sources": 1,
+      "age_days": 31,
+      "floors_failed": [
+        "under 3K stars",
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "welcome-to-the-sunny-side/misa77",
+      "sources": {
+        "hacker-news": {
+          "points": 293,
+          "id": "50742379",
+          "date": "2026-12-03"
+        }
+      },
+      "signals": {
+        "stars": 522
+      },
+      "created": "2026-07-02",
+      "pushed": "2026-12-04",
+      "archived": false,
+      "last_featured": null,
+      "score": 3,
+      "independent_sources": 1,
+      "age_days": 162,
+      "floors_failed": [
+        "under 3K stars",
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
+      "sources": {
+        "hacker-news": {
+          "points": 226,
+          "id": "50811663",
+          "date": "2026-12-08"
+        }
+      },
+      "signals": {},
+      "enrich_error": true,
+      "last_featured": null,
+      "score": 3,
+      "independent_sources": 1,
+      "age_days": null,
+      "floors_failed": [
+        "star count unknown",
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources",
+        "commit date unknown"
+      ]
+    },
+    {
+      "repo": "Vinay-Umrethe/heretic",
+      "sources": {
+        "hacker-news": {
+          "points": 206,
+          "id": "50724245",
+          "date": "2026-12-02"
+        }
+      },
+      "signals": {
+        "stars": 991
+      },
+      "created": "2025-11-23",
+      "pushed": "2026-12-10",
+      "archived": false,
+      "last_featured": null,
+      "score": 3,
+      "independent_sources": 1,
+      "age_days": 383,
+      "floors_failed": [
+        "under 3K stars",
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "xbox/cli",
+      "sources": {
+        "hacker-news": {
+          "points": 198,
+          "id": "50744488",
+          "date": "2026-12-03"
+        }
+      },
+      "signals": {
+        "stars": 800
+      },
+      "created": "2026-10-21",
+      "pushed": "2026-12-09",
+      "archived": false,
+      "last_featured": null,
+      "score": 3,
+      "independent_sources": 1,
+      "age_days": 51,
+      "floors_failed": [
+        "under 3K stars",
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "Th0rgal/satmux",
+      "sources": {
+        "hacker-news": {
+          "points": 177,
+          "id": "50686422",
+          "date": "2026-11-29"
+        }
+      },
+      "signals": {
+        "stars": 1400
+      },
+      "created": "2026-11-07",
+      "pushed": "2026-11-07",
+      "archived": false,
+      "last_featured": null,
+      "score": 3,
+      "independent_sources": 1,
+      "age_days": 34,
+      "floors_failed": [
+        "under 3K stars",
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources",
+        "no commit in 30 days"
+      ]
+    },
+    {
+      "repo": "memtest86plus/memtest86plus",
+      "sources": {
+        "hacker-news": {
+          "points": 160,
+          "id": "50756380",
+          "date": "2026-12-04"
+        }
+      },
+      "signals": {
+        "stars": 1945
+      },
+      "created": "2022-02-12",
+      "pushed": "2026-12-03",
+      "archived": false,
+      "last_featured": null,
+      "score": 3,
+      "independent_sources": 1,
+      "age_days": 1763,
+      "floors_failed": [
+        "under 3K stars",
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "RiccardoSottini/AffrescoUI",
+      "sources": {
+        "hacker-news": {
+          "points": 153,
+          "id": "50677861",
+          "date": "2026-11-28"
+        }
+      },
+      "signals": {
+        "stars": 190
+      },
+      "created": "2017-12-03",
+      "pushed": "2026-12-05",
+      "archived": false,
+      "last_featured": null,
+      "score": 3,
+      "independent_sources": 1,
+      "age_days": 3295,
+      "floors_failed": [
+        "under 3K stars",
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "giovantenne/nixorium",
+      "sources": {
+        "hacker-news": {
+          "points": 153,
+          "id": "50746009",
+          "date": "2026-12-03"
+        }
+      },
+      "signals": {
+        "stars": 282
+      },
+      "created": "2026-02-03",
+      "pushed": "2026-12-10",
+      "archived": false,
+      "last_featured": null,
+      "score": 3,
+      "independent_sources": 1,
+      "age_days": 311,
+      "floors_failed": [
+        "under 3K stars",
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "dwmkerr/hacker-laws",
+      "sources": {
+        "hacker-news": {
+          "points": 143,
+          "id": "50684792",
+          "date": "2026-11-29"
+        }
+      },
+      "signals": {
+        "stars": 27958
+      },
+      "created": "2018-01-25",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "last_featured": null,
+      "score": 3,
+      "independent_sources": 1,
+      "age_days": 3242,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "needlestack/lest-c64",
+      "sources": {
+        "hacker-news": {
+          "points": 130,
+          "id": "50765708",
+          "date": "2026-12-04"
+        }
+      },
+      "signals": {
+        "stars": 57
+      },
+      "created": "2026-10-08",
+      "pushed": "2026-12-05",
+      "archived": false,
+      "last_featured": null,
+      "score": 3,
+      "independent_sources": 1,
+      "age_days": 64,
+      "floors_failed": [
+        "under 3K stars",
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "jordond/dfdu",
+      "sources": {
+        "hacker-news": {
+          "points": 116,
+          "id": "50715922",
+          "date": "2026-12-01"
+        }
+      },
+      "signals": {
+        "stars": 344
+      },
+      "created": "2026-10-26",
+      "pushed": "2026-12-08",
+      "archived": false,
+      "last_featured": null,
+      "score": 3,
+      "independent_sources": 1,
+      "age_days": 46,
+      "floors_failed": [
+        "under 3K stars",
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "0xSufi/fieldforge",
+      "sources": {
+        "hacker-news": {
+          "points": 109,
+          "id": "50698780",
+          "date": "2026-11-30"
+        }
+      },
+      "signals": {
+        "stars": 124
+      },
+      "created": "2026-07-27",
+      "pushed": "2026-11-30",
+      "archived": false,
+      "last_featured": null,
+      "score": 3,
+      "independent_sources": 1,
+      "age_days": 137,
+      "floors_failed": [
+        "under 3K stars",
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "claude-office-skills/skills",
+      "sources": {
+        "skills.sh": {
+          "lists": [
+            "hot"
+          ]
+        }
+      },
+      "signals": {
+        "installs": 10,
+        "skills": 1,
+        "stars": 612
+      },
+      "created": "2026-01-29",
+      "pushed": "2026-01-31",
+      "archived": false,
+      "last_featured": null,
+      "score": 2.9,
+      "independent_sources": 1,
+      "age_days": 316,
+      "floors_failed": [
+        "under 3K stars",
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources",
+        "no commit in 30 days"
+      ]
+    },
+    {
+      "repo": "mchawa/eidos",
+      "sources": {
+        "skills.sh": {
+          "lists": [
+            "hot"
+          ]
+        }
+      },
+      "signals": {
+        "installs": 8,
+        "skills": 1,
+        "stars": 18
+      },
+      "created": "2026-10-11",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "last_featured": null,
+      "score": 2.7,
+      "independent_sources": 1,
+      "age_days": 61,
+      "floors_failed": [
+        "under 3K stars",
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "okimesem1983/blender-ai-mcp-addon",
+      "sources": {
+        "findarepo": {
+          "2026-12-06": 8
+        }
+      },
+      "signals": {},
+      "enrich_error": true,
+      "last_featured": null,
+      "score": 2,
+      "independent_sources": 1,
+      "age_days": null,
+      "floors_failed": [
+        "star count unknown",
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources",
+        "commit date unknown"
+      ]
+    },
+    {
+      "repo": "rehihyne1982/cowlick-hair",
+      "sources": {
+        "trendshift": {
+          "daily": 13
+        }
+      },
+      "signals": {},
+      "enrich_error": true,
+      "last_featured": null,
+      "score": 1,
+      "independent_sources": 1,
+      "age_days": null,
+      "floors_failed": [
+        "star count unknown",
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources",
+        "commit date unknown"
+      ]
+    },
+    {
+      "repo": "lipszuperna1977/quadloom-retopo",
+      "sources": {
+        "trendshift": {
+          "daily": 14
+        }
+      },
+      "signals": {},
+      "enrich_error": true,
+      "last_featured": null,
+      "score": 1,
+      "independent_sources": 1,
+      "age_days": null,
+      "floors_failed": [
+        "star count unknown",
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources",
+        "commit date unknown"
+      ]
+    },
+    {
+      "repo": "reutalmodil1979/clayvane-sculpt",
+      "sources": {
+        "trendshift": {
+          "daily": 15
+        }
+      },
+      "signals": {},
+      "enrich_error": true,
+      "last_featured": null,
+      "score": 1,
+      "independent_sources": 1,
+      "age_days": null,
+      "floors_failed": [
+        "star count unknown",
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources",
+        "commit date unknown"
+      ]
+    },
+    {
+      "repo": "eltirera1986/tumblewick-sim",
+      "sources": {
+        "trendshift": {
+          "daily": 16
+        }
+      },
+      "signals": {},
+      "enrich_error": true,
+      "last_featured": null,
+      "score": 1,
+      "independent_sources": 1,
+      "age_days": null,
+      "floors_failed": [
+        "star count unknown",
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources",
+        "commit date unknown"
+      ]
+    },
+    {
+      "repo": "orkeveli1976/thicketry-scatter",
+      "sources": {
+        "trendshift": {
+          "daily": 17
+        }
+      },
+      "signals": {},
+      "enrich_error": true,
+      "last_featured": null,
+      "score": 1,
+      "independent_sources": 1,
+      "age_days": null,
+      "floors_failed": [
+        "star count unknown",
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources",
+        "commit date unknown"
+      ]
+    },
+    {
+      "repo": "gnomisunpu1979/dollyard-camera",
+      "sources": {
+        "trendshift": {
+          "daily": 19
+        }
+      },
+      "signals": {},
+      "enrich_error": true,
+      "last_featured": null,
+      "score": 1,
+      "independent_sources": 1,
+      "age_days": null,
+      "floors_failed": [
+        "star count unknown",
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources",
+        "commit date unknown"
+      ]
+    },
+    {
+      "repo": "Ray-lea/Argus",
+      "sources": {
+        "trendshift": {
+          "daily": 20,
+          "monthly": 4
+        }
+      },
+      "signals": {
+        "stars": 14088
+      },
+      "created": "2026-10-12",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "last_featured": null,
+      "score": 1,
+      "independent_sources": 1,
+      "age_days": 60,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "Clash-Projects/LastWave-Native",
+      "sources": {
+        "trendshift": {
+          "daily": 21
+        }
+      },
+      "signals": {
+        "stars": 4531
+      },
+      "created": "2026-07-30",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "last_featured": null,
+      "score": 1,
+      "independent_sources": 1,
+      "age_days": 134,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "lukasz-madon/awesome-remote-job",
+      "sources": {
+        "trendshift": {
+          "monthly": 16
+        }
+      },
+      "signals": {
+        "stars": 55519
+      },
+      "created": "2015-01-02",
+      "pushed": "2026-09-21",
+      "archived": false,
+      "last_featured": null,
+      "score": 1,
+      "independent_sources": 1,
+      "age_days": 4361,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources",
+        "no commit in 30 days"
+      ]
+    },
+    {
+      "repo": "VUILabsAI/Luna-Translator",
+      "sources": {
+        "trendshift": {
+          "monthly": 17
+        },
+        "github-search": {
+          "45d": true
+        }
+      },
+      "signals": {
+        "stars": 7153
+      },
+      "description": "Open-source real-time speech-to-speech translator & live translate app (Web, iOS, macOS, Android) with live bilingual captions & translat…",
+      "created": "2026-10-28",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "last_featured": null,
+      "score": 1,
+      "independent_sources": 1,
+      "age_days": 44,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "anefzaoui/misterdownloadmanager",
+      "sources": {
+        "github-search": {
+          "45d": true
+        }
+      },
+      "signals": {
+        "stars": 23433
+      },
+      "description": "misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux",
+      "created": "2026-10-29",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "last_featured": "2026-11-20",
+      "score": 0,
+      "independent_sources": 0,
+      "age_days": 43,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources",
+        "featured 2026-11-20 (8-week cool-down)"
+      ]
+    },
+    {
+      "repo": "janestreet/agent_skills",
+      "sources": {
+        "github-search": {
+          "45d": true
+        }
+      },
+      "signals": {
+        "stars": 18272
+      },
+      "description": "Agent skills",
+      "created": "2026-11-03",
+      "pushed": "2026-11-30",
+      "archived": false,
+      "last_featured": null,
+      "score": 0,
+      "independent_sources": 0,
+      "age_days": 38,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "libracoder/kiri",
+      "sources": {
+        "github-search": {
+          "45d": true
+        }
+      },
+      "signals": {
+        "stars": 17453
+      },
+      "description": "Small, fast containers on macOS, Windows and Linux, plus free public links to share what you're running.",
+      "created": "2026-11-02",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "last_featured": null,
+      "score": 0,
+      "independent_sources": 0,
+      "age_days": 39,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources",
+        "on the blocklist"
+      ]
+    },
+    {
+      "repo": "ersinkoc/phonebox",
+      "sources": {
+        "github-search": {
+          "45d": true
+        }
+      },
+      "signals": {
+        "stars": 15212
+      },
+      "description": "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 template…",
+      "created": "2026-11-07",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "last_featured": null,
+      "score": 0,
+      "independent_sources": 0,
+      "age_days": 34,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "Minireel/HGhub",
+      "sources": {
+        "github-search": {
+          "45d": true
+        }
+      },
+      "signals": {
+        "stars": 13833
+      },
+      "description": "Plug-in media player",
+      "created": "2026-11-03",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "last_featured": null,
+      "score": 0,
+      "independent_sources": 0,
+      "age_days": 38,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "patch-gg/pixelfx",
+      "sources": {
+        "github-search": {
+          "45d": true
+        }
+      },
+      "signals": {
+        "stars": 12265
+      },
+      "description": "244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your own.",
+      "created": "2026-10-30",
+      "pushed": "2026-11-12",
+      "archived": false,
+      "last_featured": null,
+      "score": 0,
+      "independent_sources": 0,
+      "age_days": 42,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "RoutineMiku/apkstart",
+      "sources": {
+        "github-search": {
+          "45d": true
+        }
+      },
+      "signals": {
+        "stars": 12031
+      },
+      "description": "Windows 上的安卓应用运行器：双击 APK 即装，应用以独立窗口与桌面图标运行，自持 QEMU 运行时",
+      "created": "2026-10-29",
+      "pushed": "2026-12-01",
+      "archived": false,
+      "last_featured": null,
+      "score": 0,
+      "independent_sources": 0,
+      "age_days": 43,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "Lee-xeo/Claude-Cage",
+      "sources": {
+        "github-search": {
+          "45d": true
+        }
+      },
+      "signals": {
+        "stars": 11419
+      },
+      "description": "Cage：为 Claude 特化的轻量化虚拟机，彻底杜绝网络泄露。多平台适配，支持多账号管理、远程部署、移动端操控。",
+      "created": "2026-10-31",
+      "pushed": "2026-12-10",
+      "archived": false,
+      "last_featured": null,
+      "score": 0,
+      "independent_sources": 0,
+      "age_days": 41,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "wangzan101/Mika",
+      "sources": {
+        "github-search": {
+          "45d": true
+        }
+      },
+      "signals": {
+        "stars": 11258
+      },
+      "description": "An on-device AI agent for Android that operates apps and the web to get things done for you.",
+      "created": "2026-10-29",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "last_featured": null,
+      "score": 0,
+      "independent_sources": 0,
+      "age_days": 43,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "zortos293/Lichii",
+      "sources": {
+        "github-search": {
+          "45d": true
+        }
+      },
+      "signals": {
+        "stars": 10825
+      },
+      "description": "VERY experimental Nintendo Switch 2 emulator",
+      "created": "2026-10-31",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "last_featured": null,
+      "score": 0,
+      "independent_sources": 0,
+      "age_days": 41,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "mdiri-ai/SoduWork",
+      "sources": {
+        "github-search": {
+          "45d": true
+        }
+      },
+      "signals": {
+        "stars": 10480
+      },
+      "description": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted.",
+      "created": "2026-10-29",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "last_featured": "2026-11-20",
+      "score": 0,
+      "independent_sources": 0,
+      "age_days": 43,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources",
+        "featured 2026-11-20 (8-week cool-down)"
+      ]
+    },
+    {
+      "repo": "huami1314/GestaltX",
+      "sources": {
+        "github-search": {
+          "45d": true
+        }
+      },
+      "signals": {
+        "stars": 9498
+      },
+      "description": "An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device presets, backups.",
+      "created": "2026-11-09",
+      "pushed": "2026-12-03",
+      "archived": false,
+      "last_featured": null,
+      "score": 0,
+      "independent_sources": 0,
+      "age_days": 32,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "valentderah/totk-pc-recomp",
+      "sources": {
+        "github-search": {
+          "45d": true
+        }
+      },
+      "signals": {
+        "stars": 9042
+      },
+      "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files …",
+      "created": "2026-10-29",
+      "pushed": "2026-12-05",
+      "archived": false,
+      "last_featured": null,
+      "score": 0,
+      "independent_sources": 0,
+      "age_days": 43,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "KKKKhazix/agent-autoloop",
+      "sources": {
+        "github-search": {
+          "45d": true
+        }
+      },
+      "signals": {
+        "stars": 7341
+      },
+      "description": "让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。",
+      "created": "2026-11-03",
+      "pushed": "2026-12-11",
+      "archived": false,
+      "last_featured": null,
+      "score": 0,
+      "independent_sources": 0,
+      "age_days": 38,
+      "floors_failed": [
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources"
+      ]
+    },
+    {
+      "repo": "owner/repo",
+      "sources": {
+        "tips": {
+          "yes": true
+        }
+      },
+      "signals": {},
+      "enrich_error": true,
+      "last_featured": null,
+      "score": 0,
+      "independent_sources": 0,
+      "age_days": null,
+      "floors_failed": [
+        "star count unknown",
+        "growth below 1.5K/7d and 5K/30d",
+        "fewer than 2 independent sources",
+        "commit date unknown"
+      ]
+    }
+  ]
+}

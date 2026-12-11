@@ -72,9 +72,18 @@
   "pulse": {
     "gain": "+7.5K stars this week, +9.3K this month",
     "history": [
-      ["2026-10-02", 41975],
-      ["2026-10-23", 43759],
-      ["2026-10-30", 51268]
+      [
+        "2026-10-02",
+        41975
+      ],
+      [
+        "2026-10-23",
+        43759
+      ],
+      [
+        "2026-10-30",
+        51268
+      ]
     ]
   },
   "coverage": [
@@ -161,5 +170,16 @@
       "url": "https://deeptutor.info/",
       "date": "2026-10-30"
     }
+  ],
+  "status": "fail",
+  "what_happened": [
+    "A CVE (CVE-2026-142227, low severity) was filed against the project. As of December 11, 2026, the fix has not been published."
+  ],
+  "why_fail": [
+    "**One open CVE, unpatched.** The CVE reports a low-severity vulnerability with no published fix."
+  ],
+  "if_used": [
+    "Check the project's security page for updates.",
+    "Once a fixed version is published, update to it."
   ]
 }

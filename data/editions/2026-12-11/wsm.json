@@ -1,0 +1,212 @@
+{
+  "repo": "mxhm11cr/WSM",
+  "name": "WSM",
+  "tagline": "Run Mac apps in their own windows on a Windows PC - no Mac required.",
+  "sentence": "Opens macOS apps like Safari, Xcode and GarageBand right on your Windows desktop, each in its own resizable window with shared clipboard and drag-and-drop.",
+  "fit": "you",
+  "replaces": "Buying a second computer just to run one Mac app",
+  "links": {
+    "demo": "https://github.com/mxhm11cr/WSM#demo-videos",
+    "docs": "https://github.com/mxhm11cr/WSM#readme"
+  },
+  "visual": {
+    "src": "assets/shots/wsm-safari.png",
+    "width": 1919,
+    "height": 1079,
+    "alt": "Safari showing apple.com running inside a WSM window on a Windows desktop, with macOS traffic-light buttons visible and the Windows taskbar at the bottom",
+    "caption": "Safari on Windows - the macOS window sits right alongside Windows apps"
+  },
+  "board": [
+    {
+      "role": "problem",
+      "say": "You need one Mac app but you don't have a Mac"
+    },
+    {
+      "role": "trigger",
+      "say": "Open WSM on your Windows PC and pick an app from the library",
+      "eg": "Click the WSM icon, choose Safari from the 38 built-in macOS apps"
+    },
+    {
+      "role": "input",
+      "say": "The Mac app you want to run, or a .dmg/.pkg file you downloaded",
+      "eg": "Pick Xcode from the library, or drag in a .dmg installer"
+    },
+    {
+      "role": "does",
+      "say": "WSM manages a hidden macOS system and streams each app to its own window",
+      "steps": [
+        "On first run, downloads macOS directly from Apple and sets it up (about 40-60 minutes)",
+        "Launches the macOS system in the background with hardware acceleration (a virtual graphics card that translates Mac graphics calls to your PC's GPU)",
+        "Streams each Mac app at about 60 frames per second into its own Windows window, with shared clipboard and file access"
+      ]
+    },
+    {
+      "role": "result",
+      "say": "Mac apps appear on your Windows desktop like native apps",
+      "outputs": [
+        {
+          "what": "A Mac app in its own resizable window",
+          "eg": "Safari browsing apple.com on a Windows desktop, with the Windows taskbar visible underneath"
+        },
+        {
+          "what": "Desktop integration",
+          "eg": "Taskbar icons, Start Menu shortcuts, clipboard sharing and file drag-and-drop between Mac and Windows apps"
+        },
+        {
+          "what": "Developer tools on Windows",
+          "eg": "Xcode and iOS Simulator running on a Windows PC with 16 GB RAM"
+        }
+      ]
+    }
+  ],
+  "before": [
+    "To run a Mac-only app, you need to buy a Mac or borrow one",
+    "iOS developers on Windows have to maintain a separate Mac for Xcode and Simulator",
+    "No way to try macOS apps before committing to Apple hardware"
+  ],
+  "after": [
+    "Mac apps open in their own windows on your existing Windows PC",
+    "Xcode and iOS Simulator run on Windows - no second machine needed",
+    "38 built-in macOS apps available immediately, with support for installing more from .dmg files"
+  ],
+  "uses_note": "WSM is 9 days old, so real-world use reports are still early.",
+  "uses": [
+    {
+      "who": "Fabio Akita (AkitaOnRails)",
+      "what": "Forked WSM into a Linux version (WSML) and tested Safari, Mac App Store, and the Affinity design suite running in Wayland windows on Linux",
+      "result": "Affinity ran with GPU acceleration via Metal-to-Vulkan translation; Xcode blocked on Apple's hardware-identity checks for code signing",
+      "stat": "181.7 FPS",
+      "source": {
+        "title": "Running macOS Apps on Windows and Linux",
+        "url": "https://akitaonrails.com/en/2026/12/03/running-macos-apps-on-windows-and-linux/",
+        "date": "2026-12-03"
+      }
+    }
+  ],
+  "pulse": {
+    "gain": "7K stars in 9 days",
+    "history": [
+      [
+        "2026-12-02",
+        0
+      ],
+      [
+        "2026-12-11",
+        7043
+      ]
+    ]
+  },
+  "coverage": [
+    {
+      "plat": "Hacker News",
+      "title": "Windows Subsystem for macOS",
+      "url": "https://news.ycombinator.com/item?id=50778583",
+      "meta": "153 points - Dec 2026"
+    },
+    {
+      "plat": "iThinkDifferent",
+      "title": "WSM Lets You Run Mac Apps Like Xcode and Safari on Windows",
+      "url": "https://www.ithinkdiff.com/wsm-run-mac-apps-on-windows/",
+      "meta": "Usman Hussain - Dec 7, 2026"
+    },
+    {
+      "plat": "AkitaOnRails",
+      "title": "Running macOS Apps on Windows and Linux",
+      "url": "https://akitaonrails.com/en/2026/12/03/running-macos-apps-on-windows-and-linux/",
+      "meta": "Fabio Akita - Dec 3, 2026"
+    },
+    {
+      "plat": "Tecnoblog",
+      "title": "Ferramenta roda apps do Mac em janelas do Windows",
+      "url": "https://tecnoblog.net/noticias/ferramenta-roda-apps-do-mac-em-janelas-do-windows/",
+      "meta": "Dec 2026"
+    },
+    {
+      "plat": "BornCity",
+      "title": "WSM 0.2.6: Leminos bringt 38 Mac-Apps als Fenster auf den Windows-Desktop",
+      "url": "https://borncity.com/news/wsm-0-2-6-leminos-bringt-38-mac-apps-als-fenster-auf-den-windows-desktop/",
+      "meta": "Dec 2026"
+    }
+  ],
+  "star_check": "findarepo: looks organic",
+  "try": {
+    "effort": "hour",
+    "steps": [
+      "Download [WSM-Setup-0.2.7.exe from the Releases page](https://github.com/mxhm11cr/WSM/releases/latest) and run the installer",
+      "Launch WSM and follow the [setup wizard](https://github.com/mxhm11cr/WSM#setup) - it fetches macOS from Apple (about 40-60 minutes on an SSD with virtualization enabled)",
+      "Pick a Mac app from the built-in library of 38 apps (Safari, GarageBand, Pages and more) and run it in its own window"
+    ],
+    "paste": "/skillspector https://github.com/mxhm11cr/WSM\nNote: WSM is a Windows desktop app. Download WSM-Setup-0.2.7.exe from the Releases page, install it, run the setup wizard, then try Safari or GarageBand from the app library."
+  },
+  "footprint": {
+    "disk": "Installer is a small .exe download; the macOS runtime it fetches takes about 20 GB on disk",
+    "memory": "6 GB RAM minimum, 16 GB recommended for Xcode and iOS Simulator. The macOS VM uses about 4-8 GB while running and returns memory when idle.",
+    "runs_on": "Windows 10 (21H2 or newer) or Windows 11 on Intel/AMD x64. ARM64 PCs work through emulation but are slower. Needs a Vulkan-capable GPU and virtualization enabled in BIOS. SSD recommended.",
+    "source": {
+      "title": "WSM README - Requirements",
+      "url": "https://github.com/mxhm11cr/WSM#requirements"
+    }
+  },
+  "verdict": {
+    "best_for": [
+      "Windows users who need one or two Mac-only apps without buying a Mac",
+      "iOS developers on Windows who want Xcode and Simulator on their existing PC",
+      "Anyone curious about macOS who wants to try it without new hardware"
+    ],
+    "skip_if": [
+      "You already have a Mac - this solves a problem you don't have",
+      "You need Apple silicon-only apps - WSM runs an Intel macOS, so arm64-only software won't open",
+      "Your PC has less than 8 GB RAM or no SSD - setup will be very slow and the experience cramped"
+    ],
+    "alternatives": [
+      {
+        "name": "Parallels Desktop",
+        "url": "https://www.parallels.com/",
+        "line": "Runs Windows on Mac (the other direction) with polished integration, but costs $100+/year"
+      },
+      {
+        "name": "UTM",
+        "repo": "utmapp/UTM",
+        "url": "https://mac.getutm.app/",
+        "line": "Free Mac app for running other operating systems in a VM, including Windows on Apple silicon"
+      },
+      {
+        "name": "VirtualBox",
+        "url": "https://www.virtualbox.org/",
+        "line": "Free, well-known VM software that can run macOS on Windows, but without WSM's per-app windowing"
+      }
+    ]
+  },
+  "watch": [
+    "**Still in development.** The developer says WSM is 'not yet fully stable or a finished product.' Expect bugs and missing features.",
+    "**Unsigned installer.** Windows SmartScreen and some antivirus tools may flag the .exe because it is not code-signed. The developer acknowledges this in the README.",
+    "**Apple licensing.** Apple only licenses macOS for Apple-branded hardware. WSM downloads macOS from Apple's servers, but running it on non-Apple hardware may violate Apple's terms of service.",
+    "**No Apple silicon apps.** The macOS VM runs on emulated Intel hardware, so apps that require Apple's M-series chips will not work."
+  ],
+  "sources": [
+    {
+      "title": "WSM GitHub repository",
+      "url": "https://github.com/mxhm11cr/WSM",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "WSM Releases page",
+      "url": "https://github.com/mxhm11cr/WSM/releases",
+      "date": "2026-12-10"
+    },
+    {
+      "title": "Hacker News discussion",
+      "url": "https://news.ycombinator.com/item?id=50778583"
+    },
+    {
+      "title": "iThinkDifferent - WSM Lets You Run Mac Apps Like Xcode and Safari on Windows",
+      "url": "https://www.ithinkdiff.com/wsm-run-mac-apps-on-windows/",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "AkitaOnRails - Running macOS Apps on Windows and Linux",
+      "url": "https://akitaonrails.com/en/2026/12/03/running-macos-apps-on-windows-and-linux/",
+      "date": "2026-12-03"
+    }
+  ]
+}

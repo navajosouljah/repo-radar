@@ -1,0 +1,176 @@
+{
+  "repo": "bilalgursen/liquid-glass",
+  "name": "Liquid Glass",
+  "tagline": "A set of glass-look buttons, menus and controls for React apps, drawn with real-time light bending instead of a blur filter.",
+  "sentence": "Drop 21 ready-made glass controls into a React project - each one bends the page behind it like a real lens, with spring physics when you tap.",
+  "fit": "developers",
+  "links": {
+    "website": "https://liquidglass.onemorethink.dev",
+    "demo": "https://liquidglass.onemorethink.dev",
+    "docs": "https://liquidglass.onemorethink.dev"
+  },
+  "board": [
+    {
+      "role": "problem",
+      "say": "Apple's glass look is everywhere, but CSS blur fakes don't bend light and fall apart on live content."
+    },
+    {
+      "role": "trigger",
+      "say": "A developer adds a glass component to their React project.",
+      "eg": "npx shadcn@4.24.1 add https://liquidglass.onemorethink.dev/r/liquid-glass.json"
+    },
+    {
+      "role": "input",
+      "say": "You import a component and use it like any React element.",
+      "eg": "<GlassButton>Get started</GlassButton>"
+    },
+    {
+      "role": "does",
+      "say": "Each control runs a WebGL2 shader (a small graphics program) that refracts the page behind it in real time.",
+      "steps": [
+        "A single WebGL2 renderer draws all glass surfaces on the page at once",
+        "Spring physics from Apple's UI toolkit make each control bounce and settle when you interact",
+        "When nothing moves, the renderer stops to save battery"
+      ]
+    },
+    {
+      "role": "result",
+      "say": "You get glass controls that look and feel like native Apple ones, in any React app.",
+      "outputs": [
+        {
+          "what": "21 ready-made components",
+          "eg": "Buttons, tabs, menus, dialogs, sliders, switches, search fields, date reels and more"
+        },
+        {
+          "what": "Real refraction on live content",
+          "eg": "The glass bends whatever is behind it - text, images, video - not a frozen screenshot"
+        },
+        {
+          "what": "Graceful fallback",
+          "eg": "Without WebGL2 or with reduced motion on, components show a plain CSS look instead"
+        }
+      ]
+    }
+  ],
+  "before": [
+    "Fake the glass look with CSS backdrop-filter, which blurs but never bends - looks flat next to Apple's real thing.",
+    "Build your own WebGL shader for each control, spending days on math and edge cases.",
+    "Pick from several competing liquid-glass packages, most with one or two components."
+  ],
+  "after": [
+    "21 drop-in components that refract the page behind them like a real lens.",
+    "One line to install, works with the shadcn pattern React developers already use.",
+    "Falls back gracefully - no broken layouts on old browsers or low-power devices."
+  ],
+  "uses_note": "Liquid Glass is 43 days old. It has 938 skill installs on skills.sh, but no published case studies yet.",
+  "uses": [],
+  "pulse": {
+    "gain": "+5,854 stars this week",
+    "history": [
+      [
+        "2026-10-29",
+        0
+      ],
+      [
+        "2026-12-11",
+        5854
+      ]
+    ]
+  },
+  "coverage": [
+    {
+      "plat": "skills.sh",
+      "title": "liquid-glass skill page",
+      "url": "https://skills.sh/bilalgursen/liquid-glass",
+      "meta": "938 installs - Dec 2026"
+    },
+    {
+      "plat": "buildwithclaude.com",
+      "title": "Liquid Glass skill listing",
+      "url": "https://buildwithclaude.com/skill/liquid-glass",
+      "meta": "Added Dec 6, auto-scanned"
+    },
+    {
+      "plat": "21st.dev",
+      "title": "Liquid Glass Components",
+      "url": "https://21st.dev/community/components/explore/liquid-glass-components",
+      "meta": "Component showcase"
+    }
+  ],
+  "try": {
+    "effort": "minutes",
+    "steps": [
+      "[Visit the demo site](https://liquidglass.onemorethink.dev) to see all 21 components in action.",
+      "In a React 19 + Tailwind v4 project, run: `npx shadcn@4.24.1 add https://liquidglass.onemorethink.dev/r/liquid-glass.json`",
+      "Import a component: `import { GlassButton } from '@/components/liquid-glass'` and use it in your code."
+    ],
+    "paste": "/skillspector https://github.com/bilalgursen/liquid-glass\nThen run `npx skills add bilalgursen/liquid-glass` and try adding a GlassButton to a React component."
+  },
+  "footprint": {
+    "disk": "Components are copied into your project (not an npm package). Total source is under 1 MB. Some components need the @ui-sdk/core and @ui-sdk/react packages (sizes: no data found).",
+    "memory": "Runs in the browser. The WebGL2 renderer uses graphics memory for the refraction shaders. No server or background process.",
+    "runs_on": "Any browser with WebGL2 support (Chrome, Firefox, Edge, Safari 15+). Falls back to CSS on older browsers. Requires React 19 and Tailwind CSS v4.",
+    "source": {
+      "title": "Liquid Glass README",
+      "url": "https://github.com/bilalgursen/liquid-glass"
+    }
+  },
+  "verdict": {
+    "best_for": [
+      "React developers who want Apple-style glass controls without building shaders from scratch",
+      "Teams using shadcn who want a visual upgrade in minutes",
+      "Designers who want their prototypes to match the glass look of iOS and macOS"
+    ],
+    "skip_if": [
+      "You don't use React 19 - the components won't work in older versions",
+      "Your users are mostly on older devices or browsers without WebGL2",
+      "You need a full design system - this is a component set, not a framework"
+    ],
+    "alternatives": [
+      {
+        "name": "liquid-glass-react",
+        "repo": "rdev/liquid-glass-react",
+        "url": "https://github.com/rdev/liquid-glass-react",
+        "line": "Simpler package with fewer components, 12K weekly npm downloads"
+      },
+      {
+        "name": "AtomixGlass",
+        "url": "https://dev.to/limonkhan669/atomixglass-bringing-liquid-glass-to-the-web-with-react-webgl-3l38",
+        "line": "Another React + WebGL glass library"
+      },
+      {
+        "name": "shadcn/ui",
+        "url": "https://ui.shadcn.com",
+        "line": "The standard React component library this builds on - no glass effect but broader component set"
+      }
+    ]
+  },
+  "watch": [
+    "**Solo maintainer.** The project is built and maintained by one person. Long-term support depends on their continued involvement.",
+    "**UI SDK is in beta.** Some components depend on @ui-sdk/core and @ui-sdk/react, which are not yet stable.",
+    "**Browser limits.** Safari and Firefox show partial effects. The refraction is best in Chrome and Edge.",
+    "**No real-world case studies yet.** 938 skill installs is promising, but no published apps using it have been found."
+  ],
+  "sources": [
+    {
+      "title": "Liquid Glass README",
+      "url": "https://github.com/bilalgursen/liquid-glass",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "Demo site",
+      "url": "https://liquidglass.onemorethink.dev",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "skills.sh page",
+      "url": "https://skills.sh/bilalgursen/liquid-glass",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "buildwithclaude.com listing",
+      "url": "https://buildwithclaude.com/skill/liquid-glass",
+      "date": "2026-12-06"
+    }
+  ]
+}

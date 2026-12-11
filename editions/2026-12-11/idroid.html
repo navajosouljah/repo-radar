@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>iDroid: An Android app that boots a full iOS system on your phone - no flashing, no root. | Repo Radar</title>
+<meta name="description" content="Install one APK on your Android phone and it downloads iOS firmware from Apple, then boots iOS to its Home Screen inside a regular app - so you can try iPhone apps without owning an iPhone.">
+<meta property="og:title" content="iDroid: An Android app that boots a full iOS system on your phone - no flashing, no root. | Repo Radar">
+<meta property="og:description" content="Install one APK on your Android phone and it downloads iOS firmware from Apple, then boots iOS to its Home Screen inside a regular app - so you can try iPhone apps without owning an iPhone.">
+<meta property="og:image" content="https://repo-radar-weekly.vercel.app/assets/shots/idroid-demo.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='6' y='10' width='40' height='40' rx='3' fill='%23f7e38a' transform='rotate(-6 26 30)'/%3E%3Crect x='20' y='16' width='38' height='38' rx='3' fill='%23bfe8c9' transform='rotate(5 39 35)'/%3E%3Cpath d='M18 36c8-2 16-2 26 0' stroke='%232f3350' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;1,400&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Shantell+Sans:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="../../assets/radar.css">
+<script src="../../assets/radar.js" defer></script>
+</head>
+<body>
+<div class="wrap"><header class="topbar">
+  <a class="brand" href="../../index.html">Repo <span>Radar</span></a>
+  <nav aria-label="Site"><a href="../../index.html">This week's 10</a><a href="../../index.html#categories">Categories</a><a href="../../archive.html">Archive</a><a href="../../lookup.html">Look up a repo</a></nav>
+</header><p class="crumb">Edition 018 &middot; Week of December 11, 2026</p></div>
+<main class="wrap">
+<section class="answer" aria-labelledby="name">
+  <div>
+    <div class="kicker"><span class="rank-tag">#2 this week</span><span class="repo-id">tiann/iDroid</span></div>
+    <h1 id="name">iDroid</h1>
+    <p class="tagline">An Android app that boots a full iOS system on your phone - no flashing, no root.</p>
+    <p class="sentence">Install one APK on your Android phone and it downloads iOS firmware from Apple, then boots iOS to its Home Screen inside a regular app - so you can try iPhone apps without owning an iPhone.</p>
+    <div class="chips">
+      <span class="chip fit-you"><span class="dot" aria-hidden="true"></span>Use it yourself</span>
+      
+      
+    </div>
+    <div class="actions"><a class="btn primary" href="https://idroid.run/" rel="noopener">Visit the website <span class="arrow" aria-hidden="true">&#8599;</span></a><a class="btn" href="https://youtube.com/shorts/Af5EwiU-crM" rel="noopener">See it work <span class="arrow" aria-hidden="true">&#8599;</span></a><a class="btn quiet" href="https://github.com/tiann/iDroid" rel="noopener">GitHub</a></div>
+  </div>
+  <figure class="pinned">
+    <img src="../../assets/shots/idroid-demo.jpg" alt="A top-down iOS game running full-screen on an Android phone, with a hand tapping to interact - shown in iDroid's YouTube demo" width="1280" height="720" loading="eager">
+    <figcaption>An iOS game running natively inside iDroid on an Android device</figcaption>
+  </figure>
+</section>
+<div class="vitals" aria-label="At a glance">
+  <div class="vital"><span class="v-label">Popularity</span><span class="v-big">6.8K</span><span class="v-note">GitHub stars, <b>6,789 stars in 2 days</b></span><svg viewBox="0 0 100 32" preserveAspectRatio="none" aria-hidden="true"><path d="M0.0 30.0 L100.0 4.0" fill="none" stroke="var(--green-ink)" stroke-width="2.5" vector-effect="non-scaling-stroke" stroke-linecap="round"/></svg></div>
+  <div class="vital"><span class="v-label">Buzz</span><span class="v-big">3</span><span class="v-note">independent write-ups and threads we found. Biggest: <b>517 points on Hacker News</b>. <a href="#who">See them</a></span></div>
+  <div class="vital"><span class="v-label">Effort to try</span><span class="v-big" style="font-size:1.25rem">About an hour</span><div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class=""></i></div></div>
+  <div class="vital safe"><span class="v-label">Safety check</span><span class="v-big">Passed</span><span class="v-note">Checked Dec 11: no open security issues</span></div>
+</div>
+<section class="q" id="how" aria-labelledby="how-h"><header><span class="q-num">1</span><h2 id="how-h">How does it work?</h2></header><div class="board"><div class="headline"><div class="note problem"><span class="role">Your problem</span><p class="say">You want to try an iPhone app, but you only have an Android phone.</p></div></div>
+<div class="flow"><div class="note trigger"><span class="role">When it kicks in</span><p class="say">You open the iDroid app and tap Boot.</p><p class="eg">After a one-time setup that downloads about 11 GB of iOS firmware from Apple</p></div><div class="note input"><span class="role">You give it</span><p class="say">Your Android phone's processor, screen and storage.</p><p class="eg">An arm64 phone with 8 GB RAM and 50 GB free</p></div><div class="note does"><span class="role">It does</span><p class="say">iDroid replaces Apple's kernel with its own and runs iOS code directly on your phone's ARM chip.</p><ol class="steps-in"><li>A custom kernel called ikernel intercepts every iOS system call and answers it on Android</li><li>Each iOS process runs as a real Linux process in iDroid's sandbox</li><li>The GPU translates Apple's Metal graphics to Vulkan for up to 120 FPS on supported chips</li></ol></div><div class="note result"><span class="role">You get</span><p class="say">A working iOS Home Screen with apps, touch, gestures and sound - inside an Android app.</p><ul class="outputs"><li><b>iOS boots in under a minute</b><span>Settings, Safari and system apps run; unencrypted .ipa files can be installed</span></li><li><b>Switch back to Android at any time</b><span>iOS keeps running in the background; force-stop or uninstall shuts it down</span></li></ul></div></div>
+</div>
+<p class="legend" aria-hidden="true"><span class="l-problem">the problem</span><span class="l-how">how it works</span><span class="l-result">what you get</span><span class="l-watch">watch out</span></p></section>
+<section class="q" id="changes" aria-labelledby="changes-h"><header><span class="q-num">2</span><h2 id="changes-h">What changes for me?</h2></header><div class="ba">
+  <div class="before"><h3>Without it</h3><ul><li>Trying an iPhone app means buying an iPhone or borrowing one</li><li>iOS emulators are slow and don't run real apps</li><li>Dual-boot projects require flashing, which wipes your data and voids your warranty</li></ul></div>
+  <div class="after"><h3>With it</h3><ul><li>Install one APK and iOS boots as an app - your Android stays untouched</li><li>Apps run at native speed on your phone's ARM chip, with GPU acceleration on supported hardware</li><li>Uninstalling iDroid removes everything - no trace left</li></ul></div>
+</div></section>
+<section class="q" id="try" aria-labelledby="try-h"><header><span class="q-num">3</span><h2 id="try-h">How hard is it to try?</h2></header><div class="try">
+  <div class="effort">
+    <h3 style="font-size:1.125rem">Effort</h3>
+    <div class="levels" role="img" aria-label="Effort: About an hour"><span class="">5 minutes</span><span class="on">About an hour</span><span class="">Needs a developer</span></div>
+    <ol class="steps"><li>Download the <a href="https://github.com/tiann/iDroid/releases/latest" rel="noopener">latest APK</a> from GitHub Releases and install it on your Android phone</li><li>Launch iDroid and follow the setup wizard: it checks your device, lifts the process limit, and pulls about 11 GB of iOS firmware from Apple (resumable if interrupted)</li><li>Tap Boot and wait under a minute - iOS 27 appears with its Home Screen, Settings and system apps ready to try</li></ol>
+  </div>
+  <div class="try-side">
+    <div class="footprint"><h3>What it takes on your computer</h3><dl>
+    <div><dt>Space on disk</dt><dd>About 50 GB total: the APK itself plus about 11 GB firmware download, expanding to roughly 20 GB installed, plus cached files</dd></div>
+    <div><dt>Memory while it runs</dt><dd>8 GB RAM minimum; 16 GB recommended for iOS Simulator mode</dd></div>
+    <div><dt>Runs on</dt><dd>Android arm64 phones with LSE atomics, Linux kernel 5.13+ (5.10 on some devices). GPU acceleration on Qualcomm Adreno and some Mali GPUs. Also runs in Docker on arm64 Linux or Apple Silicon Mac.</dd></div>
+  </dl><a class="src" href="https://github.com/tiann/iDroid" rel="noopener">Source: iDroid README - Requirements section</a></div>
+    <div class="paste">
+      <p>Paste this into Claude Code. It runs your safety scan first, then a 10-minute test.</p>
+      <pre id="paste-idroid">/skillspector https://github.com/tiann/iDroid
+This is an Android APK, so test it by downloading the APK to an Android device from the Releases page. Run the setup wizard and boot iOS.</pre>
+      <button class="copy" type="button" data-copy="paste-idroid">Copy the prompt</button>
+    </div>
+  </div>
+</div></section>
+<section class="q" id="should" aria-labelledby="should-h"><header><span class="q-num">4</span><h2 id="should-h">Should I?</h2></header><div class="should">
+  <div class="yes"><h3>Great if you...</h3><ul><li>Trying iPhone apps on your Android phone without buying Apple hardware</li><li>Developers who want iOS test environments on commodity ARM hardware</li><li>Curious users who want to explore iOS without commitment</li></ul></div>
+  <div class="no"><h3>Skip it if...</h3><ul><li>You need a fully working phone replacement - Wi-Fi, camera, and some apps still have issues</li><li>Your phone has less than 8 GB RAM or 50 GB free storage</li><li>You need App Store apps - encrypted downloads from Apple's store do not run</li></ul></div>
+</div>
+<div class="alts"><h3>Instead, you could look at</h3><ul><li><a href="https://silike.app/" rel="noopener"><b>Silike</b></a><span>By the same developer; runs individual iOS apps inside Android rather than booting the whole system</span></li><li><a href="https://corellium.com/" rel="noopener"><b>Corellium</b></a><span>Cloud-based iOS virtual machines for security research and testing - paid service</span></li></ul></div></section>
+<section class="q" id="safe" aria-labelledby="safe-h"><header><span class="q-num">5</span><h2 id="safe-h">Is it safe?</h2></header><div class="safety">
+  <div>
+    <span class="stamp pass">PASSED</span>
+    <ul class="checks">
+      <li><div><b>Security advisories: 0</b><span><a href="https://github.com/tiann/iDroid/security/advisories" rel="noopener">GitHub's advisory list</a>, checked Dec 11</span></div></li>
+      <li><div><b>Searches for CVEs, vulnerabilities, malware and scams</b><span>20 results read, including the national CVE database: nothing found</span></div></li>
+      <li class=""><div><b>Are the stars earned?</b><span>6.8K stars, 33 contributors, 222 commits. no data found</span></div></li>
+    </ul>
+    
+  </div>
+  <div><h3 style="font-size:1.125rem;margin-bottom:var(--s-3)">Watch out for</h3><ul class="watch"><li><b>2 days old and still rough.</b> The developer calls it a work in progress. Swipe gestures, camera, and some networking are broken or incomplete.</li><li><b>App Store apps won't run.</b> Only unencrypted .ipa files work - apps downloaded from Apple's App Store are encrypted and blocked.</li><li><b>Apple's terms of service.</b> Running iOS on non-Apple hardware may violate Apple's EULA. Hacker News commenters flagged this, though no enforcement has been reported.</li><li><b>Big storage footprint.</b> The 11 GB firmware download plus unpacked files need about 50 GB free, which is a lot for a phone.</li></ul></div>
+</div></section>
+<section class="q" id="who" aria-labelledby="who-h"><header><span class="q-num">6</span><h2 id="who-h">Who's using it, and for what?</h2></header><p class="lede">iDroid is 2 days old and still a work in progress. Real-world use reports are limited to the Hacker News launch thread.</p><ol class="uses">
+  <li class="use"><span class="who-mark long" aria-hidden="true">517 pts</span><div><h3>mfkp (Hacker News commenter)</h3><p>Tested iDroid on a Snapdragon 8 Elite Gen 5 phone</p><p class="result">Reported decent overall performance with some graphical glitches; swipe gestures and camera did not work</p><a class="src" href="https://news.ycombinator.com/item?id=50833569" rel="noopener">Run iOS 27 as an App on Android - Hacker News, Dec 10</a></div></li></ol>
+<div class="talk"><h3>Who's talking about it</h3>
+  <ul class="wall"><li class=""><span class="plat">Hacker News</span><a href="https://news.ycombinator.com/item?id=50833569" rel="noopener">Run iOS 27 as an App on Android</a><span class="meta">517 points, 185 comments - Dec 10, 2026</span></li><li class=""><span class="plat">iPhones.ru</span><a href="https://www.iphones.ru/iNotes/entuziast-vypustil-prilozhenie-idroid-dlya-zapuska-ios-na-android-smartfonah" rel="noopener">Developer releases iDroid app for running iOS 27 on Android smartphones</a><span class="meta">Russian tech site - Dec 2026</span></li><li class=""><span class="plat">Gizchina</span><a href="https://www.gizchina.com/apple/this-project-runs-iphone-apps-on-android-without-emulation" rel="noopener">This project runs iPhone apps on Android without emulation</a><span class="meta">Covers the same developer's Silike project - Dec 6, 2026</span></li></ul>
+  
+</div></section>
+<section class="sources" aria-labelledby="src-h"><h2 id="src-h">Sources</h2><ol><li><a href="https://github.com/tiann/iDroid" rel="noopener">iDroid GitHub repository</a>, Dec 11</li><li><a href="https://idroid.run/" rel="noopener">iDroid website</a>, Dec 11</li><li><a href="https://github.com/tiann/iDroid/releases/latest" rel="noopener">iDroid v0.4 Release</a>, Dec 11</li><li><a href="https://news.ycombinator.com/item?id=50833569" rel="noopener">Hacker News discussion</a>, Dec 10</li><li><a href="https://www.iphones.ru/iNotes/entuziast-vypustil-prilozhenie-idroid-dlya-zapuska-ios-na-android-smartfonah" rel="noopener">iPhones.ru coverage</a>, Dec 10</li><li><a href="https://www.gizchina.com/apple/this-project-runs-iphone-apps-on-android-without-emulation" rel="noopener">Gizchina - Silike coverage</a></li></ol></section>
+<footer class="site-foot"><span>Repo Radar &middot; Edition 018 &middot; December 11, 2026</span><a href="./">&larr; Back to this week's 10</a></footer>
+</main>
+</body>
+</html>

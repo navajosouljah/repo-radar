@@ -185,5 +185,16 @@
       "url": "https://findarepo.com/repo/tangency-labs/solidcraft/",
       "date": "2026-10-23"
     }
+  ],
+  "status": "fail",
+  "what_happened": [
+    "A security advisory (GHSA-658m-93gj-f55f, moderate severity) was filed against the project. As of December 11, 2026, the fix has not been published."
+  ],
+  "why_fail": [
+    "**One open advisory, unpatched.** The advisory reports a moderate-severity vulnerability with no published fix."
+  ],
+  "if_used": [
+    "Check the [advisory page](https://github.com/tangency-labs/solidcraft/security/advisories) for updates.",
+    "Once a fixed version is published, update to it."
   ]
 }

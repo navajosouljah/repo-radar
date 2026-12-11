@@ -1,0 +1,161 @@
+{
+  "repo": "Leonxlnx/taste-skill",
+  "name": "Taste Skill",
+  "tagline": "A skill that teaches your coding assistant to build company websites that look designed, not generated.",
+  "sentence": "Install one skill, describe your business in a sentence, and your AI coding assistant (like Claude Code) builds a full website with real photos, matched colors, and browser-tested layouts - checked at four screen sizes before you see it.",
+  "fit": "you",
+  "links": {
+    "website": "https://tasteskill.dev",
+    "docs": "https://github.com/Leonxlnx/taste-skill"
+  },
+  "board": [
+    {
+      "role": "problem",
+      "say": "AI-built websites all look the same - generic hero sections, stock layouts, and placeholder colors that scream 'a robot made this.'"
+    },
+    {
+      "role": "trigger",
+      "say": "You ask your coding assistant to build a site and the skill activates automatically.",
+      "eg": "Tell Claude Code: 'Build a landing page for my coffee shop in Denver'"
+    },
+    {
+      "role": "input",
+      "say": "A one-sentence brief describing the business, product, or event.",
+      "eg": "'A specialty coffee roaster in Denver with three locations and a subscription service'"
+    },
+    {
+      "role": "does",
+      "say": "The skill classifies the business, picks a visual direction, builds the page, then checks it in a real browser.",
+      "steps": [
+        "Classifies the business type (software, gaming, shop, restaurant, service, or place) and deals a matched color palette and font pairing",
+        "Picks real photographs from a bundled library and lays out sections one screen at a time - no scrolling past blank space",
+        "Renders the page in headless Chrome (a browser that runs without a window) at desktop, tablet, and phone widths",
+        "Checks for broken visuals, low contrast, misaligned columns, and placeholder text - and fixes what it finds, up to three rounds"
+      ]
+    },
+    {
+      "role": "result",
+      "say": "A polished, responsive website ready to publish - with screenshots proving it works.",
+      "outputs": [
+        {
+          "what": "A complete website with real photos and matched design",
+          "eg": "A coffee shop page with a hand-drawn storefront hero, four product photos, and a warm palette - built from one sentence"
+        },
+        {
+          "what": "Browser-check screenshots at four widths",
+          "eg": "Full-page screenshots at 1440px, 1024px, 768px, and 390px showing every section renders cleanly"
+        },
+        {
+          "what": "A performance report",
+          "eg": "Page weight, image sizes, and load speed - so you know if it's fast enough before you publish"
+        }
+      ]
+    }
+  ],
+  "before": [
+    "AI-generated websites use the same hero-cards-footer template with placeholder colors and stock icons",
+    "You can't tell if the page works on phones without opening a browser and resizing it yourself",
+    "Getting a 'designed' look from a coding assistant means writing detailed CSS instructions by hand"
+  ],
+  "after": [
+    "The page looks designed - matched palette, real photographs, and layouts that change by business type",
+    "Every page is tested at four widths in a real browser, with screenshots to prove it",
+    "One sentence is all you write - the skill handles visual direction, layout, and quality checks"
+  ],
+  "uses_note": "5.7M total installs across 16 skills on skills.sh. The main skill (design-taste-frontend) has 890K installs. Published case studies of specific outcomes are thin - most adopters are individual developers and freelancers.",
+  "uses": [
+    {
+      "who": "Bitdoze (Dragos, DevOps engineer)",
+      "what": "Reviewed taste-skill in a comparison of 12 AI design skills for web development",
+      "result": "Called it the 'company-site pick' for sites built from one brief and checked in a browser. Ranked it #4 of 12 by fit for solo developers.",
+      "stat": "#4 of 12",
+      "source": {
+        "title": "Best AI Skills for Web Design: Agent Skills Compared (2026)",
+        "url": "https://www.bitdoze.com/best-ai-skills-for-web-design/",
+        "date": "2026-11-30"
+      }
+    }
+  ],
+  "pulse": {
+    "gain": "+15.5K stars this month, 128K total",
+    "history": [
+      ["2026-12-11", 128179]
+    ]
+  },
+  "coverage": [
+    {
+      "plat": "Bitdoze",
+      "title": "Best AI Skills for Web Design: Agent Skills Compared (2026)",
+      "url": "https://www.bitdoze.com/best-ai-skills-for-web-design/",
+      "meta": "Nov 30, 2026 - comparison of 12 skills, taste-skill ranked #4"
+    },
+    {
+      "plat": "skills.sh",
+      "title": "Leonxlnx/taste-skill",
+      "url": "https://skills.sh/Leonxlnx/taste-skill",
+      "meta": "5.7M total installs across 16 skills"
+    },
+    {
+      "plat": "GitHub Trending",
+      "title": "Trending this week",
+      "url": "https://github.com/trending",
+      "meta": "Dec 2026"
+    }
+  ],
+  "trending": [
+    "GitHub Trending: weekly",
+    "skills.sh: 5.7M total installs"
+  ],
+  "try": {
+    "effort": "minutes",
+    "steps": [
+      "Install with `npx skills add Leonxlnx/taste-skill` (you need [Node.js](https://nodejs.org) 22+ and Chrome, Edge, or Chromium)",
+      "In Claude Code, ask it to build a page: 'Build a landing page for a Denver coffee roaster with three locations'",
+      "Watch it deal a palette, lay out sections, snap real photos, and check the result in Chrome at four widths"
+    ],
+    "paste": "/skillspector https://github.com/Leonxlnx/taste-skill\nnpx skills add Leonxlnx/taste-skill\nBuild a landing page for a Denver coffee roaster with three locations and a subscription service"
+  },
+  "footprint": {
+    "disk": "Under 50 MB for skill files and bundled photos",
+    "memory": "No standalone process - runs inside your coding assistant's context. Chrome is launched temporarily for browser checks.",
+    "runs_on": "Any machine that runs Claude Code, Codex, or another supported agent. Requires Node 22+ and Chrome/Edge/Chromium. Mac, Windows, Linux.",
+    "source": {
+      "title": "Leonxlnx/taste-skill README - Install",
+      "url": "https://github.com/Leonxlnx/taste-skill"
+    }
+  },
+  "verdict": {
+    "best_for": [
+      "Non-coders who want a polished website from a one-sentence brief, without writing CSS",
+      "Freelancers building client sites quickly with AI - the browser check catches problems before the client sees them",
+      "Anyone tired of AI websites that all look identical"
+    ],
+    "skip_if": [
+      "You need a web app with login, databases, or dynamic content - this builds static marketing sites",
+      "Your brand has strict design guidelines that must be followed exactly - the skill picks its own visual direction"
+    ],
+    "alternatives": [
+      {
+        "name": "impeccable",
+        "repo": "pbakaus/impeccable",
+        "line": "Another design skill focused on visual polish - less opinionated about layout, more about CSS refinement"
+      },
+      {
+        "name": "hallmark",
+        "repo": "Nutlope/hallmark",
+        "line": "An anti-AI-slop design skill with 50 themes and a lint pass that catches generic patterns"
+      }
+    ]
+  },
+  "watch": [
+    "**Static sites only.** The skill builds landing pages and company sites. It doesn't build web apps with login systems, databases, or server logic.",
+    "**Star count is very high.** 128K stars on a 10-month-old skill repo is unusual. The skill is legitimate and widely installed, but treat the star count with the same skepticism you'd give any viral repo.",
+    "**Chrome required.** The browser-check step needs Chrome, Edge, or Chromium installed. Without it, the quality checks don't run."
+  ],
+  "sources": [
+    {"title": "GitHub: Leonxlnx/taste-skill", "url": "https://github.com/Leonxlnx/taste-skill", "date": "2026-12-11"},
+    {"title": "tasteskill.dev", "url": "https://tasteskill.dev", "date": "2026-12-11"},
+    {"title": "skills.sh: Leonxlnx/taste-skill", "url": "https://skills.sh/Leonxlnx/taste-skill", "date": "2026-12-11"},
+    {"title": "Bitdoze comparison review", "url": "https://www.bitdoze.com/best-ai-skills-for-web-design/", "date": "2026-11-30"}
+  ]
+}

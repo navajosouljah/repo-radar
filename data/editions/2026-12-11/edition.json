@@ -1,0 +1,112 @@
+{
+  "number": "018",
+  "date": "2026-12-11",
+  "theme_short": "Breaking barriers: platforms, rules, hardware",
+  "theme": "**This week's top three all cross a line: iOS on Android, Mac on Windows, and AI coding with no guardrails.** The rest bring design taste to your website, local AI horsepower on a regular PC, and a new way for AI to build live interfaces.",
+  "method": "**How this week was picked:** 5 of 6 discovery sources scanned (GitHub Trending, Trendshift, skills.sh, findarepo, Hacker News). YouTube not scanned (no prescan file). 265 candidates scored, 19 cleared all floors. Re-check pulled 4 repos from the site: l0ng-ai/openidea (8 new advisories), odysseus-dev/odysseus (5 new advisories), tangency-labs/solidcraft (1 new advisory), HKUDS/DeepTutor (1 new CVE). NVIDIA/OpenShell was already FAIL. BaaRai/ARTEX (3 high advisories) and elementalsouls/Claude-BugHunter (4 advisories) failed the gate and were replaced by bilalgursen/liquid-glass and Niko1221/Strata. mxhm11cr/WSM settled PASS by routine (activity flag only on a 9-day-old repo, no advisories). No tips to evaluate.",
+  "picks": [
+    {
+      "rank": 1,
+      "slug": "freehand",
+      "repo": "microsoft/FreeHand",
+      "name": "Freehand",
+      "fit": "you",
+      "slot": "new",
+      "stars": 10216,
+      "thumb": "assets/shots/freehand-benchmarks.png",
+      "oneliner": "A coding assistant that strips away guardrails - fewer rules for the AI, lower bills for you."
+    },
+    {
+      "rank": 2,
+      "slug": "idroid",
+      "repo": "tiann/iDroid",
+      "name": "iDroid",
+      "fit": "you",
+      "slot": "new",
+      "stars": 6789,
+      "thumb": "assets/shots/idroid-demo.jpg",
+      "oneliner": "Boots a full iOS system on your Android phone - no jailbreak, no Mac required."
+    },
+    {
+      "rank": 3,
+      "slug": "wsm",
+      "repo": "mxhm11cr/WSM",
+      "name": "WSM",
+      "fit": "you",
+      "slot": "new",
+      "stars": 7043,
+      "thumb": "assets/shots/wsm-logicpro.webp",
+      "oneliner": "Run Mac apps in their own windows on a Windows PC - no Mac required."
+    },
+    {
+      "rank": 4,
+      "slug": "unlimited-svg",
+      "repo": "baidu/Unlimited-SVG",
+      "name": "Unlimited-SVG",
+      "fit": "developers",
+      "slot": "score",
+      "stars": 4795,
+      "oneliner": "An AI that traces any photo into editable SVG art - every shape a separate, resizable piece."
+    },
+    {
+      "rank": 5,
+      "slug": "taste-skill",
+      "repo": "Leonxlnx/taste-skill",
+      "name": "taste-skill",
+      "fit": "you",
+      "slot": "score",
+      "stars": 128179,
+      "oneliner": "Teaches your coding assistant to build company websites that look designed, not generated."
+    },
+    {
+      "rank": 6,
+      "slug": "orca",
+      "repo": "stablyai/orca",
+      "name": "Orca",
+      "fit": "you",
+      "slot": "climbing",
+      "stars": 174856,
+      "oneliner": "A free desktop app that runs your AI coding assistants side by side, each on its own task."
+    },
+    {
+      "rank": 7,
+      "slug": "openui",
+      "repo": "thesysdev/openui",
+      "name": "OpenUI",
+      "fit": "developers",
+      "slot": "score",
+      "stars": 22636,
+      "oneliner": "A framework that lets AI models build live interfaces as they think, instead of plain text."
+    },
+    {
+      "rank": 8,
+      "slug": "liquid-glass",
+      "repo": "bilalgursen/liquid-glass",
+      "name": "Liquid Glass",
+      "fit": "developers",
+      "slot": "score",
+      "stars": 5854,
+      "oneliner": "Glass buttons and controls for React apps, with real light bending instead of a blur filter."
+    },
+    {
+      "rank": 9,
+      "slug": "magnitude",
+      "repo": "magnitudedev/magnitude",
+      "name": "Magnitude",
+      "fit": "you",
+      "slot": "score",
+      "stars": 17184,
+      "oneliner": "Uses your computer's graphics card, memory and storage to run open AI models locally."
+    },
+    {
+      "rank": 10,
+      "slug": "strata",
+      "repo": "Niko1221/Strata",
+      "name": "Strata",
+      "fit": "you",
+      "slot": "score",
+      "stars": 60290,
+      "oneliner": "Runs big AI models on a regular computer by splitting them across your graphics card and storage."
+    }
+  ]
+}

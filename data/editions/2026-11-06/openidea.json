@@ -57,7 +57,10 @@
   "pulse": {
     "gain": "7.3K stars in 16 days since launch",
     "history": [
-      ["2026-11-06", 7263]
+      [
+        "2026-11-06",
+        7263
+      ]
     ]
   },
   "coverage": [
@@ -153,5 +156,16 @@
       "url": "https://zeli.app",
       "date": "2026-11-06"
     }
+  ],
+  "status": "fail",
+  "what_happened": [
+    "Six high-severity security advisories were filed against the project between late November and December 2026. As of December 11, 2026, none have published fixes."
+  ],
+  "why_fail": [
+    "**Six open advisories, all high severity, all unpatched.** The advisories report multiple high-severity vulnerabilities with no published fixes."
+  ],
+  "if_used": [
+    "Stop using it until the advisories are resolved.",
+    "Check the [advisory page](https://github.com/l0ng-ai/openidea/security/advisories) for updates."
   ]
 }

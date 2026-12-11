@@ -1,0 +1,177 @@
+{
+  "repo": "microsoft/FreeHand",
+  "name": "Freehand",
+  "tagline": "A coding assistant that gets out of the AI's way - fewer rules, lower bills, better results.",
+  "sentence": "Install Freehand and ask it to fix a bug or build a feature - it hands your AI model a single tool (a command line) and a 200-word briefing instead of the usual rule book, and in Microsoft's tests that scored higher at half the cost.",
+  "fit": "you",
+  "replaces": "The built-in rules and guardrails of Codex, Claude Code or Gemini that may slow a top-tier AI model down",
+  "links": {
+    "website": "https://microsoft.github.io/FreeHand/",
+    "demo": "https://github.com/microsoft/FreeHand/raw/main/docs/assets/desktop-demo.webp",
+    "docs": "https://github.com/microsoft/FreeHand/blob/main/docs/usage.md"
+  },
+  "visual": {
+    "src": "assets/shots/freehand-benchmarks.png",
+    "width": 3200,
+    "height": 1800,
+    "alt": "Freehand benchmark chart: five benchmarks averaged across GPT-6-astra and Claude Opus 5.5. Best score 63.2% vs 58.4% for first-party tools. Lowest cost $3.41 vs $6.48. Fastest at 31.7 minutes vs 33.0.",
+    "caption": "Microsoft's own benchmarks across five test suites and two frontier models. All numbers are from the paper, not independently verified."
+  },
+  "board": [
+    {
+      "role": "problem",
+      "say": "AI coding tools come with hundreds of built-in rules and dozens of preset tools - and the smarter the AI gets, the more those guardrails slow it down."
+    },
+    {
+      "role": "trigger",
+      "say": "You type a request in Freehand's window or at the command line.",
+      "eg": "freehand -p \"fix the failing test in auth.py\""
+    },
+    {
+      "role": "input",
+      "say": "A task you'd give any coding assistant - a bug to fix, a feature to add, a file to reorganize.",
+      "eg": "\"Add a word_count function to textkit.py, with tests\""
+    },
+    {
+      "role": "does",
+      "say": "Freehand gives the AI model almost nothing - a 200-word description of how the computer works, one tool (a command line), and a live meter showing cost and time.",
+      "steps": [
+        "The model reads your files and decides its own plan - no preset workflow tells it what order to work in",
+        "It runs commands one at a time, setting its own time limits for each one instead of hitting a fixed 30-second wall",
+        "When the conversation gets too long, the model decides what to trim instead of an automatic summary cutting it at a fixed point"
+      ]
+    },
+    {
+      "role": "result",
+      "say": "The same task done faster and for less money - because the AI spent its budget on your work, not on navigating rules.",
+      "outputs": [
+        {
+          "what": "Working code with tests",
+          "eg": "In the README demo, GPT-6-astra added a word_count function and seven tests to textkit.py - all 12 tests passed in 22 seconds"
+        },
+        {
+          "what": "A cost readout after every turn",
+          "eg": "The meter shows context size, text units used (including cached ones), dollar cost, and elapsed time so you can see what you're spending"
+        }
+      ]
+    }
+  ],
+  "before": [
+    "Your AI assistant runs commands through 20+ built-in tools, each with its own rules - and you pay for all that overhead on every task",
+    "Long conversations get auto-summarized at a fixed threshold, sometimes losing context the AI still needed",
+    "The same task costs $6-13 per run on other tools, and you can't see the bill until it's done"
+  ],
+  "after": [
+    "One tool, one 200-word briefing - the AI decides everything else, and Microsoft's benchmarks show it scores 5 points higher on average",
+    "The AI manages its own memory, trimming what it doesn't need instead of a fixed auto-summary",
+    "A live meter shows cost, usage, and time on every turn - in benchmarks, the same tasks cost about half as much ($3.41 vs $6.48 average)"
+  ],
+  "uses_note": "Freehand launched December 1, 2026 - 10 days old. All performance claims come from Microsoft's own paper. No independent replications or named production users have been reported yet.",
+  "uses": [],
+  "pulse": {
+    "gain": "+10.2K stars in 10 days",
+    "history": [
+      ["2026-12-11", 10216]
+    ]
+  },
+  "coverage": [
+    {
+      "plat": "Hacker News",
+      "title": "FreeHand",
+      "url": "https://news.ycombinator.com/item?id=50770612",
+      "meta": "444 points, 203 comments"
+    },
+    {
+      "plat": "Emergent.sh",
+      "title": "Microsoft Freehand Agent Harness Cuts Cost 49%",
+      "url": "https://emergent.sh/news/microsoft-freehand-agent-harness-cuts-cost-49",
+      "meta": "Dec 2, 2026"
+    },
+    {
+      "plat": "AI Weekly",
+      "title": "Microsoft Open-Sources Freehand Harness, Beats Rivals 11 of 11",
+      "url": "https://aiweekly.co/alerts/microsoft-open-sources-freehand-harness-beats-rivals-11-of-11",
+      "meta": "Dec 2, 2026"
+    },
+    {
+      "plat": "arXiv",
+      "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+      "url": "https://arxiv.org/abs/2612.02442",
+      "meta": "Dec 1, 2026 - the research paper behind the project"
+    },
+    {
+      "plat": "Towards AI",
+      "title": "Microsoft's Freehand Beat Claude Code - My Local 7B Never Got Started",
+      "url": "https://pub.towardsai.net/microsofts-freehand-beat-claude-code-my-local-7b-never-got-started-90da812d1b72",
+      "meta": "Dec 2026",
+      "tone": "critical"
+    }
+  ],
+  "trending": [
+    "Trendshift: trending this week",
+    "findarepo: star growth looks organic"
+  ],
+  "star_check": "findarepo: looks organic",
+  "try": {
+    "effort": "minutes",
+    "steps": [
+      "On Mac or Linux, run the [one-line installer](https://github.com/microsoft/FreeHand#install): `curl -LsSf https://raw.githubusercontent.com/microsoft/FreeHand/main/install.sh | sh` (or `pip install freehand-ai` if you prefer)",
+      "Run `freehand login` to connect your AI provider (OpenAI by default, or Anthropic, Google, and others)",
+      "Type `freehand` to start an interactive session, or try `freehand -p \"explain what this project does\"` in any folder"
+    ],
+    "paste": "/skillspector https://github.com/microsoft/FreeHand\npip install freehand-ai\nfreehand login\nfreehand -p \"explain what this project does and suggest one improvement\""
+  },
+  "footprint": {
+    "disk": "About 2 MB installed (878 KB wheel plus dependencies). The desktop app is a separate download from the [Releases page](https://github.com/microsoft/FreeHand/releases) - file sizes not listed.",
+    "memory": "no data found",
+    "runs_on": "Mac (Apple Silicon and Intel) and Linux. The command-line tool and browser interface also run under WSL2 on Windows. Native Windows is not yet supported. Requires Python 3.10 or newer.",
+    "source": {
+      "title": "FreeHand README and PyPI page",
+      "url": "https://github.com/microsoft/FreeHand"
+    }
+  },
+  "verdict": {
+    "best_for": [
+      "Anyone already using an AI coding assistant who wants to try a leaner approach - same tasks, potentially lower cost",
+      "People who want a live cost meter so they can see what each AI task actually costs"
+    ],
+    "skip_if": [
+      "You want guardrails - Freehand has no sandbox (a secure boundary that blocks risky commands) and no approval prompts, so commands run with your full permissions",
+      "You use a mid-tier AI model - Microsoft's own tests show traditional tools win with less powerful models",
+      "You need Windows support today - it's Mac and Linux only for now"
+    ],
+    "alternatives": [
+      {
+        "name": "Claude Code",
+        "url": "https://claude.ai/code",
+        "line": "Anthropic's own coding assistant - more guardrails, built-in tools, and a sandbox"
+      },
+      {
+        "name": "OpenCode",
+        "repo": "anomalyco/opencode",
+        "line": "Another open-source coding assistant - more tools, more structure"
+      },
+      {
+        "name": "Codex",
+        "url": "https://openai.com/index/codex/",
+        "line": "OpenAI's first-party coding tool - sandboxed, preset tools, cloud-based"
+      }
+    ]
+  },
+  "watch": [
+    "**No sandbox, no safety net.** Freehand runs every command with your own permissions and never asks for approval. The README recommends running it inside a container (an isolated environment) or a virtual machine for untrusted code.",
+    "**All benchmarks are from the maker.** Every performance number comes from Microsoft's own paper. No independent lab or reviewer has replicated the tests yet. The 49% cost savings and 5-point score advantage are claims, not confirmed facts.",
+    "**Alpha software, 10 days old.** Five pre-release versions in 10 days. Settings, commands, and behavior may change. The desktop app is unsigned, so Mac will block it until you manually clear the security flag.",
+    "**Weaker models do worse.** Microsoft's own paper shows that with mid-tier AI models, traditional tools with more rules and tools actually score higher. Freehand is built for frontier models only."
+  ],
+  "sources": [
+    {"title": "GitHub: microsoft/FreeHand", "url": "https://github.com/microsoft/FreeHand", "date": "2026-12-11"},
+    {"title": "FreeHand project page", "url": "https://microsoft.github.io/FreeHand/", "date": "2026-12-11"},
+    {"title": "PyPI: freehand-ai", "url": "https://pypi.org/project/freehand-ai/", "date": "2026-12-11"},
+    {"title": "arXiv paper", "url": "https://arxiv.org/abs/2612.02442", "date": "2026-12-01"},
+    {"title": "Emergent.sh coverage", "url": "https://emergent.sh/news/microsoft-freehand-agent-harness-cuts-cost-49", "date": "2026-12-02"},
+    {"title": "AI Weekly coverage", "url": "https://aiweekly.co/alerts/microsoft-open-sources-freehand-harness-beats-rivals-11-of-11", "date": "2026-12-02"},
+    {"title": "Hacker News discussion", "url": "https://news.ycombinator.com/item?id=50770612", "date": "2026-12-11"},
+    {"title": "GitHub Releases", "url": "https://github.com/microsoft/FreeHand/releases", "date": "2026-12-11"}
+  ]
+}

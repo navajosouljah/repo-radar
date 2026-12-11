@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Orca: A free desktop app that runs your AI coding assistants side by side, each working on its own task. | Repo Radar</title>
+<meta name="description" content="Open Orca, connect your Claude Code or Codex subscription, and run five agents at once - each in its own workspace, with a phone app that pings you when one needs a decision.">
+<meta property="og:title" content="Orca: A free desktop app that runs your AI coding assistants side by side, each working on its own task. | Repo Radar">
+<meta property="og:description" content="Open Orca, connect your Claude Code or Codex subscription, and run five agents at once - each in its own workspace, with a phone app that pings you when one needs a decision.">
+<meta property="og:image" content="https://opengraph.githubassets.com/1/stablyai/orca">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='6' y='10' width='40' height='40' rx='3' fill='%23f7e38a' transform='rotate(-6 26 30)'/%3E%3Crect x='20' y='16' width='38' height='38' rx='3' fill='%23bfe8c9' transform='rotate(5 39 35)'/%3E%3Cpath d='M18 36c8-2 16-2 26 0' stroke='%232f3350' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;1,400&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Shantell+Sans:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="../../assets/radar.css">
+<script src="../../assets/radar.js" defer></script>
+</head>
+<body>
+<div class="wrap"><header class="topbar">
+  <a class="brand" href="../../index.html">Repo <span>Radar</span></a>
+  <nav aria-label="Site"><a href="../../index.html">This week's 10</a><a href="../../index.html#categories">Categories</a><a href="../../archive.html">Archive</a><a href="../../lookup.html">Look up a repo</a></nav>
+</header><p class="crumb">Edition 018 &middot; Week of December 11, 2026</p></div>
+<main class="wrap">
+<section class="answer" aria-labelledby="name">
+  <div>
+    <div class="kicker"><span class="rank-tag">#6 this week</span><span class="repo-id">stablyai/orca</span></div>
+    <h1 id="name">Orca</h1>
+    <p class="tagline">A free desktop app that runs your AI coding assistants side by side, each working on its own task.</p>
+    <p class="sentence">Open Orca, connect your Claude Code or Codex subscription, and run five agents at once - each in its own workspace, with a phone app that pings you when one needs a decision.</p>
+    <div class="chips">
+      <span class="chip fit-you"><span class="dot" aria-hidden="true"></span>Use it yourself</span>
+      
+      
+    </div>
+    <div class="actions"><a class="btn primary" href="https://orca.dev" rel="noopener">Visit the website <span class="arrow" aria-hidden="true">&#8599;</span></a><a class="btn" href="https://orca.dev/bots" rel="noopener">See it work <span class="arrow" aria-hidden="true">&#8599;</span></a><a class="btn quiet" href="https://github.com/stablyai/orca" rel="noopener">GitHub</a></div>
+  </div>
+  <figure class="pinned">
+    <img src="https://opengraph.githubassets.com/1/stablyai/orca" alt="Orca on GitHub" width="1200" height="600" loading="eager">
+    <figcaption>No demo published yet: this is its GitHub card.</figcaption>
+  </figure>
+</section>
+<div class="vitals" aria-label="At a glance">
+  <div class="vital"><span class="v-label">Popularity</span><span class="v-big">175K</span><span class="v-note">GitHub stars, <b>+51.8K stars this month, 175K total. Still climbing after 9 months.</b></span></div>
+  <div class="vital"><span class="v-label">Buzz</span><span class="v-big">4</span><span class="v-note">independent write-ups and threads we found. <a href="#who">See them</a></span></div>
+  <div class="vital"><span class="v-label">Effort to try</span><span class="v-big" style="font-size:1.25rem">5 minutes</span><div class="meter" aria-hidden="true"><i class="on"></i><i class=""></i><i class=""></i></div></div>
+  <div class="vital safe"><span class="v-label">Safety check</span><span class="v-big">Passed</span><span class="v-note">Checked Dec 11: no open security issues</span></div>
+</div>
+<section class="q" id="how" aria-labelledby="how-h"><header><span class="q-num">1</span><h2 id="how-h">How does it work?</h2></header><div class="board"><div class="headline"><div class="note problem"><span class="role">Your problem</span><p class="say">You can only run one AI coding assistant at a time, so bigger projects crawl - each task waits in line.</p></div></div>
+<div class="flow"><div class="note trigger"><span class="role">When it kicks in</span><p class="say">You type a task in Orca, or a bot picks up a Slack message, a GitHub issue, or a scheduled job.</p><p class="eg">Tell a bot in Slack: 'Fix the checkout bug in issue #412'</p></div><div class="note input"><span class="role">You give it</span><p class="say">A task description, a GitHub issue, a Slack message, or a schedule (like 'every night at 2 AM, update packages').</p><p class="eg">'Fix the checkout bug in issue #412' or a nightly dependency-bump schedule</p></div><div class="note does"><span class="role">It does</span><p class="say">Orca gives each agent its own copy of the code and lets them all work at the same time.</p><ol class="steps-in"><li>Creates a separate workspace (called a worktree - a private copy of your code) for each agent so their changes don't collide</li><li>Each agent runs your chosen tool (Claude Code, Codex, or others) against its own workspace</li><li>You review the changes each agent made, leave line-by-line notes, and send feedback back to the agent</li><li>When you approve, Orca drafts a commit message and a pull request from the changes</li></ol></div><div class="note result"><span class="role">You get</span><p class="say">Multiple tasks done in parallel, each with a reviewed pull request.</p><ul class="outputs"><li><b>Tested pull requests from each agent</b><span>Five agents working on five bugs produce five separate pull requests, each in its own workspace</span></li><li><b>Phone notifications when an agent needs you</b><span>The mobile app pings: 'Bot finished issue #412 - review the diff?' You reply from your phone.</span></li><li><b>Scheduled automation results</b><span>A nightly bot bumps dependencies, runs tests, and opens a PR if everything passes</span></li></ul></div></div>
+</div>
+<p class="legend" aria-hidden="true"><span class="l-problem">the problem</span><span class="l-how">how it works</span><span class="l-result">what you get</span><span class="l-watch">watch out</span></p></section>
+<section class="q" id="changes" aria-labelledby="changes-h"><header><span class="q-num">2</span><h2 id="changes-h">What changes for me?</h2></header><div class="ba">
+  <div class="before"><h3>Without it</h3><ul><li>Running one coding assistant at a time means a 10-task backlog takes all day</li><li>Switching between terminal windows to check on different agents is easy to lose track of</li><li>You can't step away from your desk - if the agent needs a decision, it just waits</li></ul></div>
+  <div class="after"><h3>With it</h3><ul><li>Five agents run at once, each in its own workspace, so the 10-task backlog finishes in parallel</li><li>One screen shows all your agents, their diffs, and their status - you review line by line and send notes back</li><li>The phone app pings you when an agent needs a decision, so you can keep work moving between meetings</li></ul></div>
+</div></section>
+<section class="q" id="try" aria-labelledby="try-h"><header><span class="q-num">3</span><h2 id="try-h">How hard is it to try?</h2></header><div class="try">
+  <div class="effort">
+    <h3 style="font-size:1.125rem">Effort</h3>
+    <div class="levels" role="img" aria-label="Effort: 5 minutes"><span class="on">5 minutes</span><span class="">About an hour</span><span class="">Needs a developer</span></div>
+    <ol class="steps"><li><a href="https://orca.dev/download" rel="noopener">Download Orca</a> for Mac, Windows, or Linux (or install with <code>brew install --cask stablyai/orca/orca</code> on Mac)</li><li>Launch Orca, connect your Claude Code or Codex subscription, and start a workspace on any project</li><li>Try running two agents on separate tasks - each gets its own worktree, and you review both diffs in one screen</li></ol>
+  </div>
+  <div class="try-side">
+    <div class="footprint"><h3>What it takes on your computer</h3><dl>
+    <div><dt>Space on disk</dt><dd>About 258 MB download (Mac ARM). Each agent workspace duplicates your project's dependencies, so a large project can add several GB per agent.</dd></div>
+    <div><dt>Memory while it runs</dt><dd>400 to 800 MB idle with a few agents running (from a third-party review). Each additional agent adds its own process.</dd></div>
+    <div><dt>Runs on</dt><dd>Mac (Apple Silicon and Intel), Windows, Linux. Mobile app on iOS (App Store) and Android (Google Play). Agents need their own subscriptions (Claude Code, Codex, etc.).</dd></div>
+  </dl><a class="src" href="https://github.com/stablyai/orca/releases" rel="noopener">Source: stablyai/orca README and Releases</a></div>
+    <div class="paste">
+      <p>Paste this into Claude Code. It runs your safety scan first, then a 10-minute test.</p>
+      <pre id="paste-orca">/skillspector https://github.com/stablyai/orca
+brew install --cask stablyai/orca/orca
+orca</pre>
+      <button class="copy" type="button" data-copy="paste-orca">Copy the prompt</button>
+    </div>
+  </div>
+</div></section>
+<section class="q" id="should" aria-labelledby="should-h"><header><span class="q-num">4</span><h2 id="should-h">Should I?</h2></header><div class="should">
+  <div class="yes"><h3>Great if you...</h3><ul><li>Anyone already juggling multiple AI coding sessions who wants one app to manage them all</li><li>Teams that want agents to pick up tasks from Slack, GitHub, or a schedule and deliver pull requests</li><li>People who step away from their desk but want agents to keep working - the phone app keeps you in the loop</li></ul></div>
+  <div class="no"><h3>Skip it if...</h3><ul><li>You only use one AI assistant at a time - Orca adds value when you run several in parallel</li><li>You're on a metered AI plan - running 5 agents means 5 times the token cost</li></ul></div>
+</div>
+<div class="alts"><h3>Instead, you could look at</h3><ul><li><a href="https://github.com/smtg-ai/claude-squad" rel="noopener"><b>Claude Squad</b></a><span>A lighter terminal tool for running multiple Claude Code sessions - no GUI, no mobile app, but simpler</span></li><li><a href="https://cursor.sh" rel="noopener"><b>Cursor</b></a><span>An AI code editor with its own agent - runs one at a time, but tightly integrated with the editor</span></li></ul></div></section>
+<section class="q" id="safe" aria-labelledby="safe-h"><header><span class="q-num">5</span><h2 id="safe-h">Is it safe?</h2></header><div class="safety">
+  <div>
+    <span class="stamp pass">PASSED</span>
+    <ul class="checks">
+      <li><div><b>Security advisories: 0</b><span><a href="https://github.com/stablyai/orca/security/advisories" rel="noopener">GitHub's advisory list</a>, checked Dec 11</span></div></li>
+      <li><div><b>Searches for CVEs, vulnerabilities, malware and scams</b><span>13 results read, including the national CVE database: nothing found</span></div></li>
+      <li class=""><div><b>Are the stars earned?</b><span>175K stars, 1.3K contributors, 30.8K commits</span></div></li>
+    </ul>
+    
+  </div>
+  <div><h3 style="font-size:1.125rem;margin-bottom:var(--s-3)">Watch out for</h3><ul class="watch"><li><b>Token costs multiply.</b> Running 5 agents in parallel means 5 times the API usage on your subscription. Metered plans can get expensive fast.</li><li><b>Disk use adds up.</b> Each agent workspace duplicates your project's files and dependencies. Five workspaces on a large JavaScript project can mean several GB before the first prompt.</li><li><b>Most parallel diffs get discarded.</b> Botmonster Tech notes that running the same task on 5 agents typically produces 1 keeper and 4 discards - that's the design, not a bug, but it means you're paying for the extras.</li><li><b>Ships daily.</b> Orca pushes updates almost every day (v1.4.305 as of Dec 11). That means fast fixes but occasional rough edges.</li></ul></div>
+</div></section>
+<section class="q" id="who" aria-labelledby="who-h"><header><span class="q-num">6</span><h2 id="who-h">Who's using it, and for what?</h2></header><p class="lede">Orca is 9 months old. Reviews exist but hands-on case studies from named teams are still thin.</p><ol class="uses">
+  <li class="use"><span class="who-mark long" aria-hidden="true">86/100</span><div><h3>aicoolies (AI tool review site)</h3><p>Reviewed Orca for parallel agent coordination</p><p class="result">Rated it 86 out of 100 and called it suited for teams running parallel agents. Warned about disk use from duplicated workspaces.</p><a class="src" href="https://aicoolies.com/reviews/orca-review" rel="noopener">Orca Review</a></div></li>
+  <li class="use"><span class="who-mark long" aria-hidden="true">4 of 5 discarded</span><div><h3>Botmonster Tech</h3><p>Analyzed Orca's parallel-agent model and compared it to plain git worktrees with tmux</p><p class="result">Called it 'the best-assembled ADE available today' but noted it 'speeds up a workflow you should already have, and it won't hand you that workflow.' Said four of five parallel diffs are typically discarded by design.</p><a class="src" href="https://botmonster.com/coding/orca-runs-five-ai-coders-at-once-four-lose/" rel="noopener">Orca runs five AI coders at once and four of them lose, Aug 4</a></div></li></ol>
+<div class="talk"><h3>Who's talking about it</h3>
+  <ul class="wall"><li class=""><span class="plat">Botmonster Tech</span><a href="https://botmonster.com/coding/orca-runs-five-ai-coders-at-once-four-lose/" rel="noopener">Orca runs five AI coders at once and four of them lose</a><span class="meta">Aug 4, 2026 - critical take on the parallel-agent model</span></li><li class=""><span class="plat">andrew.ooo</span><a href="https://andrew.ooo/posts/orca-stablyai-parallel-coding-agents-ide-review/" rel="noopener">Orca: Parallel Coding Agents IDE Review</a><span class="meta">Jun 26, 2026 - positive, recommends trying for a week if you coordinate multiple agents</span></li><li class=""><span class="plat">aicoolies</span><a href="https://aicoolies.com/reviews/orca-review" rel="noopener">Orca Review</a><span class="meta">2026 - rated 86/100</span></li><li class=""><span class="plat">Y Combinator</span><a href="https://www.ycombinator.com/companies/stably-ai-orca" rel="noopener">Stably AI (Orca)</a><span class="meta">YC-backed company</span></li></ul>
+  <div class="trending"><span class="chip">GitHub Trending: weekly and monthly</span><span class="chip">Trendshift: monthly</span><span class="chip">findarepo: organic star growth</span></div>
+</div></section>
+<section class="sources" aria-labelledby="src-h"><h2 id="src-h">Sources</h2><ol><li><a href="https://github.com/stablyai/orca" rel="noopener">GitHub: stablyai/orca</a>, Dec 11</li><li><a href="https://orca.dev" rel="noopener">orca.dev</a>, Dec 11</li><li><a href="https://github.com/stablyai/orca/releases" rel="noopener">GitHub Releases: v1.4.305</a>, Dec 11</li><li><a href="https://botmonster.com/coding/orca-runs-five-ai-coders-at-once-four-lose/" rel="noopener">Botmonster Tech review</a>, Aug 4</li><li><a href="https://andrew.ooo/posts/orca-stablyai-parallel-coding-agents-ide-review/" rel="noopener">andrew.ooo review</a>, Jun 26</li><li><a href="https://www.ycombinator.com/companies/stably-ai-orca" rel="noopener">Y Combinator: Stably AI</a></li></ol></section>
+<footer class="site-foot"><span>Repo Radar &middot; Edition 018 &middot; December 11, 2026</span><a href="./">&larr; Back to this week's 10</a></footer>
+</main>
+</body>
+</html>
