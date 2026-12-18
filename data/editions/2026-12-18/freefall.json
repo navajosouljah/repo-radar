@@ -1,0 +1,167 @@
+{
+  "repo": "walidboulanouar/freefall",
+  "name": "Freefall",
+  "tagline": "A voice assistant that watches your screen and clicks for you - hold a key, say what you want, let go.",
+  "sentence": "Hold Ctrl+Space, tell Freefall to book a flight or fill out a form, and it reads your screen, moves the mouse and types the answers itself.",
+  "fit": "you",
+  "links": {
+    "website": "https://freefall.run",
+    "docs": "https://github.com/walidboulanouar/freefall#readme"
+  },
+  "visual": {
+    "src": "assets/shots/freefall-how-it-works.png",
+    "width": 1600,
+    "height": 900,
+    "alt": "How Freefall works: screen stream and voice feed into a planner model that writes click and type commands, a safety gate asks before anything irreversible, and an executor runs the mouse and keyboard on your Mac.",
+    "caption": "The full loop: you speak, the planner writes commands, the safety gate asks before anything destructive, and the executor clicks."
+  },
+  "board": [
+    {
+      "role": "problem",
+      "say": "Doing things on your computer still means pointing, clicking and typing yourself - even when you could just say what you want."
+    },
+    {
+      "role": "trigger",
+      "say": "You hold Ctrl+Space (or your chosen hotkey) and start talking.",
+      "eg": "'Book the cheapest nonstop to Denver on Friday'"
+    },
+    {
+      "role": "input",
+      "say": "Your voice and your live screen - Freefall watches what's on the display and listens to what you say.",
+      "eg": "You're on a travel site and say 'Sort by price and pick the first nonstop'"
+    },
+    {
+      "role": "does",
+      "say": "A planner turns your words into mouse and keyboard commands, then an executor runs them on your Mac.",
+      "steps": [
+        "Records changed screen frames and partial voice transcripts while you speak",
+        "A planner model writes one command per line (click coordinates, type text, press keys)",
+        "A safety gate pauses before anything irreversible - you see a 3-second countdown and can cancel",
+        "The executor moves the mouse and types the keys exactly as written"
+      ]
+    },
+    {
+      "role": "result",
+      "say": "The task gets done on screen while you watch - you stay in control the whole time.",
+      "outputs": [
+        {
+          "what": "Completed on-screen actions",
+          "eg": "A flight booked, a form filled, a file renamed - whatever you asked for"
+        },
+        {
+          "what": "Safety-gated destructive actions",
+          "eg": "Before clicking 'Purchase' or 'Delete', a countdown gives you 3 seconds to cancel"
+        }
+      ]
+    }
+  ],
+  "before": [
+    "Repetitive screen tasks (filling forms, booking travel, renaming files) eat up time even when the steps are obvious",
+    "Existing voice assistants can search the web but can't actually click buttons or fill fields in your apps"
+  ],
+  "after": [
+    "Say what you want done and Freefall handles the clicking and typing - you watch and cancel if anything looks wrong",
+    "Works across any app on your screen, not just a browser - if you can see it, Freefall can interact with it"
+  ],
+  "uses_note": "Freefall is 3 days old. No independent case studies yet - real-world use is just starting.",
+  "uses": [
+    {
+      "who": "Samin Yasar (YouTube)",
+      "what": "Demonstrated Freefall booking flights and filling web forms by voice",
+      "result": "Called it 'the open-source alternative to OpenAI Skydive' and showed it completing multi-step browser tasks hands-free",
+      "stat": "221K views",
+      "source": {
+        "title": "Freefall demo video",
+        "url": "https://www.youtube.com/watch?v=NjYIQEp_hS8",
+        "date": "2026-12-16"
+      }
+    }
+  ],
+  "pulse": {
+    "gain": "28.6K stars in 3 days since launch.",
+    "history": [
+      ["2026-12-18", 28606]
+    ]
+  },
+  "coverage": [
+    {
+      "plat": "YouTube",
+      "title": "Freefall demo - Samin Yasar",
+      "url": "https://www.youtube.com/watch?v=NjYIQEp_hS8",
+      "meta": "Dec 16, 2026 - 221K views"
+    },
+    {
+      "plat": "Trendshift",
+      "title": "walidboulanouar/freefall",
+      "url": "https://trendshift.io/repositories/walidboulanouar/freefall",
+      "meta": "Daily #1, monthly #5"
+    },
+    {
+      "plat": "findarepo",
+      "title": "freefall",
+      "url": "https://findarepo.com/repo/walidboulanouar/freefall",
+      "meta": "Trending Dec 16-18, 2026"
+    }
+  ],
+  "trending": [
+    "Trendshift: daily #1, monthly #5",
+    "findarepo: trending 3 consecutive days",
+    "findarepo: star growth looks organic"
+  ],
+  "star_check": "findarepo: looks organic",
+  "try": {
+    "effort": "minutes",
+    "steps": [
+      "[Download the latest release](https://github.com/walidboulanouar/freefall/releases) from GitHub (macOS Apple Silicon .dmg)",
+      "Open Freefall, grant screen recording and accessibility permissions, and [add your API key](https://github.com/walidboulanouar/freefall#setup) (OpenAI, Anthropic, Gemini, or Ollama)",
+      "Hold Ctrl+Space, say something like 'Open Safari and search for flights to Denver', and [watch it work](https://www.youtube.com/watch?v=NjYIQEp_hS8)"
+    ],
+    "paste": "/skillspector https://github.com/walidboulanouar/freefall"
+  },
+  "footprint": {
+    "disk": "About 15 MB download (macOS .dmg from Releases page)",
+    "memory": "No data found for runtime memory usage",
+    "runs_on": "macOS 14+ on Apple Silicon. Needs screen recording and accessibility permissions. Bring your own API key (OpenAI, Anthropic, Google Gemini, or a local Ollama model).",
+    "source": {
+      "title": "GitHub: walidboulanouar/freefall README",
+      "url": "https://github.com/walidboulanouar/freefall"
+    }
+  },
+  "verdict": {
+    "best_for": [
+      "Anyone who does repetitive screen tasks (booking, form-filling, file management) and wants to do them by voice",
+      "Mac users who want a local, open-source alternative to OpenAI's Skydive agent"
+    ],
+    "skip_if": [
+      "You're on Windows or Linux - macOS only for now",
+      "You need production-grade reliability - this is 3 days old and moving fast",
+      "You don't want to grant screen recording and accessibility access to a new app"
+    ],
+    "alternatives": [
+      {
+        "name": "OpenAI Skydive",
+        "url": "https://openai.com",
+        "line": "OpenAI's proprietary voice agent - more polished but closed-source and subscription-only"
+      },
+      {
+        "name": "OpenSky",
+        "repo": "saadkamal/opensky",
+        "url": "https://github.com/saadkamal/opensky",
+        "line": "Another open-source desktop AI agent - cross-platform but focused on text commands, not screen control"
+      }
+    ]
+  },
+  "watch": [
+    "**3 days old.** This launched December 15, 2026. Expect rough edges, missing features, and fast-moving changes.",
+    "**Needs screen recording and accessibility access.** Freefall controls your mouse and keyboard - make sure you trust it before granting those permissions.",
+    "**Bring your own API key.** You pay for the AI model usage (OpenAI, Anthropic, Gemini) on top of Freefall itself. Local Ollama models are free but slower.",
+    "**Mac only.** No Windows or Linux support yet."
+  ],
+  "sources": [
+    {"title": "GitHub: walidboulanouar/freefall", "url": "https://github.com/walidboulanouar/freefall", "date": "2026-12-18"},
+    {"title": "freefall.run", "url": "https://freefall.run", "date": "2026-12-18"},
+    {"title": "Samin Yasar YouTube demo", "url": "https://www.youtube.com/watch?v=NjYIQEp_hS8", "date": "2026-12-16"},
+    {"title": "Trendshift", "url": "https://trendshift.io/repositories/walidboulanouar/freefall", "date": "2026-12-18"},
+    {"title": "findarepo", "url": "https://findarepo.com/repo/walidboulanouar/freefall", "date": "2026-12-18"}
+  ]
+}

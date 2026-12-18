@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TailRemote: A 0.5 MB remote desktop that runs in your browser - no app to install on the viewing side. | Repo Radar</title>
+<meta name="description" content="Install TailRemote on the computer you want to reach, then open a browser on any other device and control it over your Tailscale or local network at 120 frames per second.">
+<meta property="og:title" content="TailRemote: A 0.5 MB remote desktop that runs in your browser - no app to install on the viewing side. | Repo Radar">
+<meta property="og:description" content="Install TailRemote on the computer you want to reach, then open a browser on any other device and control it over your Tailscale or local network at 120 frames per second.">
+<meta property="og:image" content="https://repo-radar-weekly.vercel.app/assets/shots/tailremote-og.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='6' y='10' width='40' height='40' rx='3' fill='%23f7e38a' transform='rotate(-6 26 30)'/%3E%3Crect x='20' y='16' width='38' height='38' rx='3' fill='%23bfe8c9' transform='rotate(5 39 35)'/%3E%3Cpath d='M18 36c8-2 16-2 26 0' stroke='%232f3350' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;1,400&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Shantell+Sans:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="../../assets/radar.css">
+<script src="../../assets/radar.js" defer></script>
+</head>
+<body>
+<div class="wrap"><header class="topbar">
+  <a class="brand" href="../../index.html">Repo <span>Radar</span></a>
+  <nav aria-label="Site"><a href="../../index.html">This week's 10</a><a href="../../index.html#categories">Categories</a><a href="../../archive.html">Archive</a><a href="../../lookup.html">Look up a repo</a></nav>
+</header><p class="crumb">Edition 019 &middot; Week of December 18, 2026</p></div>
+<main class="wrap">
+<section class="answer" aria-labelledby="name">
+  <div>
+    <div class="kicker"><span class="rank-tag">#3 this week</span><span class="repo-id">LewisOrton/tailremote</span></div>
+    <h1 id="name">TailRemote</h1>
+    <p class="tagline">A 0.5 MB remote desktop that runs in your browser - no app to install on the viewing side.</p>
+    <p class="sentence">Install TailRemote on the computer you want to reach, then open a browser on any other device and control it over your Tailscale or local network at 120 frames per second.</p>
+    <div class="chips">
+      <span class="chip fit-you"><span class="dot" aria-hidden="true"></span>Use it yourself</span>
+      
+      
+    </div>
+    <div class="actions"><a class="btn primary" href="https://tailremote.com" rel="noopener">Visit the website <span class="arrow" aria-hidden="true">&#8599;</span></a><a class="btn quiet" href="https://github.com/LewisOrton/tailremote" rel="noopener">GitHub</a></div>
+  </div>
+  <figure class="pinned">
+    <img src="../../assets/shots/tailremote-og.jpg" alt="TailRemote logo with tagline: 0.5 MB remote desktop, in your browser. 100% Free and Open Source, No Account, Tailscale and LAN, 120fps." width="1200" height="630" loading="eager">
+    <figcaption>The pitch: a half-megabyte download, no account, no cloud, 120fps over your own network.</figcaption>
+  </figure>
+</section>
+<div class="vitals" aria-label="At a glance">
+  <div class="vital"><span class="v-label">Popularity</span><span class="v-big">10.8K</span><span class="v-note">GitHub stars, <b>10.8K stars in 16 days. 10K gained in the last 7 days alone.</b></span></div>
+  <div class="vital"><span class="v-label">Buzz</span><span class="v-big">2</span><span class="v-note">independent write-ups and threads we found. <a href="#who">See them</a></span></div>
+  <div class="vital"><span class="v-label">Effort to try</span><span class="v-big" style="font-size:1.25rem">5 minutes</span><div class="meter" aria-hidden="true"><i class="on"></i><i class=""></i><i class=""></i></div></div>
+  <div class="vital safe"><span class="v-label">Safety check</span><span class="v-big">Passed</span><span class="v-note">Checked Dec 18: no open security issues</span></div>
+</div>
+<section class="q" id="how" aria-labelledby="how-h"><header><span class="q-num">1</span><h2 id="how-h">How does it work?</h2></header><div class="board"><div class="headline"><div class="note problem"><span class="role">Your problem</span><p class="say">Remote desktop tools are either heavy (TeamViewer, AnyDesk) or need accounts and cloud servers you don't control.</p></div></div>
+<div class="flow"><div class="note trigger"><span class="role">When it kicks in</span><p class="say">You open a browser and type the host machine's Tailscale or LAN address.</p><p class="eg">Navigate to https://studio-mac.ts.net:7443 from your laptop</p></div><div class="note input"><span class="role">You give it</span><p class="say">The URL of the host machine on your network - nothing else needed on the viewing side.</p><p class="eg">Any device with a modern browser: phone, tablet, laptop, another desktop</p></div><div class="note does"><span class="role">It does</span><p class="say">TailRemote streams the host screen to your browser over a direct peer-to-peer connection.</p><ol class="steps-in"><li>The host encodes its screen at up to 120fps using hardware acceleration</li><li>Your browser connects directly to the host (no cloud relay) over Tailscale or your local network</li><li>Mouse clicks, keyboard input, and clipboard sync flow back to the host in real time</li></ol></div><div class="note result"><span class="role">You get</span><p class="say">Full remote control of your computer from any browser, with nothing to install on the client.</p><ul class="outputs"><li><b>120fps screen stream in your browser</b><span>Smooth enough for video editing or design work on the remote machine</span></li><li><b>Peer-to-peer encrypted connection</b><span>Traffic stays on your Tailscale network or LAN - never touches a cloud server</span></li></ul></div></div>
+</div>
+<p class="legend" aria-hidden="true"><span class="l-problem">the problem</span><span class="l-how">how it works</span><span class="l-result">what you get</span><span class="l-watch">watch out</span></p></section>
+<section class="q" id="changes" aria-labelledby="changes-h"><header><span class="q-num">2</span><h2 id="changes-h">What changes for me?</h2></header><div class="ba">
+  <div class="before"><h3>Without it</h3><ul><li>Remote desktop means installing a bulky client app on every device, creating accounts, and routing through third-party servers</li><li>Free tools are often slow (10-15fps), and fast ones charge monthly subscriptions</li></ul></div>
+  <div class="after"><h3>With it</h3><ul><li>Install 0.5 MB on the host, open a browser anywhere else - no viewer app, no account, no cloud relay</li><li>120fps hardware-encoded stream over your own network, encrypted peer-to-peer through Tailscale</li></ul></div>
+</div></section>
+<section class="q" id="try" aria-labelledby="try-h"><header><span class="q-num">3</span><h2 id="try-h">How hard is it to try?</h2></header><div class="try">
+  <div class="effort">
+    <h3 style="font-size:1.125rem">Effort</h3>
+    <div class="levels" role="img" aria-label="Effort: 5 minutes"><span class="on">5 minutes</span><span class="">About an hour</span><span class="">Needs a developer</span></div>
+    <ol class="steps"><li><a href="https://github.com/LewisOrton/tailremote/releases" rel="noopener">Download TailRemote</a> for the computer you want to control (0.49 MB Mac, 0.48 MB Windows, 0.27 MB Linux)</li><li>Run TailRemote on that computer - it starts a local web server</li><li>On any other device, <a href="https://tailremote.com" rel="noopener">open a browser</a> and go to the host's Tailscale address (or LAN IP) on port 7443</li></ol>
+  </div>
+  <div class="try-side">
+    <div class="footprint"><h3>What it takes on your computer</h3><dl>
+    <div><dt>Space on disk</dt><dd>0.49 MB on macOS, 0.48 MB on Windows, 0.27 MB on Linux (from the Releases page). Nothing to install on the viewing device.</dd></div>
+    <div><dt>Memory while it runs</dt><dd>No data found for runtime memory</dd></div>
+    <div><dt>Runs on</dt><dd>Host: Mac, Windows, Linux. Viewer: any device with a modern browser. Needs Tailscale or a local network connection between host and viewer.</dd></div>
+  </dl><a class="src" href="https://github.com/LewisOrton/tailremote/releases" rel="noopener">Source: GitHub: LewisOrton/tailremote Releases</a></div>
+    <div class="paste">
+      <p>Paste this into Claude Code. It runs your safety scan first, then a 10-minute test.</p>
+      <pre id="paste-tailremote">/skillspector https://github.com/LewisOrton/tailremote</pre>
+      <button class="copy" type="button" data-copy="paste-tailremote">Copy the prompt</button>
+    </div>
+  </div>
+</div></section>
+<section class="q" id="should" aria-labelledby="should-h"><header><span class="q-num">4</span><h2 id="should-h">Should I?</h2></header><div class="should">
+  <div class="yes"><h3>Great if you...</h3><ul><li>Anyone who already uses Tailscale and wants to control a remote machine without installing a client app</li><li>People who want remote desktop without sending traffic through a third party's servers</li></ul></div>
+  <div class="no"><h3>Skip it if...</h3><ul><li>You need to connect to a machine outside your network without Tailscale set up first</li><li>You need multi-monitor support or file transfer (not mentioned in the docs)</li><li>Single-developer projects concern you - there's one contributor so far</li></ul></div>
+</div>
+<div class="alts"><h3>Instead, you could look at</h3><ul><li><a href="https://rustdesk.com" rel="noopener"><b>RustDesk</b></a><span>Open-source remote desktop with its own relay servers - works across the internet without Tailscale</span></li><li><a href="https://parsec.app" rel="noopener"><b>Parsec</b></a><span>Low-latency remote desktop focused on gaming - commercial but free for personal use</span></li></ul></div></section>
+<section class="q" id="safe" aria-labelledby="safe-h"><header><span class="q-num">5</span><h2 id="safe-h">Is it safe?</h2></header><div class="safety">
+  <div>
+    <span class="stamp pass">PASSED</span>
+    <ul class="checks">
+      <li><div><b>Security advisories: 0</b><span><a href="https://github.com/LewisOrton/tailremote/security/advisories" rel="noopener">GitHub's advisory list</a>, checked Dec 18</span></div></li>
+      <li><div><b>Searches for CVEs, vulnerabilities, malware and scams</b><span>0 results read, including the national CVE database: nothing found</span></div></li>
+      <li class="flag"><div><b>Are the stars earned?</b><span>10.8K stars, 1 contributors, 371 commits. Flag: 10842 stars on 1 contributor(s)</span></div></li>
+    </ul>
+    <p class="lede" style="margin:var(--s-4) 0 0">Activity flag only: 10,842 stars on 1 contributor. No advisories, no CVEs, no credible malware or scam reports. The single-contributor flag becomes a mandatory watch-out on the page.</p>
+  </div>
+  <div><h3 style="font-size:1.125rem;margin-bottom:var(--s-3)">Watch out for</h3><ul class="watch"><li><b>Single contributor.</b> All 10.8K stars point to one developer's work. If they step away, the project pauses. Gate passed but watch this.</li><li><b>16 days old.</b> Launched December 2, 2026. Very early - expect missing features and fast-moving changes.</li><li><b>Requires Tailscale or LAN.</b> This is not an internet-wide remote desktop - you need a network path between the two machines.</li><li><b>AGPL-3.0 license.</b> If you modify and serve TailRemote to others, you must share your source code.</li></ul></div>
+</div></section>
+<section class="q" id="who" aria-labelledby="who-h"><header><span class="q-num">6</span><h2 id="who-h">Who's using it, and for what?</h2></header><p class="lede">TailRemote is 16 days old and by a single developer. Independent reviews haven't appeared yet.</p><p class="thin">We couldn't find anyone describing real use of it yet. That's normal for a brand-new repo, and it's worth knowing.</p>
+<div class="talk"><h3>Who's talking about it</h3>
+  <ul class="wall"><li class=""><span class="plat">Trendshift</span><a href="https://trendshift.io/repositories/LewisOrton/tailremote" rel="noopener">LewisOrton/tailremote</a><span class="meta">Monthly #24</span></li><li class=""><span class="plat">findarepo</span><a href="https://findarepo.com/repo/LewisOrton/tailremote" rel="noopener">tailremote</a><span class="meta">#7 on Dec 18, 2026</span></li></ul>
+  
+</div></section>
+<section class="sources" aria-labelledby="src-h"><h2 id="src-h">Sources</h2><ol><li><a href="https://github.com/LewisOrton/tailremote" rel="noopener">GitHub: LewisOrton/tailremote</a>, Dec 18</li><li><a href="https://tailremote.com" rel="noopener">tailremote.com</a>, Dec 18</li><li><a href="https://github.com/LewisOrton/tailremote/releases" rel="noopener">GitHub Releases</a>, Dec 18</li><li><a href="https://trendshift.io/repositories/LewisOrton/tailremote" rel="noopener">Trendshift</a>, Dec 18</li><li><a href="https://findarepo.com/repo/LewisOrton/tailremote" rel="noopener">findarepo</a>, Dec 18</li></ol></section>
+<footer class="site-foot"><span>Repo Radar &middot; Edition 019 &middot; December 18, 2026</span><a href="./">&larr; Back to this week's 10</a></footer>
+</main>
+</body>
+</html>

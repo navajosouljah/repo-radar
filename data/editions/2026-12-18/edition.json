@@ -1,0 +1,112 @@
+{
+  "number": "019",
+  "date": "2026-12-18",
+  "theme_short": "Your computer listens: voice agents, speed, and AI tools",
+  "theme": "**This week's top picks all give you a faster way to get things done on your computer - by talking to it.** The rest bring 3D printing from text, architecture diagrams in chat, and a ruleset that cuts your AI coding bill.",
+  "method": "**How this week was picked:** 6 of 6 discovery sources scanned (GitHub Trending, Trendshift, skills.sh, findarepo, Hacker News, YouTube). 314 candidates scored, 26 cleared all floors. Re-check pulled 1 repo from the site: MemPalace/mempalace (new advisory GHSA-q7rp-3gf7-6524, fix unverified - cannot settle, needs JJ). 3 repos already FAIL got more advisories (DeepSeek-Reasonix, odysseus, OpenShell). anomalyco/opencode got a new advisory but the fix was verified - stays PASS. LewisOrton/tailremote settled PASS by routine (activity flag only: 10.8K stars on 1 contributor, no advisories). No tips to evaluate.",
+  "picks": [
+    {
+      "rank": 1,
+      "slug": "freefall",
+      "repo": "walidboulanouar/freefall",
+      "name": "Freefall",
+      "fit": "you",
+      "slot": "new",
+      "stars": 28606,
+      "thumb": "assets/shots/freefall-how-it-works.png",
+      "oneliner": "A voice agent that watches your Mac screen and clicks for you - hold a key, say what you want, let go."
+    },
+    {
+      "rank": 2,
+      "slug": "opensky",
+      "repo": "saadkamal/opensky",
+      "name": "OpenSky",
+      "fit": "you",
+      "slot": "new",
+      "stars": 5338,
+      "thumb": "assets/shots/opensky-demo.jpg",
+      "oneliner": "A free desktop app that lets you talk to AI and have it do things on your computer - Mac, Windows, and Linux."
+    },
+    {
+      "rank": 3,
+      "slug": "tailremote",
+      "repo": "LewisOrton/tailremote",
+      "name": "TailRemote",
+      "fit": "you",
+      "slot": "new",
+      "stars": 10833,
+      "thumb": "assets/shots/tailremote-og.jpg",
+      "oneliner": "A 0.5 MB remote desktop - install on the host, control from any browser over your Tailscale or local network."
+    },
+    {
+      "rank": 4,
+      "slug": "vodka",
+      "repo": "skuza-oss/vodka",
+      "name": "Vodka",
+      "fit": "you",
+      "slot": "score",
+      "stars": 13695,
+      "oneliner": "Runs Xbox Series games on a Windows PC by translating console calls instead of emulating the hardware."
+    },
+    {
+      "rank": 5,
+      "slug": "rscode",
+      "repo": "rokartur/rscode",
+      "name": "RSCode",
+      "fit": "developers",
+      "slot": "score",
+      "stars": 13171,
+      "oneliner": "VS Code rebuilt in Rust - opens in under 2 seconds, uses a fifth of the memory, runs existing extensions."
+    },
+    {
+      "rank": 6,
+      "slug": "ponytail",
+      "repo": "DietrichGebert/ponytail",
+      "name": "Ponytail",
+      "fit": "you",
+      "slot": "climbing",
+      "stars": 215782,
+      "oneliner": "Teaches your AI coding agent to write less code - check if it exists first, use what the browser already does."
+    },
+    {
+      "rank": 7,
+      "slug": "sculta",
+      "repo": "wrong-nebula/sculta",
+      "name": "Sculta",
+      "fit": "you",
+      "slot": "score",
+      "stars": 31924,
+      "oneliner": "A 1.7 MB 3D modeling engine where AI agents build printable parts from text commands."
+    },
+    {
+      "rank": 8,
+      "slug": "archify",
+      "repo": "tt-a1i/archify",
+      "name": "Archify",
+      "fit": "you",
+      "slot": "score",
+      "stars": 112045,
+      "oneliner": "A skill that turns plain-English descriptions into interactive architecture diagrams inside your chat."
+    },
+    {
+      "rank": 9,
+      "slug": "context-mode",
+      "repo": "mksglu/context-mode",
+      "name": "Context Mode",
+      "fit": "you",
+      "slot": "score",
+      "stars": 42374,
+      "oneliner": "Keeps large tool output out of your coding agent's context window - stores it locally, returns a summary."
+    },
+    {
+      "rank": 10,
+      "slug": "security-audit-skill",
+      "repo": "cloudflare/security-audit-skill",
+      "name": "Security Audit Skill",
+      "fit": "you",
+      "slot": "score",
+      "stars": 88708,
+      "oneliner": "Cloudflare's security scanner for coding agents - finds vulnerabilities, verifies them, and writes the fix."
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RSCode: A code editor rebuilt from scratch in Rust that opens in under 2 seconds and uses a fifth of the memory. | Repo Radar</title>
+<meta name="description" content="Download RSCode, open your project, and it loads in under 2 seconds with your existing VS Code extensions - same workflow, less waiting.">
+<meta property="og:title" content="RSCode: A code editor rebuilt from scratch in Rust that opens in under 2 seconds and uses a fifth of the memory. | Repo Radar">
+<meta property="og:description" content="Download RSCode, open your project, and it loads in under 2 seconds with your existing VS Code extensions - same workflow, less waiting.">
+<meta property="og:image" content="https://repo-radar-weekly.vercel.app/assets/shots/rscode-editor.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='6' y='10' width='40' height='40' rx='3' fill='%23f7e38a' transform='rotate(-6 26 30)'/%3E%3Crect x='20' y='16' width='38' height='38' rx='3' fill='%23bfe8c9' transform='rotate(5 39 35)'/%3E%3Cpath d='M18 36c8-2 16-2 26 0' stroke='%232f3350' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;1,400&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Shantell+Sans:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="../../assets/radar.css">
+<script src="../../assets/radar.js" defer></script>
+</head>
+<body>
+<div class="wrap"><header class="topbar">
+  <a class="brand" href="../../index.html">Repo <span>Radar</span></a>
+  <nav aria-label="Site"><a href="../../index.html">This week's 10</a><a href="../../index.html#categories">Categories</a><a href="../../archive.html">Archive</a><a href="../../lookup.html">Look up a repo</a></nav>
+</header><p class="crumb">Edition 019 &middot; Week of December 18, 2026</p></div>
+<main class="wrap">
+<section class="answer" aria-labelledby="name">
+  <div>
+    <div class="kicker"><span class="rank-tag">#5 this week</span><span class="repo-id">rokartur/rscode</span></div>
+    <h1 id="name">RSCode</h1>
+    <p class="tagline">A code editor rebuilt from scratch in Rust that opens in under 2 seconds and uses a fifth of the memory.</p>
+    <p class="sentence">Download RSCode, open your project, and it loads in under 2 seconds with your existing VS Code extensions - same workflow, less waiting.</p>
+    <div class="chips">
+      <span class="chip fit-dev"><span class="dot" aria-hidden="true"></span>For developers</span>
+      
+      
+    </div>
+    <div class="actions"><a class="btn primary" href="https://rscode.app" rel="noopener">Visit the website <span class="arrow" aria-hidden="true">&#8599;</span></a><a class="btn quiet" href="https://github.com/rokartur/rscode" rel="noopener">GitHub</a></div>
+  </div>
+  <figure class="pinned">
+    <img src="../../assets/shots/rscode-editor.png" alt="RSCode editor showing Rust source code in a dark theme, with a file explorer on the left and syntax highlighting - looks like VS Code but runs natively." width="2368" height="1480" loading="eager">
+    <figcaption>Looks familiar: RSCode matches VS Code's layout and runs existing extensions through Open VSX.</figcaption>
+  </figure>
+</section>
+<div class="vitals" aria-label="At a glance">
+  <div class="vital"><span class="v-label">Popularity</span><span class="v-big">13.2K</span><span class="v-note">GitHub stars, <b>13.2K stars in 23 days. 6K gained in the last 7 days.</b></span></div>
+  <div class="vital"><span class="v-label">Buzz</span><span class="v-big">3</span><span class="v-note">independent write-ups and threads we found. Biggest: <b>187 points on Hacker News</b>. <a href="#who">See them</a></span></div>
+  <div class="vital"><span class="v-label">Effort to try</span><span class="v-big" style="font-size:1.25rem">5 minutes</span><div class="meter" aria-hidden="true"><i class="on"></i><i class=""></i><i class=""></i></div></div>
+  <div class="vital safe"><span class="v-label">Safety check</span><span class="v-big">Passed</span><span class="v-note">Checked Dec 18: no open security issues</span></div>
+</div>
+<section class="q" id="how" aria-labelledby="how-h"><header><span class="q-num">1</span><h2 id="how-h">How does it work?</h2></header><div class="board"><div class="headline"><div class="note problem"><span class="role">Your problem</span><p class="say">VS Code takes a few seconds to open and uses a lot of memory because it runs inside a web browser engine (Electron).</p></div></div>
+<div class="flow"><div class="note trigger"><span class="role">When it kicks in</span><p class="say">You open RSCode from your Applications folder or dock, and point it at a project.</p><p class="eg">Double-click RSCode, then File &gt; Open Folder</p></div><div class="note input"><span class="role">You give it</span><p class="say">Your code project and your existing VS Code extensions (from Open VSX).</p><p class="eg">Any code project - RSCode opens the same folder VS Code would</p></div><div class="note does"><span class="role">It does</span><p class="say">RSCode renders the editor natively in Rust instead of inside a browser engine, so everything is faster.</p><ol class="steps-in"><li>Opens your project folder and indexes files in under 2 seconds</li><li>Renders the editor using native graphics (not a web browser) while keeping VS Code's layout and keybindings</li><li>Runs existing extensions from the Open VSX marketplace - most VS Code extensions work without changes</li></ol></div><div class="note result"><span class="role">You get</span><p class="say">The same editing experience, but faster startup, lower memory, and no Electron overhead.</p><ul class="outputs"><li><b>Sub-2-second startup</b><span>Open RSCode and start typing immediately - no loading spinner</span></li><li><b>One-fifth the memory use</b><span>A project that takes 800 MB in VS Code uses about 160 MB in RSCode</span></li></ul></div></div>
+</div>
+<p class="legend" aria-hidden="true"><span class="l-problem">the problem</span><span class="l-how">how it works</span><span class="l-result">what you get</span><span class="l-watch">watch out</span></p></section>
+<section class="q" id="changes" aria-labelledby="changes-h"><header><span class="q-num">2</span><h2 id="changes-h">What changes for me?</h2></header><div class="ba">
+  <div class="before"><h3>Without it</h3><ul><li>VS Code takes 3 to 8 seconds to open a large project and idles at 500 to 800 MB of memory</li><li>Lightweight alternatives exist but they don't run VS Code extensions, so you rebuild your workflow from scratch</li></ul></div>
+  <div class="after"><h3>With it</h3><ul><li>Opens in under 2 seconds with about a fifth of the memory, so your laptop runs cooler and responds faster</li><li>Runs existing VS Code extensions from Open VSX - no need to find replacements or relearn keybindings</li></ul></div>
+</div></section>
+<section class="q" id="try" aria-labelledby="try-h"><header><span class="q-num">3</span><h2 id="try-h">How hard is it to try?</h2></header><div class="try">
+  <div class="effort">
+    <h3 style="font-size:1.125rem">Effort</h3>
+    <div class="levels" role="img" aria-label="Effort: 5 minutes"><span class="on">5 minutes</span><span class="">About an hour</span><span class="">Needs a developer</span></div>
+    <ol class="steps"><li><a href="https://rscode.app" rel="noopener">Download RSCode</a> for Mac (about 114 MB .dmg), Windows, or Linux</li><li><a href="https://rscode.app" rel="noopener">Open RSCode</a> and point it at any project folder - it uses the same layout as VS Code</li><li>Install your favorite extensions from the <a href="https://open-vsx.org/" rel="noopener">Open VSX</a> tab and check that they work</li></ol>
+  </div>
+  <div class="try-side">
+    <div class="footprint"><h3>What it takes on your computer</h3><dl>
+    <div><dt>Space on disk</dt><dd>About 114 MB download (macOS .dmg from the Releases page)</dd></div>
+    <div><dt>Memory while it runs</dt><dd>About one-fifth of VS Code's usage (from the project's claims). No independent measurements yet.</dd></div>
+    <div><dt>Runs on</dt><dd>Mac, Windows, Linux. No AI features and no telemetry. Extensions from Open VSX (not the official VS Code Marketplace).</dd></div>
+  </dl><a class="src" href="https://github.com/rokartur/rscode/releases" rel="noopener">Source: GitHub: rokartur/rscode Releases</a></div>
+    <div class="paste">
+      <p>Paste this into Claude Code. It runs your safety scan first, then a 10-minute test.</p>
+      <pre id="paste-rscode">/skillspector https://github.com/rokartur/rscode</pre>
+      <button class="copy" type="button" data-copy="paste-rscode">Copy the prompt</button>
+    </div>
+  </div>
+</div></section>
+<section class="q" id="should" aria-labelledby="should-h"><header><span class="q-num">4</span><h2 id="should-h">Should I?</h2></header><div class="should">
+  <div class="yes"><h3>Great if you...</h3><ul><li>Developers who use VS Code but want faster startup and lower memory on their laptop</li><li>Anyone who works in VS Code's extension ecosystem but dislikes the Electron overhead</li></ul></div>
+  <div class="no"><h3>Skip it if...</h3><ul><li>You rely on extensions only in Microsoft's VS Code Marketplace (not in Open VSX)</li><li>You need built-in AI coding features (Copilot, etc.) - RSCode has none</li><li>VS Code's current speed is fine for you - the savings matter most on constrained machines</li></ul></div>
+</div>
+<div class="alts"><h3>Instead, you could look at</h3><ul><li><a href="https://zed.dev" rel="noopener"><b>Zed</b></a><span>Rust-native code editor with built-in collaboration and AI - different extension model, not VS Code compatible</span></li><li><a href="https://code.visualstudio.com" rel="noopener"><b>VS Code</b></a><span>The original - slower and heavier, but the full extension marketplace and deepest ecosystem</span></li></ul></div></section>
+<section class="q" id="safe" aria-labelledby="safe-h"><header><span class="q-num">5</span><h2 id="safe-h">Is it safe?</h2></header><div class="safety">
+  <div>
+    <span class="stamp pass">PASSED</span>
+    <ul class="checks">
+      <li><div><b>Security advisories: 0</b><span><a href="https://github.com/rokartur/rscode/security/advisories" rel="noopener">GitHub's advisory list</a>, checked Dec 18</span></div></li>
+      <li><div><b>Searches for CVEs, vulnerabilities, malware and scams</b><span>20 results read, including the national CVE database: nothing found</span></div></li>
+      <li class=""><div><b>Are the stars earned?</b><span>13.2K stars, 114 contributors, 175K commits</span></div></li>
+    </ul>
+    
+  </div>
+  <div><h3 style="font-size:1.125rem;margin-bottom:var(--s-3)">Watch out for</h3><ul class="watch"><li><b>23 days old.</b> This is very early for a code editor - expect missing features and rough edges.</li><li><b>Open VSX, not VS Code Marketplace.</b> Many popular extensions are on Open VSX, but some vendor-specific ones (Microsoft's Python, Copilot) may not be.</li><li><b>No AI features.</b> RSCode has no built-in AI code completion or agent support - you'd need an extension for that.</li><li><b>Apache-2.0 license.</b> Permissive - no restrictions on use or modification.</li></ul></div>
+</div></section>
+<section class="q" id="who" aria-labelledby="who-h"><header><span class="q-num">6</span><h2 id="who-h">Who's using it, and for what?</h2></header><p class="lede">RSCode is 23 days old. The Hacker News thread has developer impressions but no long-term team case studies yet.</p><ol class="uses">
+  <li class="use"><span class="who-mark long" aria-hidden="true">187 pts</span><div><h3>Hacker News community</h3><p>Discussed RSCode's Rust-native approach and extension compatibility</p><p class="result">187 points with active debate on memory savings, extension parity, and whether Rust's native rendering delivers on the speed claims</p><a class="src" href="https://news.ycombinator.com/item?id=50872936" rel="noopener">RSCode on Hacker News, Dec 13</a></div></li></ol>
+<div class="talk"><h3>Who's talking about it</h3>
+  <ul class="wall"><li class=""><span class="plat">Hacker News</span><a href="https://news.ycombinator.com/item?id=50872936" rel="noopener">RSCode</a><span class="meta">187 points - Dec 13, 2026</span></li><li class=""><span class="plat">Trendshift</span><a href="https://trendshift.io/repositories/rokartur/rscode" rel="noopener">rokartur/rscode</a><span class="meta">Monthly #11</span></li><li class=""><span class="plat">findarepo</span><a href="https://findarepo.com/repo/rokartur/rscode" rel="noopener">rscode</a><span class="meta">Trending Dec 14-16, 2026</span></li></ul>
+  
+</div></section>
+<section class="sources" aria-labelledby="src-h"><h2 id="src-h">Sources</h2><ol><li><a href="https://github.com/rokartur/rscode" rel="noopener">GitHub: rokartur/rscode</a>, Dec 18</li><li><a href="https://rscode.app" rel="noopener">rscode.app</a>, Dec 18</li><li><a href="https://news.ycombinator.com/item?id=50872936" rel="noopener">Hacker News</a>, Dec 13</li><li><a href="https://github.com/rokartur/rscode/releases" rel="noopener">GitHub Releases</a>, Dec 18</li><li><a href="https://trendshift.io/repositories/rokartur/rscode" rel="noopener">Trendshift</a>, Dec 18</li></ol></section>
+<footer class="site-foot"><span>Repo Radar &middot; Edition 019 &middot; December 18, 2026</span><a href="./">&larr; Back to this week's 10</a></footer>
+</main>
+</body>
+</html>

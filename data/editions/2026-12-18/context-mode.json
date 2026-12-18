@@ -1,0 +1,169 @@
+{
+  "repo": "mksglu/context-mode",
+  "name": "Context Mode",
+  "tagline": "A plugin for coding agents that keeps large tool output out of the conversation window and returns just the answer.",
+  "sentence": "Install Context Mode and when your coding agent runs a command that dumps thousands of lines, it stores the full output in a local search index and sends back a short summary - saving about 99% of the space.",
+  "fit": "you",
+  "links": {
+    "website": "https://contextmode.ai/engine",
+    "docs": "https://github.com/mksglu/context-mode#readme"
+  },
+  "visual": {
+    "src": "assets/shots/context-mode-hero.png",
+    "width": 1560,
+    "height": 480,
+    "alt": "Context Mode hero: 'Tool output stays out of context. Only the answer comes back.' Three stat cards showing 99.4% output bytes saved, 70K tokens reduced to 817, and 111K resume tokens reduced to 505.",
+    "caption": "The pitch: a debugging session that would cost 70K tokens drops to 817 - full output stays searchable locally."
+  },
+  "board": [
+    {
+      "role": "problem",
+      "say": "Coding agents run commands that dump thousands of lines into the conversation, filling up the memory the AI can see at once and pushing earlier work out of reach."
+    },
+    {
+      "role": "trigger",
+      "say": "Your coding agent runs a tool that returns large output - Context Mode intercepts it automatically.",
+      "eg": "Agent runs 'npm test' and gets 2,000 lines of test results"
+    },
+    {
+      "role": "input",
+      "say": "Any tool output from your coding agent - test results, build logs, file listings, search results.",
+      "eg": "A full test suite output, a large grep result, or a build log with warnings"
+    },
+    {
+      "role": "does",
+      "say": "Context Mode stores the full output locally and sends only a short summary back to the agent's conversation.",
+      "steps": [
+        "Intercepts large tool output before it enters the agent's context window",
+        "Stores the complete output in a local search index on your machine",
+        "Returns a compressed summary to the agent - about 99% smaller than the raw output",
+        "The agent can search the full output later if it needs specific details"
+      ]
+    },
+    {
+      "role": "result",
+      "say": "Your agent keeps working with a small context, and the full output is always searchable locally.",
+      "outputs": [
+        {
+          "what": "Compressed summaries in context",
+          "eg": "A 70K-token test run becomes an 817-token summary: '14 of 200 tests failed, all in auth module'"
+        },
+        {
+          "what": "Searchable local index",
+          "eg": "The agent asks 'what was the error on line 47?' and Context Mode finds it in the stored output"
+        }
+      ]
+    }
+  ],
+  "before": [
+    "A single 'npm test' run can dump 50,000 words into the conversation, pushing out the code and instructions the agent needs to remember",
+    "Long sessions hit context limits and the agent forgets what it was doing - you start over or lose quality"
+  ],
+  "after": [
+    "Tool output stays out of the conversation - the agent sees a summary and can search the full output when it needs to",
+    "Sessions last longer and the agent remembers more of your project because the context isn't clogged with logs"
+  ],
+  "uses_note": "Context Mode is 10 months old with 1.2M npm downloads and 42K stars. It's widely installed but independent benchmarks beyond the author's own are thin.",
+  "uses": [
+    {
+      "who": "AI LABS (YouTube)",
+      "what": "Demonstrated Context Mode reducing a debugging session's context usage",
+      "result": "Showed a session going from 70K tokens to 817 tokens and praised the local search index for finding specific errors",
+      "stat": "35K views",
+      "source": {
+        "title": "Context Mode demo",
+        "url": "https://www.youtube.com/watch?v=qFO7XklwjQ4",
+        "date": "2026-12-13"
+      }
+    }
+  ],
+  "pulse": {
+    "gain": "+8K stars this month, 42.4K total. 6.5K gained this week.",
+    "history": [
+      ["2026-12-18", 42374]
+    ]
+  },
+  "coverage": [
+    {
+      "plat": "YouTube",
+      "title": "Context Mode demo - AI LABS",
+      "url": "https://www.youtube.com/watch?v=qFO7XklwjQ4",
+      "meta": "Dec 13, 2026 - 35K views"
+    },
+    {
+      "plat": "GitHub Trending",
+      "title": "mksglu/context-mode",
+      "url": "https://github.com/trending",
+      "meta": "Weekly and monthly trending"
+    },
+    {
+      "plat": "Trendshift",
+      "title": "mksglu/context-mode",
+      "url": "https://trendshift.io/repositories/mksglu/context-mode",
+      "meta": "Monthly #23"
+    },
+    {
+      "plat": "findarepo",
+      "title": "context-mode",
+      "url": "https://findarepo.com/repo/mksglu/context-mode",
+      "meta": "Trending 5 consecutive days, Dec 14-18, 2026"
+    }
+  ],
+  "trending": [
+    "GitHub Trending: weekly and monthly",
+    "Trendshift: monthly #23",
+    "findarepo: trending 5 consecutive days"
+  ],
+  "try": {
+    "effort": "minutes",
+    "steps": [
+      "Run `npm install -g context-mode` or install it as a plugin in your coding agent",
+      "Start a coding session and run a command that produces large output (a test suite, a build, a large search)",
+      "Watch the context usage - the agent sees a summary, and you can ask it to search the full output for specifics"
+    ],
+    "paste": "/skillspector https://github.com/mksglu/context-mode\nnpm install -g context-mode"
+  },
+  "footprint": {
+    "disk": "No data found for installed size. The local search index grows with stored output.",
+    "memory": "No data found for runtime memory",
+    "runs_on": "Claude Code, Gemini CLI, Qwen Code, Copilot CLI, VS Code, Kiro, and 9 other tools via MCP. Elastic License 2.0 (not OSI open-source - you can use and modify it, but you can't offer it as a competing hosted service).",
+    "source": {
+      "title": "GitHub: mksglu/context-mode README",
+      "url": "https://github.com/mksglu/context-mode"
+    }
+  },
+  "verdict": {
+    "best_for": [
+      "Anyone whose coding agent sessions hit context limits or slow down with large tool output",
+      "People running long debugging or refactoring sessions who need the agent to remember more"
+    ],
+    "skip_if": [
+      "Your sessions are short and rarely hit context limits - the overhead isn't worth it",
+      "You need everything in context for auditing - Context Mode moves output out of the conversation"
+    ],
+    "alternatives": [
+      {
+        "name": "Claude Code's built-in compaction",
+        "url": "https://docs.anthropic.com/en/docs/claude-code/overview",
+        "line": "Claude Code already compacts long conversations - Context Mode goes further by intercepting output before it enters context"
+      },
+      {
+        "name": "Manual piping to files",
+        "url": "https://github.com/mksglu/context-mode",
+        "line": "You can pipe output to files yourself and have the agent read them on demand - more manual but no extra tool"
+      }
+    ]
+  },
+  "watch": [
+    "**Elastic License 2.0, not open-source.** You can use and modify it freely, but you cannot offer Context Mode as a competing hosted service. This is not an OSI-approved open-source license.",
+    "**Author's benchmarks only.** The 99.4% compression and 70K-to-817 numbers come from the project's own tests. Independent benchmarks haven't been published yet.",
+    "**Local storage grows.** The search index stores every intercepted output on your disk. Long-running projects may accumulate significant data.",
+    "**1.2M npm downloads.** Widely installed but most usage is through coding agent plugins, not direct npm installs."
+  ],
+  "sources": [
+    {"title": "GitHub: mksglu/context-mode", "url": "https://github.com/mksglu/context-mode", "date": "2026-12-18"},
+    {"title": "contextmode.ai", "url": "https://contextmode.ai/engine", "date": "2026-12-18"},
+    {"title": "npm: context-mode", "url": "https://www.npmjs.com/package/context-mode", "date": "2026-12-18"},
+    {"title": "AI LABS YouTube", "url": "https://www.youtube.com/watch?v=qFO7XklwjQ4", "date": "2026-12-13"}
+  ]
+}

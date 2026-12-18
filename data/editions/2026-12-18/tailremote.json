@@ -1,0 +1,141 @@
+{
+  "repo": "LewisOrton/tailremote",
+  "name": "TailRemote",
+  "tagline": "A 0.5 MB remote desktop that runs in your browser - no app to install on the viewing side.",
+  "sentence": "Install TailRemote on the computer you want to reach, then open a browser on any other device and control it over your Tailscale or local network at 120 frames per second.",
+  "fit": "you",
+  "links": {
+    "website": "https://tailremote.com",
+    "docs": "https://github.com/LewisOrton/tailremote#readme"
+  },
+  "visual": {
+    "src": "assets/shots/tailremote-og.jpg",
+    "width": 1200,
+    "height": 630,
+    "alt": "TailRemote logo with tagline: 0.5 MB remote desktop, in your browser. 100% Free and Open Source, No Account, Tailscale and LAN, 120fps.",
+    "caption": "The pitch: a half-megabyte download, no account, no cloud, 120fps over your own network."
+  },
+  "board": [
+    {
+      "role": "problem",
+      "say": "Remote desktop tools are either heavy (TeamViewer, AnyDesk) or need accounts and cloud servers you don't control."
+    },
+    {
+      "role": "trigger",
+      "say": "You open a browser and type the host machine's Tailscale or LAN address.",
+      "eg": "Navigate to https://studio-mac.ts.net:7443 from your laptop"
+    },
+    {
+      "role": "input",
+      "say": "The URL of the host machine on your network - nothing else needed on the viewing side.",
+      "eg": "Any device with a modern browser: phone, tablet, laptop, another desktop"
+    },
+    {
+      "role": "does",
+      "say": "TailRemote streams the host screen to your browser over a direct peer-to-peer connection.",
+      "steps": [
+        "The host encodes its screen at up to 120fps using hardware acceleration",
+        "Your browser connects directly to the host (no cloud relay) over Tailscale or your local network",
+        "Mouse clicks, keyboard input, and clipboard sync flow back to the host in real time"
+      ]
+    },
+    {
+      "role": "result",
+      "say": "Full remote control of your computer from any browser, with nothing to install on the client.",
+      "outputs": [
+        {
+          "what": "120fps screen stream in your browser",
+          "eg": "Smooth enough for video editing or design work on the remote machine"
+        },
+        {
+          "what": "Peer-to-peer encrypted connection",
+          "eg": "Traffic stays on your Tailscale network or LAN - never touches a cloud server"
+        }
+      ]
+    }
+  ],
+  "before": [
+    "Remote desktop means installing a bulky client app on every device, creating accounts, and routing through third-party servers",
+    "Free tools are often slow (10-15fps), and fast ones charge monthly subscriptions"
+  ],
+  "after": [
+    "Install 0.5 MB on the host, open a browser anywhere else - no viewer app, no account, no cloud relay",
+    "120fps hardware-encoded stream over your own network, encrypted peer-to-peer through Tailscale"
+  ],
+  "uses_note": "TailRemote is 16 days old and by a single developer. Independent reviews haven't appeared yet.",
+  "uses": [],
+  "pulse": {
+    "gain": "10.8K stars in 16 days. 10K gained in the last 7 days alone.",
+    "history": [
+      ["2026-12-18", 10833]
+    ]
+  },
+  "coverage": [
+    {
+      "plat": "Trendshift",
+      "title": "LewisOrton/tailremote",
+      "url": "https://trendshift.io/repositories/LewisOrton/tailremote",
+      "meta": "Monthly #24"
+    },
+    {
+      "plat": "findarepo",
+      "title": "tailremote",
+      "url": "https://findarepo.com/repo/LewisOrton/tailremote",
+      "meta": "#7 on Dec 18, 2026"
+    }
+  ],
+  "try": {
+    "effort": "minutes",
+    "steps": [
+      "[Download TailRemote](https://github.com/LewisOrton/tailremote/releases) for the computer you want to control (0.49 MB Mac, 0.48 MB Windows, 0.27 MB Linux)",
+      "Run TailRemote on that computer - it starts a local web server",
+      "On any other device, [open a browser](https://tailremote.com) and go to the host's Tailscale address (or LAN IP) on port 7443"
+    ],
+    "paste": "/skillspector https://github.com/LewisOrton/tailremote"
+  },
+  "footprint": {
+    "disk": "0.49 MB on macOS, 0.48 MB on Windows, 0.27 MB on Linux (from the Releases page). Nothing to install on the viewing device.",
+    "memory": "No data found for runtime memory",
+    "runs_on": "Host: Mac, Windows, Linux. Viewer: any device with a modern browser. Needs Tailscale or a local network connection between host and viewer.",
+    "source": {
+      "title": "GitHub: LewisOrton/tailremote Releases",
+      "url": "https://github.com/LewisOrton/tailremote/releases"
+    }
+  },
+  "verdict": {
+    "best_for": [
+      "Anyone who already uses Tailscale and wants to control a remote machine without installing a client app",
+      "People who want remote desktop without sending traffic through a third party's servers"
+    ],
+    "skip_if": [
+      "You need to connect to a machine outside your network without Tailscale set up first",
+      "You need multi-monitor support or file transfer (not mentioned in the docs)",
+      "Single-developer projects concern you - there's one contributor so far"
+    ],
+    "alternatives": [
+      {
+        "name": "RustDesk",
+        "url": "https://rustdesk.com",
+        "line": "Open-source remote desktop with its own relay servers - works across the internet without Tailscale"
+      },
+      {
+        "name": "Parsec",
+        "url": "https://parsec.app",
+        "line": "Low-latency remote desktop focused on gaming - commercial but free for personal use"
+      }
+    ]
+  },
+  "watch": [
+    "**Single contributor.** All 10.8K stars point to one developer's work. If they step away, the project pauses. Gate passed but watch this.",
+    "**16 days old.** Launched December 2, 2026. Very early - expect missing features and fast-moving changes.",
+    "**Requires Tailscale or LAN.** This is not an internet-wide remote desktop - you need a network path between the two machines.",
+    "**AGPL-3.0 license.** If you modify and serve TailRemote to others, you must share your source code."
+  ],
+  "sources": [
+    {"title": "GitHub: LewisOrton/tailremote", "url": "https://github.com/LewisOrton/tailremote", "date": "2026-12-18"},
+    {"title": "tailremote.com", "url": "https://tailremote.com", "date": "2026-12-18"},
+    {"title": "GitHub Releases", "url": "https://github.com/LewisOrton/tailremote/releases", "date": "2026-12-18"},
+    {"title": "Trendshift", "url": "https://trendshift.io/repositories/LewisOrton/tailremote", "date": "2026-12-18"},
+    {"title": "findarepo", "url": "https://findarepo.com/repo/LewisOrton/tailremote", "date": "2026-12-18"}
+  ]
+}

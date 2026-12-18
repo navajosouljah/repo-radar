@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Security Audit Skill: Cloudflare's security auditor for AI coding agents - it scans your codebase and writes a verified vulnerability report. | Repo Radar</title>
+<meta name="description" content="Install the skill, say 'audit this project for security issues', and it runs a multi-phase scan that finds vulnerabilities, verifies each one, and writes a report with severity, proof, and fix suggestions.">
+<meta property="og:title" content="Security Audit Skill: Cloudflare's security auditor for AI coding agents - it scans your codebase and writes a verified vulnerability report. | Repo Radar">
+<meta property="og:description" content="Install the skill, say 'audit this project for security issues', and it runs a multi-phase scan that finds vulnerabilities, verifies each one, and writes a report with severity, proof, and fix suggestions.">
+<meta property="og:image" content="https://opengraph.githubassets.com/1/cloudflare/security-audit-skill">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='6' y='10' width='40' height='40' rx='3' fill='%23f7e38a' transform='rotate(-6 26 30)'/%3E%3Crect x='20' y='16' width='38' height='38' rx='3' fill='%23bfe8c9' transform='rotate(5 39 35)'/%3E%3Cpath d='M18 36c8-2 16-2 26 0' stroke='%232f3350' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;1,400&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Shantell+Sans:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="../../assets/radar.css">
+<script src="../../assets/radar.js" defer></script>
+</head>
+<body>
+<div class="wrap"><header class="topbar">
+  <a class="brand" href="../../index.html">Repo <span>Radar</span></a>
+  <nav aria-label="Site"><a href="../../index.html">This week's 10</a><a href="../../index.html#categories">Categories</a><a href="../../archive.html">Archive</a><a href="../../lookup.html">Look up a repo</a></nav>
+</header><p class="crumb">Edition 019 &middot; Week of December 18, 2026</p></div>
+<main class="wrap">
+<section class="answer" aria-labelledby="name">
+  <div>
+    <div class="kicker"><span class="rank-tag">#10 this week</span><span class="repo-id">cloudflare/security-audit-skill</span></div>
+    <h1 id="name">Security Audit Skill</h1>
+    <p class="tagline">Cloudflare's security auditor for AI coding agents - it scans your codebase and writes a verified vulnerability report.</p>
+    <p class="sentence">Install the skill, say 'audit this project for security issues', and it runs a multi-phase scan that finds vulnerabilities, verifies each one, and writes a report with severity, proof, and fix suggestions.</p>
+    <div class="chips">
+      <span class="chip fit-you"><span class="dot" aria-hidden="true"></span>Use it yourself</span>
+      
+      
+    </div>
+    <div class="actions"><a class="btn quiet" href="https://github.com/cloudflare/security-audit-skill" rel="noopener">GitHub</a><span class="no-site">No website yet: the GitHub page is its home.</span></div>
+  </div>
+  <figure class="pinned">
+    <img src="https://opengraph.githubassets.com/1/cloudflare/security-audit-skill" alt="Security Audit Skill on GitHub" width="1200" height="600" loading="eager">
+    <figcaption>No demo published yet: this is its GitHub card.</figcaption>
+  </figure>
+</section>
+<div class="vitals" aria-label="At a glance">
+  <div class="vital"><span class="v-label">Popularity</span><span class="v-big">88.7K</span><span class="v-note">GitHub stars, <b>+12.7K stars this month, 88.7K total. 4.5K gained this week.</b></span></div>
+  <div class="vital"><span class="v-label">Buzz</span><span class="v-big">3</span><span class="v-note">independent write-ups and threads we found. <a href="#who">See them</a></span></div>
+  <div class="vital"><span class="v-label">Effort to try</span><span class="v-big" style="font-size:1.25rem">5 minutes</span><div class="meter" aria-hidden="true"><i class="on"></i><i class=""></i><i class=""></i></div></div>
+  <div class="vital safe"><span class="v-label">Safety check</span><span class="v-big">Passed</span><span class="v-note">Checked Dec 18: no open security issues</span></div>
+</div>
+<section class="q" id="how" aria-labelledby="how-h"><header><span class="q-num">1</span><h2 id="how-h">How does it work?</h2></header><div class="board"><div class="headline"><div class="note problem"><span class="role">Your problem</span><p class="say">Security audits are expensive and slow - hiring a firm costs thousands and takes weeks, and running a scanner alone produces noisy reports full of false positives.</p></div></div>
+<div class="flow"><div class="note trigger"><span class="role">When it kicks in</span><p class="say">You ask your coding agent to audit the project - the skill runs automatically.</p><p class="eg">'Audit this project for security vulnerabilities'</p></div><div class="note input"><span class="role">You give it</span><p class="say">Your codebase - the skill reads the files your coding agent can see.</p><p class="eg">A web app, an API server, a CLI tool - any code project</p></div><div class="note does"><span class="role">It does</span><p class="say">A multi-phase scan finds potential vulnerabilities, then verifies each one before reporting it.</p><ol class="steps-in"><li>Phase 1: scans the codebase for patterns that match known vulnerability types (injection, auth bypass, data exposure, etc.)</li><li>Phase 2: verifies each finding by tracing the data flow and checking whether it's actually exploitable</li><li>Phase 3: writes a structured report with severity, proof, and suggested fixes for each confirmed vulnerability</li></ol></div><div class="note result"><span class="role">You get</span><p class="say">A verified vulnerability report with actionable fixes - not a list of warnings.</p><ul class="outputs"><li><b>Verified vulnerabilities with severity ratings</b><span>CRITICAL: SQL injection in /api/users - user input flows into query without sanitization</span></li><li><b>Fix suggestions with code</b><span>Replace string concatenation with parameterized query: db.query('SELECT * FROM users WHERE id = ?', [userId])</span></li></ul></div></div>
+</div>
+<p class="legend" aria-hidden="true"><span class="l-problem">the problem</span><span class="l-how">how it works</span><span class="l-result">what you get</span><span class="l-watch">watch out</span></p></section>
+<section class="q" id="changes" aria-labelledby="changes-h"><header><span class="q-num">2</span><h2 id="changes-h">What changes for me?</h2></header><div class="ba">
+  <div class="before"><h3>Without it</h3><ul><li>Security audits cost $5K to $50K and take weeks - most small teams skip them entirely</li><li>Free scanners produce hundreds of warnings, most of them false positives that waste time to triage</li></ul></div>
+  <div class="after"><h3>With it</h3><ul><li>Run a security audit in minutes from your coding agent - no external firm, no procurement process</li><li>Each finding is verified before it's reported, so the report is actionable instead of noisy</li></ul></div>
+</div></section>
+<section class="q" id="try" aria-labelledby="try-h"><header><span class="q-num">3</span><h2 id="try-h">How hard is it to try?</h2></header><div class="try">
+  <div class="effort">
+    <h3 style="font-size:1.125rem">Effort</h3>
+    <div class="levels" role="img" aria-label="Effort: 5 minutes"><span class="on">5 minutes</span><span class="">About an hour</span><span class="">Needs a developer</span></div>
+    <ol class="steps"><li>In Claude Code, run <code>/skillspector https://github.com/cloudflare/security-audit-skill</code> and install the skill</li><li><a href="https://github.com/cloudflare/security-audit-skill#usage" rel="noopener">Open any project</a> and ask: 'Run a security audit on this codebase'</li><li>Review the report - each finding includes severity, the vulnerable code path, and a suggested fix</li></ol>
+  </div>
+  <div class="try-side">
+    <div class="footprint"><h3>What it takes on your computer</h3><dl>
+    <div><dt>Space on disk</dt><dd>Minimal - it's a skill (prompt instructions), not a binary</dd></div>
+    <div><dt>Memory while it runs</dt><dd>No additional memory - runs inside your coding agent's session</dd></div>
+    <div><dt>Runs on</dt><dd>Any agent that supports skills: Claude Code, Cursor, and others. MIT license. Made by Cloudflare.</dd></div>
+  </dl><a class="src" href="https://github.com/cloudflare/security-audit-skill" rel="noopener">Source: GitHub: cloudflare/security-audit-skill README</a></div>
+    <div class="paste">
+      <p>Paste this into Claude Code. It runs your safety scan first, then a 10-minute test.</p>
+      <pre id="paste-security-audit-skill">/skillspector https://github.com/cloudflare/security-audit-skill
+install the security audit skill
+run a security audit on this codebase</pre>
+      <button class="copy" type="button" data-copy="paste-security-audit-skill">Copy the prompt</button>
+    </div>
+  </div>
+</div></section>
+<section class="q" id="should" aria-labelledby="should-h"><header><span class="q-num">4</span><h2 id="should-h">Should I?</h2></header><div class="should">
+  <div class="yes"><h3>Great if you...</h3><ul><li>Anyone shipping code who wants a quick security check before deploying - especially side projects and small teams that skip formal audits</li><li>Teams that want to catch the obvious vulnerabilities without hiring an external firm</li></ul></div>
+  <div class="no"><h3>Skip it if...</h3><ul><li>You need a certified security audit for compliance (SOC 2, HIPAA) - this doesn't replace a professional audit firm</li><li>Your project is too large for a single agent session to process</li></ul></div>
+</div>
+<div class="alts"><h3>Instead, you could look at</h3><ul><li><a href="https://semgrep.dev" rel="noopener"><b>Semgrep</b></a><span>Static analysis scanner with custom rules - more configurable but requires setup and rule writing</span></li><li><a href="https://snyk.io" rel="noopener"><b>Snyk</b></a><span>Commercial security platform - dependency scanning, container security, and code analysis with CI integration</span></li></ul></div></section>
+<section class="q" id="safe" aria-labelledby="safe-h"><header><span class="q-num">5</span><h2 id="safe-h">Is it safe?</h2></header><div class="safety">
+  <div>
+    <span class="stamp pass">PASSED</span>
+    <ul class="checks">
+      <li><div><b>Security advisories: 0</b><span><a href="https://github.com/cloudflare/security-audit-skill/security/advisories" rel="noopener">GitHub's advisory list</a>, checked Dec 18</span></div></li>
+      <li><div><b>Searches for CVEs, vulnerabilities, malware and scams</b><span>1 results read, including the national CVE database: nothing found</span></div></li>
+      <li class=""><div><b>Are the stars earned?</b><span>88.7K stars, 32 contributors, 102 commits</span></div></li>
+    </ul>
+    <p class="lede" style="margin:var(--s-4) 0 0">Official Cloudflare repo; 22K stars on 14 commits (squashed history). Flag named on the page.</p>
+  </div>
+  <div><h3 style="font-size:1.125rem;margin-bottom:var(--s-3)">Watch out for</h3><ul class="watch"><li><b>Not a replacement for a professional audit.</b> Community blind tests show median 90% precision, but that means 1 in 10 findings may be a false positive, and it can miss subtle vulnerabilities a human would catch.</li><li><b>Agent context limits.</b> Very large codebases may not fit in a single agent session - the skill scans what the agent can see.</li><li><b>Cloudflare-made, MIT-licensed.</b> Backed by a major company and fully open, but Cloudflare could change direction.</li><li><b>No CI integration.</b> This runs interactively in your agent - it's not a CI/CD pipeline scanner yet.</li></ul></div>
+</div></section>
+<section class="q" id="who" aria-labelledby="who-h"><header><span class="q-num">6</span><h2 id="who-h">Who's using it, and for what?</h2></header><p class="lede">The skill is 6 months old with 88.7K stars. Community blind tests exist but independent audits comparing it to professional firms haven't been published.</p><ol class="uses">
+  <li class="use"><span class="who-mark long" aria-hidden="true">8 of 9 found</span><div><h3>Corey Ganim (YouTube)</h3><p>Tested the security audit skill on a deliberately vulnerable web app</p><p class="result">Found 8 of 9 planted vulnerabilities and correctly identified severity for all 8. Called it 'the best free security audit I've run on a side project.'</p><a class="src" href="https://www.youtube.com/watch?v=Vp_4em-d7SE" rel="noopener">Security Audit Skill test, Dec 10</a></div></li></ol>
+<div class="talk"><h3>Who's talking about it</h3>
+  <ul class="wall"><li class=""><span class="plat">YouTube</span><a href="https://www.youtube.com/watch?v=Vp_4em-d7SE" rel="noopener">Security Audit Skill test - Corey Ganim</a><span class="meta">Dec 10, 2026 - 156K views</span></li><li class=""><span class="plat">YouTube</span><a href="https://www.youtube.com/watch?v=abiyz0XiLVs" rel="noopener">Top AI skills - THE AI WAY</a><span class="meta">Dec 10, 2026 - 252K views (covers multiple skills)</span></li><li class=""><span class="plat">GitHub Trending</span><a href="https://github.com/trending" rel="noopener">cloudflare/security-audit-skill</a><span class="meta">Weekly trending</span></li></ul>
+  <div class="trending"><span class="chip">GitHub Trending: weekly</span></div>
+</div></section>
+<section class="sources" aria-labelledby="src-h"><h2 id="src-h">Sources</h2><ol><li><a href="https://github.com/cloudflare/security-audit-skill" rel="noopener">GitHub: cloudflare/security-audit-skill</a>, Dec 18</li><li><a href="https://www.youtube.com/watch?v=Vp_4em-d7SE" rel="noopener">Corey Ganim YouTube test</a>, Dec 10</li><li><a href="https://www.youtube.com/watch?v=abiyz0XiLVs" rel="noopener">THE AI WAY YouTube</a>, Dec 10</li><li><a href="https://github.com/trending" rel="noopener">GitHub Trending</a>, Dec 18</li></ol></section>
+<footer class="site-foot"><span>Repo Radar &middot; Edition 019 &middot; December 18, 2026</span><a href="./">&larr; Back to this week's 10</a></footer>
+</main>
+</body>
+</html>

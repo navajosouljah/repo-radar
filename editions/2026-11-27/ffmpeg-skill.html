@@ -40,10 +40,10 @@
   </figure>
 </section>
 <div class="vitals" aria-label="At a glance">
-  <div class="vital"><span class="v-label">Popularity</span><span class="v-big">11.7K</span><span class="v-note">GitHub stars, <b>+3.2K stars this week, +8.4K in the last 30 days</b></span><svg viewBox="0 0 100 32" preserveAspectRatio="none" aria-hidden="true"><path d="M0.0 25.6 L50.0 11.2 L100.0 4.0" fill="none" stroke="var(--green-ink)" stroke-width="2.5" vector-effect="non-scaling-stroke" stroke-linecap="round"/></svg></div>
+  <div class="vital"><span class="v-label">Popularity</span><span class="v-big">17.6K</span><span class="v-note">GitHub stars, <b>+3.2K stars this week, +8.4K in the last 30 days</b></span><svg viewBox="0 0 100 32" preserveAspectRatio="none" aria-hidden="true"><path d="M0.0 25.6 L50.0 11.2 L100.0 4.0" fill="none" stroke="var(--green-ink)" stroke-width="2.5" vector-effect="non-scaling-stroke" stroke-linecap="round"/></svg></div>
   <div class="vital"><span class="v-label">Buzz</span><span class="v-big">4</span><span class="v-note">independent write-ups and threads we found. <a href="#who">See them</a></span></div>
   <div class="vital"><span class="v-label">Effort to try</span><span class="v-big" style="font-size:1.25rem">5 minutes</span><div class="meter" aria-hidden="true"><i class="on"></i><i class=""></i><i class=""></i></div></div>
-  <div class="vital safe"><span class="v-label">Safety check</span><span class="v-big">Passed</span><span class="v-note">Checked Nov 27: no open security issues</span></div>
+  <div class="vital safe"><span class="v-label">Safety check</span><span class="v-big">Passed</span><span class="v-note">Checked Dec 18: no open security issues</span></div>
 </div>
 <section class="q" id="how" aria-labelledby="how-h"><header><span class="q-num">1</span><h2 id="how-h">How does it work?</h2></header><div class="board"><div class="headline"><div class="note problem"><span class="role">Your problem</span><p class="say">You have raw footage and need a polished clip for social media, but you don't know video-editing software.</p></div></div>
 <div class="flow"><div class="note trigger"><span class="role">When it kicks in</span><p class="say">You ask Claude Code something like 'cut 0:45 to 1:20 from this interview and make it 60 seconds for Reels'.</p><p class="eg">&quot;Keep 0:45-1:20 and 5:00-5:35 from talk.mp4, make it exactly 60 seconds for Reels.&quot;</p></div><div class="note input"><span class="role">You give it</span><p class="say">A video file on your computer and a plain-English request.</p><p class="eg">talk.mp4 (a conference recording)</p></div><div class="note does"><span class="role">It does</span><p class="say">Claude reads the video's properties, runs the edit, then checks its own output before reporting.</p><ol class="steps-in"><li>Probes the file (duration, resolution, codec) so it knows what it's working with</li><li>Runs the edit using FFmpeg (a free video engine that works on Mac, Windows and Linux) locally - nothing is uploaded</li><li>Checks the result against the request (is it really 60 s? Is it 1080x1920? Is the audio loud enough?) and builds a contact sheet so you can spot-check</li></ol></div><div class="note result"><span class="role">You get</span><p class="say">A finished clip, a local review page, and a machine-readable report.</p><ul class="outputs"><li><b>A ready-to-post video file</b><span>short.mp4: 59.98 s, 1080x1920, 30 fps, loudness -14.0 LUFS, marked VERIFIED</span></li><li><b>A visual review page you open in your browser</b><span>Shows the timeline, a phone-frame preview with safe-area overlay, and each step's pass/fail status</span></li><li><b>Animated captions from speech</b><span>Pop-style karaoke captions generated from the audio (optional, needs a free speech engine installed)</span></li></ul></div></div>
@@ -83,9 +83,9 @@ Then: ask Claude Code to trim and caption a sample video. 10 minutes.</pre>
   <div>
     <span class="stamp pass">PASSED</span>
     <ul class="checks">
-      <li><div><b>Security advisories: 0</b><span><a href="https://github.com/kajisho5/ffmpeg-skill/security/advisories" rel="noopener">GitHub's advisory list</a>, checked Nov 27</span></div></li>
+      <li><div><b>Security advisories: 0</b><span><a href="https://github.com/kajisho5/ffmpeg-skill/security/advisories" rel="noopener">GitHub's advisory list</a>, checked Dec 18</span></div></li>
       <li><div><b>Searches for CVEs, vulnerabilities, malware and scams</b><span>2 results read, including the national CVE database: nothing found</span></div></li>
-      <li class=""><div><b>Are the stars earned?</b><span>11.7K stars, 25 contributors, 1K commits. findarepo: 100/100, looks organic</span></div></li>
+      <li class=""><div><b>Are the stars earned?</b><span>17.6K stars, 37 contributors, 1.2K commits. findarepo: 100/100, looks organic</span></div></li>
     </ul>
     
   </div>

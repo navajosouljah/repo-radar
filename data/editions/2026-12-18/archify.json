@@ -1,0 +1,179 @@
+{
+  "repo": "tt-a1i/archify",
+  "name": "Archify",
+  "tagline": "A skill that turns plain-English descriptions into interactive architecture diagrams inside your chat.",
+  "sentence": "Tell Claude Code 'diagram the auth flow' and Archify draws it as an interactive HTML page you can zoom, pan, export, and share - 10 diagram types from system architecture to data flow.",
+  "fit": "you",
+  "links": {
+    "website": "https://archify.si",
+    "docs": "https://github.com/tt-a1i/archify#readme"
+  },
+  "visual": {
+    "src": "assets/shots/archify-hero.png",
+    "width": 1440,
+    "height": 810,
+    "alt": "Archify hero showing a system architecture diagram with labeled boxes for Auth, Frontend, Backend, Database, Message Bus, Workers, and Cloud Infrastructure - dark and light themes side by side.",
+    "caption": "From plain English to architecture in seconds - dark and light themes, with export to PNG or SVG."
+  },
+  "board": [
+    {
+      "role": "problem",
+      "say": "Drawing architecture diagrams means learning a diagramming tool or markup language - most people skip it and explain with words instead."
+    },
+    {
+      "role": "trigger",
+      "say": "You ask Claude Code or another agent to diagram something - Archify activates as a skill.",
+      "eg": "'Diagram the auth flow for our API'"
+    },
+    {
+      "role": "input",
+      "say": "A plain-English description of a system, flow, or relationship - or point it at your codebase.",
+      "eg": "'Show the data flow from user signup through email verification to first login'"
+    },
+    {
+      "role": "does",
+      "say": "Archify translates your description into an interactive HTML diagram with labeled nodes and connections.",
+      "steps": [
+        "Parses your description into components, connections, and data flows",
+        "Chooses from 10 diagram types (system architecture, sequence, data flow, entity relationship, and more)",
+        "Renders an interactive HTML page you can zoom, pan, and export as PNG or SVG"
+      ]
+    },
+    {
+      "role": "result",
+      "say": "A shareable, interactive diagram you can open in any browser.",
+      "outputs": [
+        {
+          "what": "Interactive HTML diagram",
+          "eg": "A system architecture page with zoomable boxes for Auth, Database, Workers - open it in any browser"
+        },
+        {
+          "what": "Exportable images",
+          "eg": "Download as PNG for a slide deck or SVG for editing in Figma"
+        }
+      ]
+    }
+  ],
+  "before": [
+    "Architecture lives in people's heads or in text documents nobody reads - drawing it means opening Lucidchart or learning Mermaid syntax",
+    "Diagrams get stale the moment the code changes because updating them is a separate manual step"
+  ],
+  "after": [
+    "Say 'diagram this' and get an interactive page in seconds - no syntax, no drag-and-drop, no separate tool",
+    "Point it at your codebase and it reads the structure itself - the diagram updates when you ask again"
+  ],
+  "uses_note": "Archify is 8 months old with over 200K installs on skills.sh. YouTube coverage exists but independent benchmarks are limited.",
+  "uses": [
+    {
+      "who": "Simon Hoiberg (YouTube)",
+      "what": "Demonstrated Archify generating architecture diagrams from code descriptions",
+      "result": "Showed 10 diagram types and called it 'the fastest way to go from idea to architecture diagram'",
+      "stat": "41K views",
+      "source": {
+        "title": "Archify demo",
+        "url": "https://www.youtube.com/watch?v=EJU7_jrlIVc",
+        "date": "2026-12-14"
+      }
+    },
+    {
+      "who": "THE AI WAY (YouTube)",
+      "what": "Included Archify in a roundup of top AI coding skills",
+      "result": "Demonstrated architecture diagram generation and noted the interactive HTML output",
+      "stat": "252K views",
+      "source": {
+        "title": "Top AI skills roundup",
+        "url": "https://www.youtube.com/watch?v=abiyz0XiLVs",
+        "date": "2026-12-10"
+      }
+    }
+  ],
+  "pulse": {
+    "gain": "+14.8K stars this month, 112K total. 4.6K gained this week.",
+    "history": [
+      ["2026-12-18", 112045]
+    ]
+  },
+  "coverage": [
+    {
+      "plat": "YouTube",
+      "title": "Archify demo - Simon Hoiberg",
+      "url": "https://www.youtube.com/watch?v=EJU7_jrlIVc",
+      "meta": "Dec 14, 2026 - 41K views"
+    },
+    {
+      "plat": "YouTube",
+      "title": "Top AI skills - THE AI WAY",
+      "url": "https://www.youtube.com/watch?v=abiyz0XiLVs",
+      "meta": "Dec 10, 2026 - 252K views"
+    },
+    {
+      "plat": "GitHub Trending",
+      "title": "tt-a1i/archify",
+      "url": "https://github.com/trending",
+      "meta": "Weekly and monthly trending"
+    },
+    {
+      "plat": "findarepo",
+      "title": "archify",
+      "url": "https://findarepo.com/repo/tt-a1i/archify",
+      "meta": "#13 for 5 consecutive days, Dec 14-18, 2026"
+    }
+  ],
+  "trending": [
+    "GitHub Trending: weekly and monthly",
+    "findarepo: top 15 for 5 consecutive days"
+  ],
+  "try": {
+    "effort": "minutes",
+    "steps": [
+      "In Claude Code, run `/skillspector https://github.com/tt-a1i/archify` and install the skill",
+      "Ask: 'Diagram the architecture of a web app with auth, a database, and a message queue'",
+      "[Open the generated HTML file](https://archify.si) in your browser - zoom, pan, and export as PNG or SVG"
+    ],
+    "paste": "/skillspector https://github.com/tt-a1i/archify\ninstall the archify skill\ndiagram the architecture of a web app with auth, a database, and a message queue"
+  },
+  "footprint": {
+    "disk": "Minimal - it's a skill (prompt instructions), not a binary",
+    "memory": "No additional memory - runs inside your coding agent's session",
+    "runs_on": "Any agent that supports skills: Claude Code, Cursor, Copilot, and others. Output is HTML viewable in any browser. Apache-2.0 license.",
+    "source": {
+      "title": "GitHub: tt-a1i/archify README",
+      "url": "https://github.com/tt-a1i/archify"
+    }
+  },
+  "verdict": {
+    "best_for": [
+      "Anyone who needs architecture diagrams but doesn't want to learn a diagramming tool",
+      "Teams that want diagrams they can generate from a conversation and share as a link"
+    ],
+    "skip_if": [
+      "You need pixel-perfect control over diagram layout - Archify auto-arranges",
+      "You prefer Mermaid or D2 and already have a workflow for text-to-diagram"
+    ],
+    "alternatives": [
+      {
+        "name": "Mermaid",
+        "url": "https://mermaid.js.org",
+        "line": "Text-to-diagram in Markdown - more control over layout but you write the syntax yourself"
+      },
+      {
+        "name": "Excalidraw",
+        "url": "https://excalidraw.com",
+        "line": "Hand-drawn-style diagrams in the browser - more flexible shapes but fully manual"
+      }
+    ]
+  },
+  "watch": [
+    "**Over 200K installs.** Popular on skills.sh but no independent precision or accuracy benchmarks for the generated diagrams.",
+    "**Auto-layout only.** You can't manually reposition nodes - if the layout is wrong, you regenerate or tweak the description.",
+    "**HTML output.** Diagrams are standalone HTML files, not editable in tools like Figma or Lucidchart. Export as PNG/SVG if you need that.",
+    "**Apache-2.0 license.** Fully open, no restrictions."
+  ],
+  "sources": [
+    {"title": "GitHub: tt-a1i/archify", "url": "https://github.com/tt-a1i/archify", "date": "2026-12-18"},
+    {"title": "archify.si", "url": "https://archify.si", "date": "2026-12-18"},
+    {"title": "skills.sh: archify", "url": "https://skills.sh/p/archify", "date": "2026-12-18"},
+    {"title": "Simon Hoiberg YouTube", "url": "https://www.youtube.com/watch?v=EJU7_jrlIVc", "date": "2026-12-14"},
+    {"title": "THE AI WAY YouTube", "url": "https://www.youtube.com/watch?v=abiyz0XiLVs", "date": "2026-12-10"}
+  ]
+}

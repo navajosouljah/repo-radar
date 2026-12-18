@@ -1,0 +1,143 @@
+{
+  "repo": "wrong-nebula/sculta",
+  "name": "Sculta",
+  "tagline": "A 1.7 MB 3D modeling engine where AI agents build parts from text commands - describe a shape, get a file you can print.",
+  "sentence": "Type 'make a bracket with 5 holes' in Claude Code and Sculta builds the 3D model, shows you four views, and exports an STL file ready for your 3D printer.",
+  "fit": "you",
+  "links": {
+    "docs": "https://github.com/wrong-nebula/sculta#readme"
+  },
+  "visual": {
+    "src": "assets/shots/sculta-4view.png",
+    "width": 2400,
+    "height": 1260,
+    "alt": "Sculta's built-in 4-view studio showing front, right, top and isometric views of a bracket with 5 holes, plus semantic selectors and spatial diff data - pure Rust, zero GPU, 4ms render.",
+    "caption": "Four views of a bracket rendered in 4ms with zero GPU - pure Rust, 48 KB PNG output."
+  },
+  "board": [
+    {
+      "role": "problem",
+      "say": "3D modeling software is heavy, expensive, and takes months to learn - even for simple parts like brackets, cases, or mounts."
+    },
+    {
+      "role": "trigger",
+      "say": "You run a text command in Claude Code, or any agent with a plugin connection, describing the part you want.",
+      "eg": "'Make a mounting bracket, 4cm wide, with 5 bolt holes'"
+    },
+    {
+      "role": "input",
+      "say": "A plain-English description of a 3D part, plus optional dimensions and constraints.",
+      "eg": "'A phone stand that tilts 15 degrees, 8cm tall, with a cable slot in the back'"
+    },
+    {
+      "role": "does",
+      "say": "Sculta's engine builds the 3D geometry from your description and renders previews instantly.",
+      "steps": [
+        "Parses your text into geometric operations (extrude, bore, fillet, chamfer) using its own command set",
+        "Builds the solid model in pure Rust - no GPU needed, renders a 4-view PNG in about 4 milliseconds",
+        "Exports the finished part as STL, OBJ, GLB, or STEP for 3D printing or further editing"
+      ]
+    },
+    {
+      "role": "result",
+      "say": "A 3D model file ready to print or import into CAD software, built from a text description.",
+      "outputs": [
+        {
+          "what": "Printable 3D files",
+          "eg": "An STL file you can send directly to a 3D printer slicer like Cura or PrusaSlicer"
+        },
+        {
+          "what": "4-view preview images",
+          "eg": "Front, side, top, and isometric views as a 48 KB PNG - no 3D viewer needed to check the shape"
+        },
+        {
+          "what": "CAD-compatible exports",
+          "eg": "STEP files for importing into Fusion 360, SolidWorks, or FreeCAD for further work"
+        }
+      ]
+    }
+  ],
+  "before": [
+    "Simple parts like brackets and phone stands require learning Fusion 360 or FreeCAD - tools built for engineers, not quick projects",
+    "Existing AI 3D tools need a GPU and generate meshes that often need manual cleanup before printing"
+  ],
+  "after": [
+    "Describe the part in plain English and get a printable file in seconds - no CAD skills, no GPU, 1.7 MB total",
+    "AI agents can build 3D parts as part of a larger task - a plugin lets Claude Code create models mid-conversation"
+  ],
+  "uses_note": "Sculta is 16 days old. The MCP server integration is working but no independent case studies or reviews have appeared yet.",
+  "uses": [],
+  "pulse": {
+    "gain": "31.9K stars in 16 days. 13.9K gained in the last 7 days.",
+    "history": [
+      ["2026-12-18", 31924]
+    ]
+  },
+  "coverage": [
+    {
+      "plat": "Trendshift",
+      "title": "wrong-nebula/sculta",
+      "url": "https://trendshift.io/repositories/wrong-nebula/sculta",
+      "meta": "Monthly #2"
+    },
+    {
+      "plat": "findarepo",
+      "title": "sculta",
+      "url": "https://findarepo.com/repo/wrong-nebula/sculta",
+      "meta": "Trending 5 consecutive days, Dec 14-18, 2026"
+    }
+  ],
+  "try": {
+    "effort": "minutes",
+    "steps": [
+      "Run `npx sculta-3d` in your terminal - it downloads 1.7 MB and starts the engine",
+      "Try a simple part: `sculta new bracket --width 40 --holes 5 --export stl`",
+      "Open the exported STL in your slicer (Cura, PrusaSlicer) or in an online viewer like [ViewSTL](https://www.viewstl.com)"
+    ],
+    "paste": "/skillspector https://github.com/wrong-nebula/sculta\nnpx sculta-3d"
+  },
+  "footprint": {
+    "disk": "1.7 MB total (npm package). No additional models or data files.",
+    "memory": "Minimal - pure Rust engine, no GPU required. Renders in about 4ms.",
+    "runs_on": "Mac, Windows, Linux. Needs Node.js for npx. Has an MCP server for Claude Code and other AI agents. GPL-3.0 license.",
+    "source": {
+      "title": "GitHub: wrong-nebula/sculta README",
+      "url": "https://github.com/wrong-nebula/sculta"
+    }
+  },
+  "verdict": {
+    "best_for": [
+      "Anyone with a 3D printer who wants to describe parts in English instead of learning CAD software",
+      "Developers building agents that need to create 3D models as part of a workflow (via the MCP server)"
+    ],
+    "skip_if": [
+      "You need organic shapes (characters, sculptures) - Sculta builds mechanical parts with flat faces, holes, and fillets",
+      "You already know Fusion 360 or SolidWorks and prefer their precision controls",
+      "You need production-grade tolerances - this is 16 days old with no manufacturing validation"
+    ],
+    "alternatives": [
+      {
+        "name": "OpenSCAD",
+        "url": "https://openscad.org",
+        "line": "The original code-to-3D tool - more mature but requires learning its programming language"
+      },
+      {
+        "name": "FreeCAD",
+        "url": "https://www.freecad.org",
+        "line": "Full open-source CAD software - much more powerful but much steeper learning curve"
+      }
+    ]
+  },
+  "watch": [
+    "**16 days old.** The command set is growing fast - parts that work today may render differently next week.",
+    "**Mechanical parts only.** Sculta builds parametric shapes (extrusions, bores, fillets) - it won't model a character or an organic form.",
+    "**GPL-3.0 license.** If you modify Sculta and distribute it, you must share your changes under the same license.",
+    "**No GUI yet.** Everything is command-line and text-based. If you want to click and drag, use a traditional CAD tool."
+  ],
+  "sources": [
+    {"title": "GitHub: wrong-nebula/sculta", "url": "https://github.com/wrong-nebula/sculta", "date": "2026-12-18"},
+    {"title": "npm: sculta-3d", "url": "https://www.npmjs.com/package/sculta-3d", "date": "2026-12-18"},
+    {"title": "Trendshift", "url": "https://trendshift.io/repositories/wrong-nebula/sculta", "date": "2026-12-18"},
+    {"title": "findarepo", "url": "https://findarepo.com/repo/wrong-nebula/sculta", "date": "2026-12-18"}
+  ]
+}

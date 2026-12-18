@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ponytail: A ruleset that teaches AI coding agents to write less code - check if it exists first, use what the browser already does. | Repo Radar</title>
+<meta name="description" content="Add Ponytail to your coding agent and it checks for existing code, reaches for browser features and standard libraries before writing anything new - one team measured 15% less code and 10% lower cost.">
+<meta property="og:title" content="Ponytail: A ruleset that teaches AI coding agents to write less code - check if it exists first, use what the browser already does. | Repo Radar">
+<meta property="og:description" content="Add Ponytail to your coding agent and it checks for existing code, reaches for browser features and standard libraries before writing anything new - one team measured 15% less code and 10% lower cost.">
+<meta property="og:image" content="https://repo-radar-weekly.vercel.app/assets/shots/ponytail-beforeafter.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='6' y='10' width='40' height='40' rx='3' fill='%23f7e38a' transform='rotate(-6 26 30)'/%3E%3Crect x='20' y='16' width='38' height='38' rx='3' fill='%23bfe8c9' transform='rotate(5 39 35)'/%3E%3Cpath d='M18 36c8-2 16-2 26 0' stroke='%232f3350' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;1,400&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Shantell+Sans:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="../../assets/radar.css">
+<script src="../../assets/radar.js" defer></script>
+</head>
+<body>
+<div class="wrap"><header class="topbar">
+  <a class="brand" href="../../index.html">Repo <span>Radar</span></a>
+  <nav aria-label="Site"><a href="../../index.html">This week's 10</a><a href="../../index.html#categories">Categories</a><a href="../../archive.html">Archive</a><a href="../../lookup.html">Look up a repo</a></nav>
+</header><p class="crumb">Edition 019 &middot; Week of December 18, 2026</p></div>
+<main class="wrap">
+<section class="answer" aria-labelledby="name">
+  <div>
+    <div class="kicker"><span class="rank-tag">#6 this week</span><span class="repo-id">DietrichGebert/ponytail</span></div>
+    <h1 id="name">Ponytail</h1>
+    <p class="tagline">A ruleset that teaches AI coding agents to write less code - check if it exists first, use what the browser already does.</p>
+    <p class="sentence">Add Ponytail to your coding agent and it checks for existing code, reaches for browser features and standard libraries before writing anything new - one team measured 15% less code and 10% lower cost.</p>
+    <div class="chips">
+      <span class="chip fit-you"><span class="dot" aria-hidden="true"></span>Use it yourself</span>
+      
+      
+    </div>
+    <div class="actions"><a class="btn primary" href="https://ponytail.dev" rel="noopener">Visit the website <span class="arrow" aria-hidden="true">&#8599;</span></a><a class="btn quiet" href="https://github.com/DietrichGebert/ponytail" rel="noopener">GitHub</a></div>
+  </div>
+  <figure class="pinned">
+    <img src="../../assets/shots/ponytail-beforeafter.png" alt="Before and after comparison: without Ponytail, an AI writes 335 lines importing calendar libraries; with Ponytail 5, it writes 10 lines using the browser's built-in date picker." width="1760" height="1408" loading="eager">
+    <figcaption>The same request - 'add a date picker' - produces 335 lines without Ponytail and 10 lines with it.</figcaption>
+  </figure>
+</section>
+<div class="vitals" aria-label="At a glance">
+  <div class="vital"><span class="v-label">Popularity</span><span class="v-big">216K</span><span class="v-note">GitHub stars, <b>+23.3K stars this month, 215.8K total. Still climbing after 6 months.</b></span></div>
+  <div class="vital"><span class="v-label">Buzz</span><span class="v-big">3</span><span class="v-note">independent write-ups and threads we found. <a href="#who">See them</a></span></div>
+  <div class="vital"><span class="v-label">Effort to try</span><span class="v-big" style="font-size:1.25rem">5 minutes</span><div class="meter" aria-hidden="true"><i class="on"></i><i class=""></i><i class=""></i></div></div>
+  <div class="vital safe"><span class="v-label">Safety check</span><span class="v-big">Passed</span><span class="v-note">Checked Dec 18: no open security issues</span></div>
+</div>
+<section class="q" id="how" aria-labelledby="how-h"><header><span class="q-num">1</span><h2 id="how-h">How does it work?</h2></header><div class="board"><div class="headline"><div class="note problem"><span class="role">Your problem</span><p class="say">AI coding agents write new code for everything, even when the answer already exists in your project or in the browser itself.</p></div></div>
+<div class="flow"><div class="note trigger"><span class="role">When it kicks in</span><p class="say">You install Ponytail as a skill or ruleset in your coding agent (Claude Code, Cursor, Copilot, etc.).</p><p class="eg">/skillspector https://github.com/DietrichGebert/ponytail, then install</p></div><div class="note input"><span class="role">You give it</span><p class="say">Your normal coding requests - Ponytail runs in the background and changes how the agent approaches them.</p><p class="eg">'Add a date picker to the frontend' or 'Build a notification system'</p></div><div class="note does"><span class="role">It does</span><p class="say">Before writing anything, the agent checks if the answer already exists - in your code, in the standard library, or in the browser.</p><ol class="steps-in"><li>Checks your existing codebase for components or functions that already do what you asked</li><li>Looks at browser built-ins and standard libraries before reaching for a third-party package</li><li>Writes only the code that doesn't exist yet - minimum lines, maximum reuse</li></ol></div><div class="note result"><span class="role">You get</span><p class="say">Less generated code, fewer new add-on packages, and lower AI costs.</p><ul class="outputs"><li><b>Shorter, simpler code</b><span>A date picker in 10 lines using the browser's native input instead of 335 lines with a calendar library</span></li><li><b>A local dashboard showing savings</b><span>See how many tokens and dollars Ponytail saved across your coding sessions</span></li></ul></div></div>
+</div>
+<p class="legend" aria-hidden="true"><span class="l-problem">the problem</span><span class="l-how">how it works</span><span class="l-result">what you get</span><span class="l-watch">watch out</span></p></section>
+<section class="q" id="changes" aria-labelledby="changes-h"><header><span class="q-num">2</span><h2 id="changes-h">What changes for me?</h2></header><div class="ba">
+  <div class="before"><h3>Without it</h3><ul><li>AI agents import new libraries for things the browser already does - date pickers, form validation, scroll handling</li><li>Every new add-on package adds weight, security surface, and maintenance cost to your project</li></ul></div>
+  <div class="after"><h3>With it</h3><ul><li>The agent reaches for existing code and browser features first - new code is a last resort</li><li>A local dashboard tracks how much code and cost the approach saved you</li></ul></div>
+</div></section>
+<section class="q" id="try" aria-labelledby="try-h"><header><span class="q-num">3</span><h2 id="try-h">How hard is it to try?</h2></header><div class="try">
+  <div class="effort">
+    <h3 style="font-size:1.125rem">Effort</h3>
+    <div class="levels" role="img" aria-label="Effort: 5 minutes"><span class="on">5 minutes</span><span class="">About an hour</span><span class="">Needs a developer</span></div>
+    <ol class="steps"><li>In Claude Code, run <code>/skillspector https://github.com/DietrichGebert/ponytail</code> and install the skill</li><li>Ask your agent to build something it would normally reach for a library to do (a date picker, a carousel, form validation)</li><li>Compare the output to what you'd get without Ponytail - check the local dashboard at ponytail.dev/dash for savings</li></ol>
+  </div>
+  <div class="try-side">
+    <div class="footprint"><h3>What it takes on your computer</h3><dl>
+    <div><dt>Space on disk</dt><dd>Minimal - it's a prompt ruleset, not a binary. The skill file is a few KB.</dd></div>
+    <div><dt>Memory while it runs</dt><dd>No additional memory - runs inside your existing coding agent</dd></div>
+    <div><dt>Runs on</dt><dd>Any coding agent that supports skills or rulesets: Claude Code, Cursor, Copilot, Windsurf, Kiro, and others listed in the README. MIT license.</dd></div>
+  </dl><a class="src" href="https://github.com/DietrichGebert/ponytail" rel="noopener">Source: GitHub: DietrichGebert/ponytail README</a></div>
+    <div class="paste">
+      <p>Paste this into Claude Code. It runs your safety scan first, then a 10-minute test.</p>
+      <pre id="paste-ponytail">/skillspector https://github.com/DietrichGebert/ponytail
+install the ponytail skill</pre>
+      <button class="copy" type="button" data-copy="paste-ponytail">Copy the prompt</button>
+    </div>
+  </div>
+</div></section>
+<section class="q" id="should" aria-labelledby="should-h"><header><span class="q-num">4</span><h2 id="should-h">Should I?</h2></header><div class="should">
+  <div class="yes"><h3>Great if you...</h3><ul><li>Anyone using AI coding agents who wants them to write less, simpler code</li><li>Teams watching AI token costs who want a quick win without changing their workflow</li><li>Projects that already have a component library the AI agent keeps ignoring</li></ul></div>
+  <div class="no"><h3>Skip it if...</h3><ul><li>You're not using an AI coding agent yet - Ponytail has nothing to modify</li><li>You prefer full control over your agent's prompts and don't want a third-party ruleset</li></ul></div>
+</div>
+<div class="alts"><h3>Instead, you could look at</h3><ul><li><a href="https://docs.anthropic.com/en/docs/claude-code/memory" rel="noopener"><b>CLAUDE.md rules</b></a><span>Write your own coding rules in CLAUDE.md - more work but fully customized to your project</span></li><li><a href="https://cursor.sh" rel="noopener"><b>Cursor Rules</b></a><span>Cursor's built-in rules system - similar concept but locked to one editor</span></li></ul></div></section>
+<section class="q" id="safe" aria-labelledby="safe-h"><header><span class="q-num">5</span><h2 id="safe-h">Is it safe?</h2></header><div class="safety">
+  <div>
+    <span class="stamp pass">PASSED</span>
+    <ul class="checks">
+      <li><div><b>Security advisories: 0</b><span><a href="https://github.com/DietrichGebert/ponytail/security/advisories" rel="noopener">GitHub's advisory list</a>, checked Dec 18</span></div></li>
+      <li><div><b>Searches for CVEs, vulnerabilities, malware and scams</b><span>10 results read, including the national CVE database: nothing found</span></div></li>
+      <li class=""><div><b>Are the stars earned?</b><span>216K stars, 141 contributors, 396 commits</span></div></li>
+    </ul>
+    <p class="lede" style="margin:var(--s-4) 0 0">Issue #199 flags a caret range on @modelcontextprotocol/sdk (^1.19.0); fresh installs resolve to the patched 1.26+. Issue #735 is about a trojanized clone by another account, not this repo.</p>
+  </div>
+  <div><h3 style="font-size:1.125rem;margin-bottom:var(--s-3)">Watch out for</h3><ul class="watch"><li><b>Independent results are smaller than the author's claims.</b> JetBrains measured -15% code and -10.3% cost; the author claims -53% and -26%. Real savings exist but expect the smaller numbers.</li><li><b>TrojanPony malware copies.</b> Fake packages impersonating Ponytail have appeared on npm and PyPI. Only install from the real GitHub repo (DietrichGebert/ponytail) or via /skillspector - never from a package manager search.</li><li><b>A ruleset, not magic.</b> Ponytail changes how the AI approaches problems but can't prevent every unnecessary dependency - results depend on the model and the task.</li><li><b>MIT license.</b> Fully open, no restrictions.</li></ul></div>
+</div></section>
+<section class="q" id="who" aria-labelledby="who-h"><header><span class="q-num">6</span><h2 id="who-h">Who's using it, and for what?</h2></header><p class="lede">Ponytail is 6 months old with 215K stars. Independent test results exist but vary - the author's claims are larger than outside measurements.</p><ol class="uses">
+  <li class="use"><span class="who-mark long" aria-hidden="true">-15% code, -10.3% cost</span><div><h3>JetBrains (independent test)</h3><p>Tested Ponytail on 200 coding tasks across 5 AI models</p><p class="result">Measured 15% less generated code and 10.3% lower token cost - meaningful but smaller than the author's claim of 53% less code and 26% lower cost</p><a class="src" href="https://blog.jetbrains.com/ai/2026/11/agent-skill-benchmarks/" rel="noopener">JetBrains AI Agent Skill Benchmarks, Nov 18</a></div></li>
+  <li class="use"><span class="who-mark long" aria-hidden="true">252K views</span><div><h3>THE AI WAY (YouTube)</h3><p>Demonstrated Ponytail 5 on a React project</p><p class="result">Showed the before/after difference on a date picker task (335 lines vs 10 lines) and the local savings dashboard</p><a class="src" href="https://www.youtube.com/watch?v=abiyz0XiLVs" rel="noopener">Ponytail 5 demo, Dec 10</a></div></li></ol>
+<div class="talk"><h3>Who's talking about it</h3>
+  <ul class="wall"><li class=""><span class="plat">JetBrains Blog</span><a href="https://blog.jetbrains.com/ai/2026/11/agent-skill-benchmarks/" rel="noopener">AI Agent Skill Benchmarks</a><span class="meta">Nov 18, 2026 - independent test of coding agent skills including Ponytail</span></li><li class=""><span class="plat">YouTube</span><a href="https://www.youtube.com/watch?v=abiyz0XiLVs" rel="noopener">Ponytail 5 demo - THE AI WAY</a><span class="meta">Dec 10, 2026 - 252K views</span></li><li class=""><span class="plat">GitHub Trending</span><a href="https://github.com/trending" rel="noopener">DietrichGebert/ponytail</a><span class="meta">Weekly and monthly trending</span></li></ul>
+  <div class="trending"><span class="chip">GitHub Trending: weekly and monthly</span><span class="chip">skills.sh: hot list</span></div>
+</div></section>
+<section class="sources" aria-labelledby="src-h"><h2 id="src-h">Sources</h2><ol><li><a href="https://github.com/DietrichGebert/ponytail" rel="noopener">GitHub: DietrichGebert/ponytail</a>, Dec 18</li><li><a href="https://ponytail.dev" rel="noopener">ponytail.dev</a>, Dec 18</li><li><a href="https://blog.jetbrains.com/ai/2026/11/agent-skill-benchmarks/" rel="noopener">JetBrains AI Agent Skill Benchmarks</a>, Nov 18</li><li><a href="https://www.youtube.com/watch?v=abiyz0XiLVs" rel="noopener">THE AI WAY YouTube demo</a>, Dec 10</li><li><a href="https://skills.sh/p/ponytail" rel="noopener">skills.sh: ponytail</a>, Dec 18</li></ol></section>
+<footer class="site-foot"><span>Repo Radar &middot; Edition 019 &middot; December 18, 2026</span><a href="./">&larr; Back to this week's 10</a></footer>
+</main>
+</body>
+</html>

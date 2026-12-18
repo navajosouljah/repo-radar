@@ -1,0 +1,159 @@
+{
+  "repo": "saadkamal/opensky",
+  "name": "OpenSky",
+  "tagline": "A free desktop app that lets you talk to AI and have it do things on your computer.",
+  "sentence": "Open OpenSky, speak or type a request, and it drives your browser, finds products, fills out forms - across Mac, Windows and Linux.",
+  "fit": "you",
+  "links": {
+    "website": "https://saadkamal.github.io/opensky/",
+    "docs": "https://github.com/saadkamal/opensky#readme"
+  },
+  "visual": {
+    "src": "assets/shots/opensky-demo.jpg",
+    "width": 1440,
+    "height": 810,
+    "alt": "OpenSky floating window over a JB Hi-Fi product page, listening for a voice command while the user shops for a Fujifilm Instax camera.",
+    "caption": "OpenSky listens while you browse - ask it to compare prices, add to cart, or find a better deal."
+  },
+  "board": [
+    {
+      "role": "problem",
+      "say": "Talking to AI is one thing, but getting it to actually do something on your computer still means copying and pasting."
+    },
+    {
+      "role": "trigger",
+      "say": "You type or speak a command in the floating OpenSky window.",
+      "eg": "'Find the cheapest Instax camera on this site'"
+    },
+    {
+      "role": "input",
+      "say": "A voice command or text prompt, plus whatever's on your screen.",
+      "eg": "'Compare this product with the one I looked at yesterday'"
+    },
+    {
+      "role": "does",
+      "say": "OpenSky sends your request to the AI model you chose and executes the actions on your machine.",
+      "steps": [
+        "Captures your screen or active window to understand context",
+        "Sends your request plus the screen context to your chosen AI (ChatGPT, Gemini, OpenRouter, or local Ollama)",
+        "The AI plans the steps and OpenSky executes them - clicking, scrolling, typing in your apps"
+      ]
+    },
+    {
+      "role": "result",
+      "say": "Tasks completed on your computer without you touching the mouse.",
+      "outputs": [
+        {
+          "what": "Actions executed in your apps",
+          "eg": "Products compared, forms filled, files organized - done in the app you were already using"
+        },
+        {
+          "what": "Voice and text responses",
+          "eg": "OpenSky reads back prices, summarizes pages, or answers questions about what's on screen"
+        }
+      ]
+    }
+  ],
+  "before": [
+    "Using AI means switching to a chat window, typing a question, and copying the answer back to where you need it",
+    "Voice assistants like Siri and Alexa handle simple queries but can't navigate websites or fill forms for you"
+  ],
+  "after": [
+    "A floating window stays on top of whatever you're doing - speak or type, and it acts directly in your apps",
+    "Works across Mac, Windows and Linux with your choice of AI provider, including free local models through Ollama"
+  ],
+  "uses_note": "OpenSky is 4 days old. Hacker News discussion is active but independent case studies haven't appeared yet.",
+  "uses": [
+    {
+      "who": "Hacker News community",
+      "what": "Discussed OpenSky's launch and architecture",
+      "result": "600 points on the front page, with discussion around Electron overhead, privacy of screen capture, and comparison to commercial alternatives",
+      "stat": "600 pts",
+      "source": {
+        "title": "Show HN: OpenSky",
+        "url": "https://news.ycombinator.com/item?id=50920909",
+        "date": "2026-12-16"
+      }
+    }
+  ],
+  "pulse": {
+    "gain": "5.3K stars in 4 days since launch.",
+    "history": [
+      ["2026-12-18", 5338]
+    ]
+  },
+  "coverage": [
+    {
+      "plat": "Hacker News",
+      "title": "Show HN: OpenSky",
+      "url": "https://news.ycombinator.com/item?id=50920909",
+      "meta": "600 points - Dec 16, 2026"
+    },
+    {
+      "plat": "YouTube",
+      "title": "OpenSky demo - Samin Yasar",
+      "url": "https://www.youtube.com/watch?v=NjYIQEp_hS8",
+      "meta": "Dec 16, 2026 - 221K views (covers multiple tools)"
+    },
+    {
+      "plat": "findarepo",
+      "title": "opensky",
+      "url": "https://findarepo.com/repo/saadkamal/opensky",
+      "meta": "Trending Dec 16-17, 2026"
+    }
+  ],
+  "try": {
+    "effort": "minutes",
+    "steps": [
+      "[Download OpenSky](https://saadkamal.github.io/opensky/) for Mac, Windows, or Linux",
+      "Launch the app, pick your AI provider (ChatGPT, Gemini, OpenRouter, or Ollama for local), and add your API key",
+      "Open any website, press the [voice button](https://github.com/saadkamal/opensky#usage), and ask OpenSky to do something on the page"
+    ],
+    "paste": "/skillspector https://github.com/saadkamal/opensky"
+  },
+  "footprint": {
+    "disk": "About 150 MB installed (Electron app)",
+    "memory": "No data found for runtime memory",
+    "runs_on": "Mac, Windows, Linux. Electron-based. Needs an API key for ChatGPT, Gemini, or OpenRouter - or free with local Ollama models.",
+    "source": {
+      "title": "GitHub: saadkamal/opensky README",
+      "url": "https://github.com/saadkamal/opensky"
+    }
+  },
+  "verdict": {
+    "best_for": [
+      "Anyone who wants a free, cross-platform voice assistant that actually interacts with their apps",
+      "People who want to use local AI models (Ollama) for privacy instead of sending data to the cloud"
+    ],
+    "skip_if": [
+      "You want something battle-tested - this is 4 days old",
+      "Electron apps bother you - it ships as a full browser-based desktop app",
+      "You only need Mac - Freefall's screen agent is more specialized for macOS"
+    ],
+    "alternatives": [
+      {
+        "name": "Freefall",
+        "repo": "walidboulanouar/freefall",
+        "url": "https://github.com/walidboulanouar/freefall",
+        "line": "Mac-only voice agent focused on screen control - more precise mouse/keyboard automation"
+      },
+      {
+        "name": "OpenAI Skydive",
+        "url": "https://openai.com",
+        "line": "OpenAI's commercial screen agent - polished but closed-source and paid"
+      }
+    ]
+  },
+  "watch": [
+    "**4 days old.** Launched December 14 and moving fast. Expect breaking changes and missing features.",
+    "**Screen capture raises privacy questions.** OpenSky reads your screen to understand context - Hacker News commenters flagged this for sensitive content.",
+    "**Electron overhead.** It's a full Chromium-based app, so memory use is higher than a native tool.",
+    "**Bring your own API key.** Free only with local Ollama models - commercial providers charge per use."
+  ],
+  "sources": [
+    {"title": "GitHub: saadkamal/opensky", "url": "https://github.com/saadkamal/opensky", "date": "2026-12-18"},
+    {"title": "OpenSky website", "url": "https://saadkamal.github.io/opensky/", "date": "2026-12-18"},
+    {"title": "Hacker News: Show HN", "url": "https://news.ycombinator.com/item?id=50920909", "date": "2026-12-16"},
+    {"title": "findarepo", "url": "https://findarepo.com/repo/saadkamal/opensky", "date": "2026-12-18"}
+  ]
+}

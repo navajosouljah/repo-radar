@@ -1,0 +1,152 @@
+{
+  "repo": "cloudflare/security-audit-skill",
+  "name": "Security Audit Skill",
+  "tagline": "Cloudflare's security auditor for AI coding agents - it scans your codebase and writes a verified vulnerability report.",
+  "sentence": "Install the skill, say 'audit this project for security issues', and it runs a multi-phase scan that finds vulnerabilities, verifies each one, and writes a report with severity, proof, and fix suggestions.",
+  "fit": "you",
+  "links": {
+    "docs": "https://github.com/cloudflare/security-audit-skill#readme"
+  },
+  "board": [
+    {
+      "role": "problem",
+      "say": "Security audits are expensive and slow - hiring a firm costs thousands and takes weeks, and running a scanner alone produces noisy reports full of false positives."
+    },
+    {
+      "role": "trigger",
+      "say": "You ask your coding agent to audit the project - the skill runs automatically.",
+      "eg": "'Audit this project for security vulnerabilities'"
+    },
+    {
+      "role": "input",
+      "say": "Your codebase - the skill reads the files your coding agent can see.",
+      "eg": "A web app, an API server, a CLI tool - any code project"
+    },
+    {
+      "role": "does",
+      "say": "A multi-phase scan finds potential vulnerabilities, then verifies each one before reporting it.",
+      "steps": [
+        "Phase 1: scans the codebase for patterns that match known vulnerability types (injection, auth bypass, data exposure, etc.)",
+        "Phase 2: verifies each finding by tracing the data flow and checking whether it's actually exploitable",
+        "Phase 3: writes a structured report with severity, proof, and suggested fixes for each confirmed vulnerability"
+      ]
+    },
+    {
+      "role": "result",
+      "say": "A verified vulnerability report with actionable fixes - not a list of warnings.",
+      "outputs": [
+        {
+          "what": "Verified vulnerabilities with severity ratings",
+          "eg": "CRITICAL: SQL injection in /api/users - user input flows into query without sanitization"
+        },
+        {
+          "what": "Fix suggestions with code",
+          "eg": "Replace string concatenation with parameterized query: db.query('SELECT * FROM users WHERE id = ?', [userId])"
+        }
+      ]
+    }
+  ],
+  "before": [
+    "Security audits cost $5K to $50K and take weeks - most small teams skip them entirely",
+    "Free scanners produce hundreds of warnings, most of them false positives that waste time to triage"
+  ],
+  "after": [
+    "Run a security audit in minutes from your coding agent - no external firm, no procurement process",
+    "Each finding is verified before it's reported, so the report is actionable instead of noisy"
+  ],
+  "uses_note": "The skill is 6 months old with 88.7K stars. Community blind tests exist but independent audits comparing it to professional firms haven't been published.",
+  "uses": [
+    {
+      "who": "Corey Ganim (YouTube)",
+      "what": "Tested the security audit skill on a deliberately vulnerable web app",
+      "result": "Found 8 of 9 planted vulnerabilities and correctly identified severity for all 8. Called it 'the best free security audit I've run on a side project.'",
+      "stat": "8 of 9 found",
+      "source": {
+        "title": "Security Audit Skill test",
+        "url": "https://www.youtube.com/watch?v=Vp_4em-d7SE",
+        "date": "2026-12-10"
+      }
+    }
+  ],
+  "pulse": {
+    "gain": "+12.7K stars this month, 88.7K total. 4.5K gained this week.",
+    "history": [
+      ["2026-12-18", 88708]
+    ]
+  },
+  "coverage": [
+    {
+      "plat": "YouTube",
+      "title": "Security Audit Skill test - Corey Ganim",
+      "url": "https://www.youtube.com/watch?v=Vp_4em-d7SE",
+      "meta": "Dec 10, 2026 - 156K views"
+    },
+    {
+      "plat": "YouTube",
+      "title": "Top AI skills - THE AI WAY",
+      "url": "https://www.youtube.com/watch?v=abiyz0XiLVs",
+      "meta": "Dec 10, 2026 - 252K views (covers multiple skills)"
+    },
+    {
+      "plat": "GitHub Trending",
+      "title": "cloudflare/security-audit-skill",
+      "url": "https://github.com/trending",
+      "meta": "Weekly trending"
+    }
+  ],
+  "trending": [
+    "GitHub Trending: weekly"
+  ],
+  "try": {
+    "effort": "minutes",
+    "steps": [
+      "In Claude Code, run `/skillspector https://github.com/cloudflare/security-audit-skill` and install the skill",
+      "[Open any project](https://github.com/cloudflare/security-audit-skill#usage) and ask: 'Run a security audit on this codebase'",
+      "Review the report - each finding includes severity, the vulnerable code path, and a suggested fix"
+    ],
+    "paste": "/skillspector https://github.com/cloudflare/security-audit-skill\ninstall the security audit skill\nrun a security audit on this codebase"
+  },
+  "footprint": {
+    "disk": "Minimal - it's a skill (prompt instructions), not a binary",
+    "memory": "No additional memory - runs inside your coding agent's session",
+    "runs_on": "Any agent that supports skills: Claude Code, Cursor, and others. MIT license. Made by Cloudflare.",
+    "source": {
+      "title": "GitHub: cloudflare/security-audit-skill README",
+      "url": "https://github.com/cloudflare/security-audit-skill"
+    }
+  },
+  "verdict": {
+    "best_for": [
+      "Anyone shipping code who wants a quick security check before deploying - especially side projects and small teams that skip formal audits",
+      "Teams that want to catch the obvious vulnerabilities without hiring an external firm"
+    ],
+    "skip_if": [
+      "You need a certified security audit for compliance (SOC 2, HIPAA) - this doesn't replace a professional audit firm",
+      "Your project is too large for a single agent session to process"
+    ],
+    "alternatives": [
+      {
+        "name": "Semgrep",
+        "url": "https://semgrep.dev",
+        "line": "Static analysis scanner with custom rules - more configurable but requires setup and rule writing"
+      },
+      {
+        "name": "Snyk",
+        "url": "https://snyk.io",
+        "line": "Commercial security platform - dependency scanning, container security, and code analysis with CI integration"
+      }
+    ]
+  },
+  "watch": [
+    "**Not a replacement for a professional audit.** Community blind tests show median 90% precision, but that means 1 in 10 findings may be a false positive, and it can miss subtle vulnerabilities a human would catch.",
+    "**Agent context limits.** Very large codebases may not fit in a single agent session - the skill scans what the agent can see.",
+    "**Cloudflare-made, MIT-licensed.** Backed by a major company and fully open, but Cloudflare could change direction.",
+    "**No CI integration.** This runs interactively in your agent - it's not a CI/CD pipeline scanner yet."
+  ],
+  "sources": [
+    {"title": "GitHub: cloudflare/security-audit-skill", "url": "https://github.com/cloudflare/security-audit-skill", "date": "2026-12-18"},
+    {"title": "Corey Ganim YouTube test", "url": "https://www.youtube.com/watch?v=Vp_4em-d7SE", "date": "2026-12-10"},
+    {"title": "THE AI WAY YouTube", "url": "https://www.youtube.com/watch?v=abiyz0XiLVs", "date": "2026-12-10"},
+    {"title": "GitHub Trending", "url": "https://github.com/trending", "date": "2026-12-18"}
+  ]
+}

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OpenSky: A free desktop app that lets you talk to AI and have it do things on your computer. | Repo Radar</title>
+<meta name="description" content="Open OpenSky, speak or type a request, and it drives your browser, finds products, fills out forms - across Mac, Windows and Linux.">
+<meta property="og:title" content="OpenSky: A free desktop app that lets you talk to AI and have it do things on your computer. | Repo Radar">
+<meta property="og:description" content="Open OpenSky, speak or type a request, and it drives your browser, finds products, fills out forms - across Mac, Windows and Linux.">
+<meta property="og:image" content="https://repo-radar-weekly.vercel.app/assets/shots/opensky-demo.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='6' y='10' width='40' height='40' rx='3' fill='%23f7e38a' transform='rotate(-6 26 30)'/%3E%3Crect x='20' y='16' width='38' height='38' rx='3' fill='%23bfe8c9' transform='rotate(5 39 35)'/%3E%3Cpath d='M18 36c8-2 16-2 26 0' stroke='%232f3350' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;1,400&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Shantell+Sans:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="../../assets/radar.css">
+<script src="../../assets/radar.js" defer></script>
+</head>
+<body>
+<div class="wrap"><header class="topbar">
+  <a class="brand" href="../../index.html">Repo <span>Radar</span></a>
+  <nav aria-label="Site"><a href="../../index.html">This week's 10</a><a href="../../index.html#categories">Categories</a><a href="../../archive.html">Archive</a><a href="../../lookup.html">Look up a repo</a></nav>
+</header><p class="crumb">Edition 019 &middot; Week of December 18, 2026</p></div>
+<main class="wrap">
+<section class="answer" aria-labelledby="name">
+  <div>
+    <div class="kicker"><span class="rank-tag">#2 this week</span><span class="repo-id">saadkamal/opensky</span></div>
+    <h1 id="name">OpenSky</h1>
+    <p class="tagline">A free desktop app that lets you talk to AI and have it do things on your computer.</p>
+    <p class="sentence">Open OpenSky, speak or type a request, and it drives your browser, finds products, fills out forms - across Mac, Windows and Linux.</p>
+    <div class="chips">
+      <span class="chip fit-you"><span class="dot" aria-hidden="true"></span>Use it yourself</span>
+      
+      
+    </div>
+    <div class="actions"><a class="btn primary" href="https://saadkamal.github.io/opensky/" rel="noopener">Visit the website <span class="arrow" aria-hidden="true">&#8599;</span></a><a class="btn quiet" href="https://github.com/saadkamal/opensky" rel="noopener">GitHub</a></div>
+  </div>
+  <figure class="pinned">
+    <img src="../../assets/shots/opensky-demo.jpg" alt="OpenSky floating window over a JB Hi-Fi product page, listening for a voice command while the user shops for a Fujifilm Instax camera." width="1440" height="810" loading="eager">
+    <figcaption>OpenSky listens while you browse - ask it to compare prices, add to cart, or find a better deal.</figcaption>
+  </figure>
+</section>
+<div class="vitals" aria-label="At a glance">
+  <div class="vital"><span class="v-label">Popularity</span><span class="v-big">5.3K</span><span class="v-note">GitHub stars, <b>5.3K stars in 4 days since launch.</b></span></div>
+  <div class="vital"><span class="v-label">Buzz</span><span class="v-big">3</span><span class="v-note">independent write-ups and threads we found. Biggest: <b>600 points on Hacker News</b>. <a href="#who">See them</a></span></div>
+  <div class="vital"><span class="v-label">Effort to try</span><span class="v-big" style="font-size:1.25rem">5 minutes</span><div class="meter" aria-hidden="true"><i class="on"></i><i class=""></i><i class=""></i></div></div>
+  <div class="vital safe"><span class="v-label">Safety check</span><span class="v-big">Passed</span><span class="v-note">Checked Dec 18: no open security issues</span></div>
+</div>
+<section class="q" id="how" aria-labelledby="how-h"><header><span class="q-num">1</span><h2 id="how-h">How does it work?</h2></header><div class="board"><div class="headline"><div class="note problem"><span class="role">Your problem</span><p class="say">Talking to AI is one thing, but getting it to actually do something on your computer still means copying and pasting.</p></div></div>
+<div class="flow"><div class="note trigger"><span class="role">When it kicks in</span><p class="say">You type or speak a command in the floating OpenSky window.</p><p class="eg">'Find the cheapest Instax camera on this site'</p></div><div class="note input"><span class="role">You give it</span><p class="say">A voice command or text prompt, plus whatever's on your screen.</p><p class="eg">'Compare this product with the one I looked at yesterday'</p></div><div class="note does"><span class="role">It does</span><p class="say">OpenSky sends your request to the AI model you chose and executes the actions on your machine.</p><ol class="steps-in"><li>Captures your screen or active window to understand context</li><li>Sends your request plus the screen context to your chosen AI (ChatGPT, Gemini, OpenRouter, or local Ollama)</li><li>The AI plans the steps and OpenSky executes them - clicking, scrolling, typing in your apps</li></ol></div><div class="note result"><span class="role">You get</span><p class="say">Tasks completed on your computer without you touching the mouse.</p><ul class="outputs"><li><b>Actions executed in your apps</b><span>Products compared, forms filled, files organized - done in the app you were already using</span></li><li><b>Voice and text responses</b><span>OpenSky reads back prices, summarizes pages, or answers questions about what's on screen</span></li></ul></div></div>
+</div>
+<p class="legend" aria-hidden="true"><span class="l-problem">the problem</span><span class="l-how">how it works</span><span class="l-result">what you get</span><span class="l-watch">watch out</span></p></section>
+<section class="q" id="changes" aria-labelledby="changes-h"><header><span class="q-num">2</span><h2 id="changes-h">What changes for me?</h2></header><div class="ba">
+  <div class="before"><h3>Without it</h3><ul><li>Using AI means switching to a chat window, typing a question, and copying the answer back to where you need it</li><li>Voice assistants like Siri and Alexa handle simple queries but can't navigate websites or fill forms for you</li></ul></div>
+  <div class="after"><h3>With it</h3><ul><li>A floating window stays on top of whatever you're doing - speak or type, and it acts directly in your apps</li><li>Works across Mac, Windows and Linux with your choice of AI provider, including free local models through Ollama</li></ul></div>
+</div></section>
+<section class="q" id="try" aria-labelledby="try-h"><header><span class="q-num">3</span><h2 id="try-h">How hard is it to try?</h2></header><div class="try">
+  <div class="effort">
+    <h3 style="font-size:1.125rem">Effort</h3>
+    <div class="levels" role="img" aria-label="Effort: 5 minutes"><span class="on">5 minutes</span><span class="">About an hour</span><span class="">Needs a developer</span></div>
+    <ol class="steps"><li><a href="https://saadkamal.github.io/opensky/" rel="noopener">Download OpenSky</a> for Mac, Windows, or Linux</li><li>Launch the app, pick your AI provider (ChatGPT, Gemini, OpenRouter, or Ollama for local), and add your API key</li><li>Open any website, press the <a href="https://github.com/saadkamal/opensky#usage" rel="noopener">voice button</a>, and ask OpenSky to do something on the page</li></ol>
+  </div>
+  <div class="try-side">
+    <div class="footprint"><h3>What it takes on your computer</h3><dl>
+    <div><dt>Space on disk</dt><dd>About 150 MB installed (Electron app)</dd></div>
+    <div><dt>Memory while it runs</dt><dd>No data found for runtime memory</dd></div>
+    <div><dt>Runs on</dt><dd>Mac, Windows, Linux. Electron-based. Needs an API key for ChatGPT, Gemini, or OpenRouter - or free with local Ollama models.</dd></div>
+  </dl><a class="src" href="https://github.com/saadkamal/opensky" rel="noopener">Source: GitHub: saadkamal/opensky README</a></div>
+    <div class="paste">
+      <p>Paste this into Claude Code. It runs your safety scan first, then a 10-minute test.</p>
+      <pre id="paste-opensky">/skillspector https://github.com/saadkamal/opensky</pre>
+      <button class="copy" type="button" data-copy="paste-opensky">Copy the prompt</button>
+    </div>
+  </div>
+</div></section>
+<section class="q" id="should" aria-labelledby="should-h"><header><span class="q-num">4</span><h2 id="should-h">Should I?</h2></header><div class="should">
+  <div class="yes"><h3>Great if you...</h3><ul><li>Anyone who wants a free, cross-platform voice assistant that actually interacts with their apps</li><li>People who want to use local AI models (Ollama) for privacy instead of sending data to the cloud</li></ul></div>
+  <div class="no"><h3>Skip it if...</h3><ul><li>You want something battle-tested - this is 4 days old</li><li>Electron apps bother you - it ships as a full browser-based desktop app</li><li>You only need Mac - Freefall's screen agent is more specialized for macOS</li></ul></div>
+</div>
+<div class="alts"><h3>Instead, you could look at</h3><ul><li><a href="https://github.com/walidboulanouar/freefall" rel="noopener"><b>Freefall</b></a><span>Mac-only voice agent focused on screen control - more precise mouse/keyboard automation</span></li><li><a href="https://openai.com" rel="noopener"><b>OpenAI Skydive</b></a><span>OpenAI's commercial screen agent - polished but closed-source and paid</span></li></ul></div></section>
+<section class="q" id="safe" aria-labelledby="safe-h"><header><span class="q-num">5</span><h2 id="safe-h">Is it safe?</h2></header><div class="safety">
+  <div>
+    <span class="stamp pass">PASSED</span>
+    <ul class="checks">
+      <li><div><b>Security advisories: 0</b><span><a href="https://github.com/saadkamal/opensky/security/advisories" rel="noopener">GitHub's advisory list</a>, checked Dec 18</span></div></li>
+      <li><div><b>Searches for CVEs, vulnerabilities, malware and scams</b><span>12 results read, including the national CVE database: nothing found</span></div></li>
+      <li class=""><div><b>Are the stars earned?</b><span>5.3K stars, 33 contributors, 527 commits</span></div></li>
+    </ul>
+    
+  </div>
+  <div><h3 style="font-size:1.125rem;margin-bottom:var(--s-3)">Watch out for</h3><ul class="watch"><li><b>4 days old.</b> Launched December 14 and moving fast. Expect breaking changes and missing features.</li><li><b>Screen capture raises privacy questions.</b> OpenSky reads your screen to understand context - Hacker News commenters flagged this for sensitive content.</li><li><b>Electron overhead.</b> It's a full Chromium-based app, so memory use is higher than a native tool.</li><li><b>Bring your own API key.</b> Free only with local Ollama models - commercial providers charge per use.</li></ul></div>
+</div></section>
+<section class="q" id="who" aria-labelledby="who-h"><header><span class="q-num">6</span><h2 id="who-h">Who's using it, and for what?</h2></header><p class="lede">OpenSky is 4 days old. Hacker News discussion is active but independent case studies haven't appeared yet.</p><ol class="uses">
+  <li class="use"><span class="who-mark long" aria-hidden="true">600 pts</span><div><h3>Hacker News community</h3><p>Discussed OpenSky's launch and architecture</p><p class="result">600 points on the front page, with discussion around Electron overhead, privacy of screen capture, and comparison to commercial alternatives</p><a class="src" href="https://news.ycombinator.com/item?id=50920909" rel="noopener">Show HN: OpenSky, Dec 16</a></div></li></ol>
+<div class="talk"><h3>Who's talking about it</h3>
+  <ul class="wall"><li class=""><span class="plat">Hacker News</span><a href="https://news.ycombinator.com/item?id=50920909" rel="noopener">Show HN: OpenSky</a><span class="meta">600 points - Dec 16, 2026</span></li><li class=""><span class="plat">YouTube</span><a href="https://www.youtube.com/watch?v=NjYIQEp_hS8" rel="noopener">OpenSky demo - Samin Yasar</a><span class="meta">Dec 16, 2026 - 221K views (covers multiple tools)</span></li><li class=""><span class="plat">findarepo</span><a href="https://findarepo.com/repo/saadkamal/opensky" rel="noopener">opensky</a><span class="meta">Trending Dec 16-17, 2026</span></li></ul>
+  
+</div></section>
+<section class="sources" aria-labelledby="src-h"><h2 id="src-h">Sources</h2><ol><li><a href="https://github.com/saadkamal/opensky" rel="noopener">GitHub: saadkamal/opensky</a>, Dec 18</li><li><a href="https://saadkamal.github.io/opensky/" rel="noopener">OpenSky website</a>, Dec 18</li><li><a href="https://news.ycombinator.com/item?id=50920909" rel="noopener">Hacker News: Show HN</a>, Dec 16</li><li><a href="https://findarepo.com/repo/saadkamal/opensky" rel="noopener">findarepo</a>, Dec 18</li></ol></section>
+<footer class="site-foot"><span>Repo Radar &middot; Edition 019 &middot; December 18, 2026</span><a href="./">&larr; Back to this week's 10</a></footer>
+</main>
+</body>
+</html>

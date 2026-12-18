@@ -1,0 +1,174 @@
+{
+  "repo": "DietrichGebert/ponytail",
+  "name": "Ponytail",
+  "tagline": "A ruleset that teaches AI coding agents to write less code - check if it exists first, use what the browser already does.",
+  "sentence": "Add Ponytail to your coding agent and it checks for existing code, reaches for browser features and standard libraries before writing anything new - one team measured 15% less code and 10% lower cost.",
+  "fit": "you",
+  "links": {
+    "website": "https://ponytail.dev",
+    "docs": "https://github.com/DietrichGebert/ponytail#readme"
+  },
+  "visual": {
+    "src": "assets/shots/ponytail-beforeafter.png",
+    "width": 1760,
+    "height": 1408,
+    "alt": "Before and after comparison: without Ponytail, an AI writes 335 lines importing calendar libraries; with Ponytail 5, it writes 10 lines using the browser's built-in date picker.",
+    "caption": "The same request - 'add a date picker' - produces 335 lines without Ponytail and 10 lines with it."
+  },
+  "board": [
+    {
+      "role": "problem",
+      "say": "AI coding agents write new code for everything, even when the answer already exists in your project or in the browser itself."
+    },
+    {
+      "role": "trigger",
+      "say": "You install Ponytail as a skill or ruleset in your coding agent (Claude Code, Cursor, Copilot, etc.).",
+      "eg": "/skillspector https://github.com/DietrichGebert/ponytail, then install"
+    },
+    {
+      "role": "input",
+      "say": "Your normal coding requests - Ponytail runs in the background and changes how the agent approaches them.",
+      "eg": "'Add a date picker to the frontend' or 'Build a notification system'"
+    },
+    {
+      "role": "does",
+      "say": "Before writing anything, the agent checks if the answer already exists - in your code, in the standard library, or in the browser.",
+      "steps": [
+        "Checks your existing codebase for components or functions that already do what you asked",
+        "Looks at browser built-ins and standard libraries before reaching for a third-party package",
+        "Writes only the code that doesn't exist yet - minimum lines, maximum reuse"
+      ]
+    },
+    {
+      "role": "result",
+      "say": "Less generated code, fewer new add-on packages, and lower AI costs.",
+      "outputs": [
+        {
+          "what": "Shorter, simpler code",
+          "eg": "A date picker in 10 lines using the browser's native input instead of 335 lines with a calendar library"
+        },
+        {
+          "what": "A local dashboard showing savings",
+          "eg": "See how many tokens and dollars Ponytail saved across your coding sessions"
+        }
+      ]
+    }
+  ],
+  "before": [
+    "AI agents import new libraries for things the browser already does - date pickers, form validation, scroll handling",
+    "Every new add-on package adds weight, security surface, and maintenance cost to your project"
+  ],
+  "after": [
+    "The agent reaches for existing code and browser features first - new code is a last resort",
+    "A local dashboard tracks how much code and cost the approach saved you"
+  ],
+  "uses_note": "Ponytail is 6 months old with 215K stars. Independent test results exist but vary - the author's claims are larger than outside measurements.",
+  "uses": [
+    {
+      "who": "JetBrains (independent test)",
+      "what": "Tested Ponytail on 200 coding tasks across 5 AI models",
+      "result": "Measured 15% less generated code and 10.3% lower token cost - meaningful but smaller than the author's claim of 53% less code and 26% lower cost",
+      "stat": "-15% code, -10.3% cost",
+      "source": {
+        "title": "JetBrains AI Agent Skill Benchmarks",
+        "url": "https://blog.jetbrains.com/ai/2026/11/agent-skill-benchmarks/",
+        "date": "2026-11-18"
+      }
+    },
+    {
+      "who": "THE AI WAY (YouTube)",
+      "what": "Demonstrated Ponytail 5 on a React project",
+      "result": "Showed the before/after difference on a date picker task (335 lines vs 10 lines) and the local savings dashboard",
+      "stat": "252K views",
+      "source": {
+        "title": "Ponytail 5 demo",
+        "url": "https://www.youtube.com/watch?v=abiyz0XiLVs",
+        "date": "2026-12-10"
+      }
+    }
+  ],
+  "pulse": {
+    "gain": "+23.3K stars this month, 215.8K total. Still climbing after 6 months.",
+    "history": [
+      ["2026-12-18", 215782]
+    ]
+  },
+  "coverage": [
+    {
+      "plat": "JetBrains Blog",
+      "title": "AI Agent Skill Benchmarks",
+      "url": "https://blog.jetbrains.com/ai/2026/11/agent-skill-benchmarks/",
+      "meta": "Nov 18, 2026 - independent test of coding agent skills including Ponytail"
+    },
+    {
+      "plat": "YouTube",
+      "title": "Ponytail 5 demo - THE AI WAY",
+      "url": "https://www.youtube.com/watch?v=abiyz0XiLVs",
+      "meta": "Dec 10, 2026 - 252K views"
+    },
+    {
+      "plat": "GitHub Trending",
+      "title": "DietrichGebert/ponytail",
+      "url": "https://github.com/trending",
+      "meta": "Weekly and monthly trending"
+    }
+  ],
+  "trending": [
+    "GitHub Trending: weekly and monthly",
+    "skills.sh: hot list"
+  ],
+  "try": {
+    "effort": "minutes",
+    "steps": [
+      "In Claude Code, run `/skillspector https://github.com/DietrichGebert/ponytail` and install the skill",
+      "Ask your agent to build something it would normally reach for a library to do (a date picker, a carousel, form validation)",
+      "Compare the output to what you'd get without Ponytail - check the local dashboard at ponytail.dev/dash for savings"
+    ],
+    "paste": "/skillspector https://github.com/DietrichGebert/ponytail\ninstall the ponytail skill"
+  },
+  "footprint": {
+    "disk": "Minimal - it's a prompt ruleset, not a binary. The skill file is a few KB.",
+    "memory": "No additional memory - runs inside your existing coding agent",
+    "runs_on": "Any coding agent that supports skills or rulesets: Claude Code, Cursor, Copilot, Windsurf, Kiro, and others listed in the README. MIT license.",
+    "source": {
+      "title": "GitHub: DietrichGebert/ponytail README",
+      "url": "https://github.com/DietrichGebert/ponytail"
+    }
+  },
+  "verdict": {
+    "best_for": [
+      "Anyone using AI coding agents who wants them to write less, simpler code",
+      "Teams watching AI token costs who want a quick win without changing their workflow",
+      "Projects that already have a component library the AI agent keeps ignoring"
+    ],
+    "skip_if": [
+      "You're not using an AI coding agent yet - Ponytail has nothing to modify",
+      "You prefer full control over your agent's prompts and don't want a third-party ruleset"
+    ],
+    "alternatives": [
+      {
+        "name": "CLAUDE.md rules",
+        "url": "https://docs.anthropic.com/en/docs/claude-code/memory",
+        "line": "Write your own coding rules in CLAUDE.md - more work but fully customized to your project"
+      },
+      {
+        "name": "Cursor Rules",
+        "url": "https://cursor.sh",
+        "line": "Cursor's built-in rules system - similar concept but locked to one editor"
+      }
+    ]
+  },
+  "watch": [
+    "**Independent results are smaller than the author's claims.** JetBrains measured -15% code and -10.3% cost; the author claims -53% and -26%. Real savings exist but expect the smaller numbers.",
+    "**TrojanPony malware copies.** Fake packages impersonating Ponytail have appeared on npm and PyPI. Only install from the real GitHub repo (DietrichGebert/ponytail) or via /skillspector - never from a package manager search.",
+    "**A ruleset, not magic.** Ponytail changes how the AI approaches problems but can't prevent every unnecessary dependency - results depend on the model and the task.",
+    "**MIT license.** Fully open, no restrictions."
+  ],
+  "sources": [
+    {"title": "GitHub: DietrichGebert/ponytail", "url": "https://github.com/DietrichGebert/ponytail", "date": "2026-12-18"},
+    {"title": "ponytail.dev", "url": "https://ponytail.dev", "date": "2026-12-18"},
+    {"title": "JetBrains AI Agent Skill Benchmarks", "url": "https://blog.jetbrains.com/ai/2026/11/agent-skill-benchmarks/", "date": "2026-11-18"},
+    {"title": "THE AI WAY YouTube demo", "url": "https://www.youtube.com/watch?v=abiyz0XiLVs", "date": "2026-12-10"},
+    {"title": "skills.sh: ponytail", "url": "https://skills.sh/p/ponytail", "date": "2026-12-18"}
+  ]
+}

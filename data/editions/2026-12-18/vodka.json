@@ -1,0 +1,131 @@
+{
+  "repo": "skuza-oss/vodka",
+  "name": "Vodka",
+  "tagline": "A compatibility layer that runs Xbox Series games on a Windows PC - translation, not emulation.",
+  "sentence": "Point Vodka at your Xbox game library, and it translates Xbox system calls to Windows on the fly so your console games run on your desktop with DLSS, FSR, and HDR support.",
+  "fit": "you",
+  "links": {
+    "docs": "https://github.com/skuza-oss/vodka#readme"
+  },
+  "board": [
+    {
+      "role": "problem",
+      "say": "Xbox Series games don't run on PC, and emulators are slow because they simulate the whole console instead of translating calls."
+    },
+    {
+      "role": "trigger",
+      "say": "You launch the Vodka app on your Windows PC and select an Xbox game from your library.",
+      "eg": "Pick a game from your Xbox library in the Vodka launcher"
+    },
+    {
+      "role": "input",
+      "say": "An Xbox Series game file and your PC's graphics card.",
+      "eg": "An Xbox game disc image or digital purchase, plus an RTX 3060 or RX 6600 XT with 8GB of video memory"
+    },
+    {
+      "role": "does",
+      "say": "Vodka translates Xbox system calls to their Windows equivalents in real time, like a live interpreter between two languages.",
+      "steps": [
+        "Intercepts Xbox GDK (Game Development Kit) calls and maps them to Windows and DirectX equivalents",
+        "Applies DLSS, FSR, or HDR enhancements through your PC's graphics card",
+        "Runs the game at native speed because it's translating, not emulating hardware"
+      ]
+    },
+    {
+      "role": "result",
+      "say": "Xbox games running on your PC at native speed, with graphics enhancements your console doesn't have.",
+      "outputs": [
+        {
+          "what": "Xbox games playing on Windows",
+          "eg": "Console exclusives running on your desktop with mouse and keyboard support"
+        },
+        {
+          "what": "PC-grade graphics options",
+          "eg": "DLSS or FSR upscaling and HDR on games that only had console settings"
+        }
+      ]
+    }
+  ],
+  "before": [
+    "Xbox Series exclusives stay on the console - no official way to play them on a PC",
+    "Console emulators run at half speed because they simulate every chip instead of translating calls"
+  ],
+  "after": [
+    "A translation layer maps Xbox calls to Windows in real time - native speed, not emulation speed",
+    "Your PC's GPU adds DLSS, FSR, and HDR - enhancements the console version doesn't offer"
+  ],
+  "uses_note": "Vodka is 12 days old. No independent reviews or case studies yet.",
+  "uses": [],
+  "pulse": {
+    "gain": "13.7K stars in 12 days. 11.4K gained in the last 7 days.",
+    "history": [
+      ["2026-12-18", 13695]
+    ]
+  },
+  "coverage": [
+    {
+      "plat": "Trendshift",
+      "title": "skuza-oss/vodka",
+      "url": "https://trendshift.io/repositories/skuza-oss/vodka",
+      "meta": "Monthly #19"
+    },
+    {
+      "plat": "findarepo",
+      "title": "vodka",
+      "url": "https://findarepo.com/repo/skuza-oss/vodka",
+      "meta": "Trending 5 consecutive days, Dec 14-18, 2026"
+    }
+  ],
+  "try": {
+    "effort": "hour",
+    "steps": [
+      "[Check the requirements](https://github.com/skuza-oss/vodka#readme): you need Windows 10/11, an NVIDIA RTX or AMD RX 6000+ GPU with 8GB+ video memory",
+      "[Download Vodka](https://github.com/skuza-oss/vodka/releases) from the Releases page and install the launcher",
+      "Point Vodka at an Xbox game file and launch - the first run may take a few minutes while shaders compile"
+    ],
+    "paste": "/skillspector https://github.com/skuza-oss/vodka"
+  },
+  "footprint": {
+    "disk": "No data found for download size",
+    "memory": "Needs a GPU with 8GB+ VRAM (NVIDIA RTX series or AMD RX 6000+ series)",
+    "runs_on": "Windows 10 or 11 only. Requires a modern NVIDIA or AMD discrete GPU with at least 8 GB of video memory. Built with Rust and Tauri.",
+    "source": {
+      "title": "GitHub: skuza-oss/vodka README",
+      "url": "https://github.com/skuza-oss/vodka"
+    }
+  },
+  "verdict": {
+    "best_for": [
+      "PC gamers with a powerful GPU who want to play Xbox Series games on their desktop",
+      "Anyone interested in a translation-layer approach to game compatibility (like Proton for Steam Deck)"
+    ],
+    "skip_if": [
+      "Your GPU has less than 8 GB of video memory",
+      "You're on Mac or Linux - Windows only",
+      "You want a mature, well-tested tool - this is 12 days old with no independent benchmarks yet"
+    ],
+    "alternatives": [
+      {
+        "name": "Xenia",
+        "url": "https://xenia.jp",
+        "line": "Xbox 360 emulator for PC - older generation, more mature, different approach (emulation vs translation)"
+      },
+      {
+        "name": "Proton (Steam Deck)",
+        "url": "https://github.com/ValveSoftware/Proton",
+        "line": "Valve's translation layer for running Windows games on Linux - same concept, different platform pair"
+      }
+    ]
+  },
+  "watch": [
+    "**12 days old.** No independent performance benchmarks or compatibility lists yet - game-by-game results will vary.",
+    "**Legal gray area.** Translation layers for console games sit in disputed legal territory - check your local laws and game licenses.",
+    "**Heavy GPU requirement.** RTX or RX 6000+ with 8 GB VRAM is the floor - this won't run on integrated graphics or older cards.",
+    "**GPL-3.0 license.** Modifications must be shared under the same license."
+  ],
+  "sources": [
+    {"title": "GitHub: skuza-oss/vodka", "url": "https://github.com/skuza-oss/vodka", "date": "2026-12-18"},
+    {"title": "Trendshift", "url": "https://trendshift.io/repositories/skuza-oss/vodka", "date": "2026-12-18"},
+    {"title": "findarepo", "url": "https://findarepo.com/repo/skuza-oss/vodka", "date": "2026-12-18"}
+  ]
+}

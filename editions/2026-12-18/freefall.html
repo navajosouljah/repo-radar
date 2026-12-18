@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Freefall: A voice assistant that watches your screen and clicks for you - hold a key, say what you want, let go. | Repo Radar</title>
+<meta name="description" content="Hold Ctrl+Space, tell Freefall to book a flight or fill out a form, and it reads your screen, moves the mouse and types the answers itself.">
+<meta property="og:title" content="Freefall: A voice assistant that watches your screen and clicks for you - hold a key, say what you want, let go. | Repo Radar">
+<meta property="og:description" content="Hold Ctrl+Space, tell Freefall to book a flight or fill out a form, and it reads your screen, moves the mouse and types the answers itself.">
+<meta property="og:image" content="https://repo-radar-weekly.vercel.app/assets/shots/freefall-how-it-works.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='6' y='10' width='40' height='40' rx='3' fill='%23f7e38a' transform='rotate(-6 26 30)'/%3E%3Crect x='20' y='16' width='38' height='38' rx='3' fill='%23bfe8c9' transform='rotate(5 39 35)'/%3E%3Cpath d='M18 36c8-2 16-2 26 0' stroke='%232f3350' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;1,400&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Shantell+Sans:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="../../assets/radar.css">
+<script src="../../assets/radar.js" defer></script>
+</head>
+<body>
+<div class="wrap"><header class="topbar">
+  <a class="brand" href="../../index.html">Repo <span>Radar</span></a>
+  <nav aria-label="Site"><a href="../../index.html">This week's 10</a><a href="../../index.html#categories">Categories</a><a href="../../archive.html">Archive</a><a href="../../lookup.html">Look up a repo</a></nav>
+</header><p class="crumb">Edition 019 &middot; Week of December 18, 2026</p></div>
+<main class="wrap">
+<section class="answer" aria-labelledby="name">
+  <div>
+    <div class="kicker"><span class="rank-tag">#1 this week</span><span class="repo-id">walidboulanouar/freefall</span></div>
+    <h1 id="name">Freefall</h1>
+    <p class="tagline">A voice assistant that watches your screen and clicks for you - hold a key, say what you want, let go.</p>
+    <p class="sentence">Hold Ctrl+Space, tell Freefall to book a flight or fill out a form, and it reads your screen, moves the mouse and types the answers itself.</p>
+    <div class="chips">
+      <span class="chip fit-you"><span class="dot" aria-hidden="true"></span>Use it yourself</span>
+      
+      
+    </div>
+    <div class="actions"><a class="btn primary" href="https://freefall.run" rel="noopener">Visit the website <span class="arrow" aria-hidden="true">&#8599;</span></a><a class="btn quiet" href="https://github.com/walidboulanouar/freefall" rel="noopener">GitHub</a></div>
+  </div>
+  <figure class="pinned">
+    <img src="../../assets/shots/freefall-how-it-works.png" alt="How Freefall works: screen stream and voice feed into a planner model that writes click and type commands, a safety gate asks before anything irreversible, and an executor runs the mouse and keyboard on your Mac." width="1600" height="900" loading="eager">
+    <figcaption>The full loop: you speak, the planner writes commands, the safety gate asks before anything destructive, and the executor clicks.</figcaption>
+  </figure>
+</section>
+<div class="vitals" aria-label="At a glance">
+  <div class="vital"><span class="v-label">Popularity</span><span class="v-big">28.7K</span><span class="v-note">GitHub stars, <b>28.6K stars in 3 days since launch.</b></span></div>
+  <div class="vital"><span class="v-label">Buzz</span><span class="v-big">3</span><span class="v-note">independent write-ups and threads we found. <a href="#who">See them</a></span></div>
+  <div class="vital"><span class="v-label">Effort to try</span><span class="v-big" style="font-size:1.25rem">5 minutes</span><div class="meter" aria-hidden="true"><i class="on"></i><i class=""></i><i class=""></i></div></div>
+  <div class="vital safe"><span class="v-label">Safety check</span><span class="v-big">Passed</span><span class="v-note">Checked Dec 18: no open security issues</span></div>
+</div>
+<section class="q" id="how" aria-labelledby="how-h"><header><span class="q-num">1</span><h2 id="how-h">How does it work?</h2></header><div class="board"><div class="headline"><div class="note problem"><span class="role">Your problem</span><p class="say">Doing things on your computer still means pointing, clicking and typing yourself - even when you could just say what you want.</p></div></div>
+<div class="flow"><div class="note trigger"><span class="role">When it kicks in</span><p class="say">You hold Ctrl+Space (or your chosen hotkey) and start talking.</p><p class="eg">'Book the cheapest nonstop to Denver on Friday'</p></div><div class="note input"><span class="role">You give it</span><p class="say">Your voice and your live screen - Freefall watches what's on the display and listens to what you say.</p><p class="eg">You're on a travel site and say 'Sort by price and pick the first nonstop'</p></div><div class="note does"><span class="role">It does</span><p class="say">A planner turns your words into mouse and keyboard commands, then an executor runs them on your Mac.</p><ol class="steps-in"><li>Records changed screen frames and partial voice transcripts while you speak</li><li>A planner model writes one command per line (click coordinates, type text, press keys)</li><li>A safety gate pauses before anything irreversible - you see a 3-second countdown and can cancel</li><li>The executor moves the mouse and types the keys exactly as written</li></ol></div><div class="note result"><span class="role">You get</span><p class="say">The task gets done on screen while you watch - you stay in control the whole time.</p><ul class="outputs"><li><b>Completed on-screen actions</b><span>A flight booked, a form filled, a file renamed - whatever you asked for</span></li><li><b>Safety-gated destructive actions</b><span>Before clicking 'Purchase' or 'Delete', a countdown gives you 3 seconds to cancel</span></li></ul></div></div>
+</div>
+<p class="legend" aria-hidden="true"><span class="l-problem">the problem</span><span class="l-how">how it works</span><span class="l-result">what you get</span><span class="l-watch">watch out</span></p></section>
+<section class="q" id="changes" aria-labelledby="changes-h"><header><span class="q-num">2</span><h2 id="changes-h">What changes for me?</h2></header><div class="ba">
+  <div class="before"><h3>Without it</h3><ul><li>Repetitive screen tasks (filling forms, booking travel, renaming files) eat up time even when the steps are obvious</li><li>Existing voice assistants can search the web but can't actually click buttons or fill fields in your apps</li></ul></div>
+  <div class="after"><h3>With it</h3><ul><li>Say what you want done and Freefall handles the clicking and typing - you watch and cancel if anything looks wrong</li><li>Works across any app on your screen, not just a browser - if you can see it, Freefall can interact with it</li></ul></div>
+</div></section>
+<section class="q" id="try" aria-labelledby="try-h"><header><span class="q-num">3</span><h2 id="try-h">How hard is it to try?</h2></header><div class="try">
+  <div class="effort">
+    <h3 style="font-size:1.125rem">Effort</h3>
+    <div class="levels" role="img" aria-label="Effort: 5 minutes"><span class="on">5 minutes</span><span class="">About an hour</span><span class="">Needs a developer</span></div>
+    <ol class="steps"><li><a href="https://github.com/walidboulanouar/freefall/releases" rel="noopener">Download the latest release</a> from GitHub (macOS Apple Silicon .dmg)</li><li>Open Freefall, grant screen recording and accessibility permissions, and <a href="https://github.com/walidboulanouar/freefall#setup" rel="noopener">add your API key</a> (OpenAI, Anthropic, Gemini, or Ollama)</li><li>Hold Ctrl+Space, say something like 'Open Safari and search for flights to Denver', and <a href="https://www.youtube.com/watch?v=NjYIQEp_hS8" rel="noopener">watch it work</a></li></ol>
+  </div>
+  <div class="try-side">
+    <div class="footprint"><h3>What it takes on your computer</h3><dl>
+    <div><dt>Space on disk</dt><dd>About 15 MB download (macOS .dmg from Releases page)</dd></div>
+    <div><dt>Memory while it runs</dt><dd>No data found for runtime memory usage</dd></div>
+    <div><dt>Runs on</dt><dd>macOS 14+ on Apple Silicon. Needs screen recording and accessibility permissions. Bring your own API key (OpenAI, Anthropic, Google Gemini, or a local Ollama model).</dd></div>
+  </dl><a class="src" href="https://github.com/walidboulanouar/freefall" rel="noopener">Source: GitHub: walidboulanouar/freefall README</a></div>
+    <div class="paste">
+      <p>Paste this into Claude Code. It runs your safety scan first, then a 10-minute test.</p>
+      <pre id="paste-freefall">/skillspector https://github.com/walidboulanouar/freefall</pre>
+      <button class="copy" type="button" data-copy="paste-freefall">Copy the prompt</button>
+    </div>
+  </div>
+</div></section>
+<section class="q" id="should" aria-labelledby="should-h"><header><span class="q-num">4</span><h2 id="should-h">Should I?</h2></header><div class="should">
+  <div class="yes"><h3>Great if you...</h3><ul><li>Anyone who does repetitive screen tasks (booking, form-filling, file management) and wants to do them by voice</li><li>Mac users who want a local, open-source alternative to OpenAI's Skydive agent</li></ul></div>
+  <div class="no"><h3>Skip it if...</h3><ul><li>You're on Windows or Linux - macOS only for now</li><li>You need production-grade reliability - this is 3 days old and moving fast</li><li>You don't want to grant screen recording and accessibility access to a new app</li></ul></div>
+</div>
+<div class="alts"><h3>Instead, you could look at</h3><ul><li><a href="https://openai.com" rel="noopener"><b>OpenAI Skydive</b></a><span>OpenAI's proprietary voice agent - more polished but closed-source and subscription-only</span></li><li><a href="https://github.com/saadkamal/opensky" rel="noopener"><b>OpenSky</b></a><span>Another open-source desktop AI agent - cross-platform but focused on text commands, not screen control</span></li></ul></div></section>
+<section class="q" id="safe" aria-labelledby="safe-h"><header><span class="q-num">5</span><h2 id="safe-h">Is it safe?</h2></header><div class="safety">
+  <div>
+    <span class="stamp pass">PASSED</span>
+    <ul class="checks">
+      <li><div><b>Security advisories: 0</b><span><a href="https://github.com/walidboulanouar/freefall/security/advisories" rel="noopener">GitHub's advisory list</a>, checked Dec 18</span></div></li>
+      <li><div><b>Searches for CVEs, vulnerabilities, malware and scams</b><span>20 results read, including the national CVE database: nothing found</span></div></li>
+      <li class=""><div><b>Are the stars earned?</b><span>28.7K stars, 128 contributors, 57 commits. findarepo: looks organic</span></div></li>
+    </ul>
+    
+  </div>
+  <div><h3 style="font-size:1.125rem;margin-bottom:var(--s-3)">Watch out for</h3><ul class="watch"><li><b>3 days old.</b> This launched December 15, 2026. Expect rough edges, missing features, and fast-moving changes.</li><li><b>Needs screen recording and accessibility access.</b> Freefall controls your mouse and keyboard - make sure you trust it before granting those permissions.</li><li><b>Bring your own API key.</b> You pay for the AI model usage (OpenAI, Anthropic, Gemini) on top of Freefall itself. Local Ollama models are free but slower.</li><li><b>Mac only.</b> No Windows or Linux support yet.</li></ul></div>
+</div></section>
+<section class="q" id="who" aria-labelledby="who-h"><header><span class="q-num">6</span><h2 id="who-h">Who's using it, and for what?</h2></header><p class="lede">Freefall is 3 days old. No independent case studies yet - real-world use is just starting.</p><ol class="uses">
+  <li class="use"><span class="who-mark long" aria-hidden="true">221K views</span><div><h3>Samin Yasar (YouTube)</h3><p>Demonstrated Freefall booking flights and filling web forms by voice</p><p class="result">Called it 'the open-source alternative to OpenAI Skydive' and showed it completing multi-step browser tasks hands-free</p><a class="src" href="https://www.youtube.com/watch?v=NjYIQEp_hS8" rel="noopener">Freefall demo video, Dec 16</a></div></li></ol>
+<div class="talk"><h3>Who's talking about it</h3>
+  <ul class="wall"><li class=""><span class="plat">YouTube</span><a href="https://www.youtube.com/watch?v=NjYIQEp_hS8" rel="noopener">Freefall demo - Samin Yasar</a><span class="meta">Dec 16, 2026 - 221K views</span></li><li class=""><span class="plat">Trendshift</span><a href="https://trendshift.io/repositories/walidboulanouar/freefall" rel="noopener">walidboulanouar/freefall</a><span class="meta">Daily #1, monthly #5</span></li><li class=""><span class="plat">findarepo</span><a href="https://findarepo.com/repo/walidboulanouar/freefall" rel="noopener">freefall</a><span class="meta">Trending Dec 16-18, 2026</span></li></ul>
+  <div class="trending"><span class="chip">Trendshift: daily #1, monthly #5</span><span class="chip">findarepo: trending 3 consecutive days</span><span class="chip">findarepo: star growth looks organic</span></div>
+</div></section>
+<section class="sources" aria-labelledby="src-h"><h2 id="src-h">Sources</h2><ol><li><a href="https://github.com/walidboulanouar/freefall" rel="noopener">GitHub: walidboulanouar/freefall</a>, Dec 18</li><li><a href="https://freefall.run" rel="noopener">freefall.run</a>, Dec 18</li><li><a href="https://www.youtube.com/watch?v=NjYIQEp_hS8" rel="noopener">Samin Yasar YouTube demo</a>, Dec 16</li><li><a href="https://trendshift.io/repositories/walidboulanouar/freefall" rel="noopener">Trendshift</a>, Dec 18</li><li><a href="https://findarepo.com/repo/walidboulanouar/freefall" rel="noopener">findarepo</a>, Dec 18</li></ol></section>
+<footer class="site-foot"><span>Repo Radar &middot; Edition 019 &middot; December 18, 2026</span><a href="./">&larr; Back to this week's 10</a></footer>
+</main>
+</body>
+</html>

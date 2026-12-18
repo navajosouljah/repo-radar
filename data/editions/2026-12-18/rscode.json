@@ -1,0 +1,159 @@
+{
+  "repo": "rokartur/rscode",
+  "name": "RSCode",
+  "tagline": "A code editor rebuilt from scratch in Rust that opens in under 2 seconds and uses a fifth of the memory.",
+  "sentence": "Download RSCode, open your project, and it loads in under 2 seconds with your existing VS Code extensions - same workflow, less waiting.",
+  "fit": "developers",
+  "links": {
+    "website": "https://rscode.app",
+    "docs": "https://github.com/rokartur/rscode#readme"
+  },
+  "visual": {
+    "src": "assets/shots/rscode-editor.png",
+    "width": 2368,
+    "height": 1480,
+    "alt": "RSCode editor showing Rust source code in a dark theme, with a file explorer on the left and syntax highlighting - looks like VS Code but runs natively.",
+    "caption": "Looks familiar: RSCode matches VS Code's layout and runs existing extensions through Open VSX."
+  },
+  "board": [
+    {
+      "role": "problem",
+      "say": "VS Code takes a few seconds to open and uses a lot of memory because it runs inside a web browser engine (Electron)."
+    },
+    {
+      "role": "trigger",
+      "say": "You open RSCode from your Applications folder or dock, and point it at a project.",
+      "eg": "Double-click RSCode, then File > Open Folder"
+    },
+    {
+      "role": "input",
+      "say": "Your code project and your existing VS Code extensions (from Open VSX).",
+      "eg": "Any code project - RSCode opens the same folder VS Code would"
+    },
+    {
+      "role": "does",
+      "say": "RSCode renders the editor natively in Rust instead of inside a browser engine, so everything is faster.",
+      "steps": [
+        "Opens your project folder and indexes files in under 2 seconds",
+        "Renders the editor using native graphics (not a web browser) while keeping VS Code's layout and keybindings",
+        "Runs existing extensions from the Open VSX marketplace - most VS Code extensions work without changes"
+      ]
+    },
+    {
+      "role": "result",
+      "say": "The same editing experience, but faster startup, lower memory, and no Electron overhead.",
+      "outputs": [
+        {
+          "what": "Sub-2-second startup",
+          "eg": "Open RSCode and start typing immediately - no loading spinner"
+        },
+        {
+          "what": "One-fifth the memory use",
+          "eg": "A project that takes 800 MB in VS Code uses about 160 MB in RSCode"
+        }
+      ]
+    }
+  ],
+  "before": [
+    "VS Code takes 3 to 8 seconds to open a large project and idles at 500 to 800 MB of memory",
+    "Lightweight alternatives exist but they don't run VS Code extensions, so you rebuild your workflow from scratch"
+  ],
+  "after": [
+    "Opens in under 2 seconds with about a fifth of the memory, so your laptop runs cooler and responds faster",
+    "Runs existing VS Code extensions from Open VSX - no need to find replacements or relearn keybindings"
+  ],
+  "uses_note": "RSCode is 23 days old. The Hacker News thread has developer impressions but no long-term team case studies yet.",
+  "uses": [
+    {
+      "who": "Hacker News community",
+      "what": "Discussed RSCode's Rust-native approach and extension compatibility",
+      "result": "187 points with active debate on memory savings, extension parity, and whether Rust's native rendering delivers on the speed claims",
+      "stat": "187 pts",
+      "source": {
+        "title": "RSCode on Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50872936",
+        "date": "2026-12-13"
+      }
+    }
+  ],
+  "pulse": {
+    "gain": "13.2K stars in 23 days. 6K gained in the last 7 days.",
+    "history": [
+      ["2026-12-18", 13171]
+    ]
+  },
+  "coverage": [
+    {
+      "plat": "Hacker News",
+      "title": "RSCode",
+      "url": "https://news.ycombinator.com/item?id=50872936",
+      "meta": "187 points - Dec 13, 2026"
+    },
+    {
+      "plat": "Trendshift",
+      "title": "rokartur/rscode",
+      "url": "https://trendshift.io/repositories/rokartur/rscode",
+      "meta": "Monthly #11"
+    },
+    {
+      "plat": "findarepo",
+      "title": "rscode",
+      "url": "https://findarepo.com/repo/rokartur/rscode",
+      "meta": "Trending Dec 14-16, 2026"
+    }
+  ],
+  "try": {
+    "effort": "minutes",
+    "steps": [
+      "[Download RSCode](https://rscode.app) for Mac (about 114 MB .dmg), Windows, or Linux",
+      "[Open RSCode](https://rscode.app) and point it at any project folder - it uses the same layout as VS Code",
+      "Install your favorite extensions from the [Open VSX](https://open-vsx.org/) tab and check that they work"
+    ],
+    "paste": "/skillspector https://github.com/rokartur/rscode"
+  },
+  "footprint": {
+    "disk": "About 114 MB download (macOS .dmg from the Releases page)",
+    "memory": "About one-fifth of VS Code's usage (from the project's claims). No independent measurements yet.",
+    "runs_on": "Mac, Windows, Linux. No AI features and no telemetry. Extensions from Open VSX (not the official VS Code Marketplace).",
+    "source": {
+      "title": "GitHub: rokartur/rscode Releases",
+      "url": "https://github.com/rokartur/rscode/releases"
+    }
+  },
+  "verdict": {
+    "best_for": [
+      "Developers who use VS Code but want faster startup and lower memory on their laptop",
+      "Anyone who works in VS Code's extension ecosystem but dislikes the Electron overhead"
+    ],
+    "skip_if": [
+      "You rely on extensions only in Microsoft's VS Code Marketplace (not in Open VSX)",
+      "You need built-in AI coding features (Copilot, etc.) - RSCode has none",
+      "VS Code's current speed is fine for you - the savings matter most on constrained machines"
+    ],
+    "alternatives": [
+      {
+        "name": "Zed",
+        "url": "https://zed.dev",
+        "line": "Rust-native code editor with built-in collaboration and AI - different extension model, not VS Code compatible"
+      },
+      {
+        "name": "VS Code",
+        "url": "https://code.visualstudio.com",
+        "line": "The original - slower and heavier, but the full extension marketplace and deepest ecosystem"
+      }
+    ]
+  },
+  "watch": [
+    "**23 days old.** This is very early for a code editor - expect missing features and rough edges.",
+    "**Open VSX, not VS Code Marketplace.** Many popular extensions are on Open VSX, but some vendor-specific ones (Microsoft's Python, Copilot) may not be.",
+    "**No AI features.** RSCode has no built-in AI code completion or agent support - you'd need an extension for that.",
+    "**Apache-2.0 license.** Permissive - no restrictions on use or modification."
+  ],
+  "sources": [
+    {"title": "GitHub: rokartur/rscode", "url": "https://github.com/rokartur/rscode", "date": "2026-12-18"},
+    {"title": "rscode.app", "url": "https://rscode.app", "date": "2026-12-18"},
+    {"title": "Hacker News", "url": "https://news.ycombinator.com/item?id=50872936", "date": "2026-12-13"},
+    {"title": "GitHub Releases", "url": "https://github.com/rokartur/rscode/releases", "date": "2026-12-18"},
+    {"title": "Trendshift", "url": "https://trendshift.io/repositories/rokartur/rscode", "date": "2026-12-18"}
+  ]
+}

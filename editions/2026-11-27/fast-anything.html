@@ -40,10 +40,10 @@
   </figure>
 </section>
 <div class="vitals" aria-label="At a glance">
-  <div class="vital"><span class="v-label">Popularity</span><span class="v-big">4.4K</span><span class="v-note">GitHub stars, <b>4.4K stars in 6 days since launch</b></span></div>
+  <div class="vital"><span class="v-label">Popularity</span><span class="v-big">7.8K</span><span class="v-note">GitHub stars, <b>4.4K stars in 6 days since launch</b></span></div>
   <div class="vital"><span class="v-label">Buzz</span><span class="v-big">3</span><span class="v-note">independent write-ups and threads we found. Biggest: <b>215 points on Hacker News</b>. <a href="#who">See them</a></span></div>
   <div class="vital"><span class="v-label">Effort to try</span><span class="v-big" style="font-size:1.25rem">Needs a developer</span><div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i></div></div>
-  <div class="vital safe"><span class="v-label">Safety check</span><span class="v-big">Passed</span><span class="v-note">Checked Nov 27: no open security issues</span></div>
+  <div class="vital safe"><span class="v-label">Safety check</span><span class="v-big">Passed</span><span class="v-note">Checked Dec 18: no open security issues</span></div>
 </div>
 <section class="q" id="how" aria-labelledby="how-h"><header><span class="q-num">1</span><h2 id="how-h">How does it work?</h2></header><div class="board"><div class="headline"><div class="note problem"><span class="role">Your problem</span><p class="say">Your app is slow, but rewriting all of it in a faster language would take months and could break things.</p></div></div>
 <div class="flow"><div class="note trigger"><span class="role">When it kicks in</span><p class="say">A developer types one command that starts the app under a stopwatch, or asks Claude Code to do it through the add-on.</p><p class="eg">fast-anything go --agent claude -- python app.py</p></div><div class="note input"><span class="role">You give it</span><p class="say">The app as it is today, written in Python, JavaScript, Ruby, Java, Go, PHP, C, C++, C# or R.</p><p class="eg">A Python script that finds near-duplicate names in a list of 700</p></div><div class="note does"><span class="role">It does</span><p class="say">It finds the slowest piece, has a coding assistant rebuild just that piece, and proves the new one gives the same answers.</p><ol class="steps-in"><li>Times every function and ranks them, so you see which one eats the clock (in the demo, one function took 99.9% of the time)</li><li>Records up to 500 real calls to that function, with their inputs and answers</li><li>A coding assistant such as Claude writes a Rust (fast programming language) version of only that function</li><li>Replays every recorded call plus tricky extra cases, and swaps the new version in only if every answer matches and it is faster</li></ol></div><div class="note result"><span class="role">You get</span><p class="say">The same app, giving the same answers, with its slowest part running much faster.</p><ul class="outputs"><li><b>A faster app, with a before-and-after timing</b><span>Python duplicate finder: 4.91 seconds before, 42 milliseconds after (116x), from the README's benchmark table</span></li><li><b>A check that the new piece behaves the same</b><span>500 of 500 recorded calls give the same result; the levenshtein function went from 18.9 microseconds a call to 450 nanoseconds (42x)</span></li><li><b>A one-step undo</b><span>The swap is one marked block that can be switched off, and setting FAST_ANYTHING_DISABLE=1 runs the original code</span></li></ul></div></div>
@@ -82,9 +82,9 @@ Then: install it with `npm i -g @el4cteo/fast-anything`, run `fast-anything doct
   <div>
     <span class="stamp pass">PASSED</span>
     <ul class="checks">
-      <li><div><b>Security advisories: 0</b><span><a href="https://github.com/EL4CTEO/fast-anything/security/advisories" rel="noopener">GitHub's advisory list</a>, checked Nov 27</span></div></li>
+      <li><div><b>Security advisories: 0</b><span><a href="https://github.com/EL4CTEO/fast-anything/security/advisories" rel="noopener">GitHub's advisory list</a>, checked Dec 18</span></div></li>
       <li><div><b>Searches for CVEs, vulnerabilities, malware and scams</b><span>1 results read, including the national CVE database: nothing found</span></div></li>
-      <li class=""><div><b>Are the stars earned?</b><span>4.4K stars, 16 contributors, 225 commits. findarepo: looks organic (100/100), nothing unusual across its checks</span></div></li>
+      <li class=""><div><b>Are the stars earned?</b><span>7.8K stars, 41 contributors, 369 commits. findarepo: looks organic (100/100), nothing unusual across its checks</span></div></li>
     </ul>
     
   </div>
